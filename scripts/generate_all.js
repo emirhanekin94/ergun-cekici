@@ -280,11 +280,15 @@ ${p.renderHeader('home')}
             <span class="pillar-pill">${p.ICONS.shield} %100 Kaskolu</span>
             <span class="pillar-pill">${p.ICONS.card} Sabit Fiyat</span>
           </div>
-          <div class="hero-desktop-actions">
-            <a href="tel:${biz.phoneHref}" class="btn btn-call" data-call-placement="hero_desktop_call">
+          <div class="direct-call-strip">
+            <a href="tel:${biz.phoneHref}" class="direct-call-btn" data-call-placement="hero_orta_arama_butonu">
               ${p.ICONS.phone}
-              <span>${biz.phoneDisplay} — Hemen Ara</span>
+              <span>${biz.phoneDisplay}</span>
+              <span class="direct-call-divider">|</span>
+              <span>Hemen Ara</span>
             </a>
+          </div>
+          <div class="hero-desktop-actions">
             <button type="button" class="btn btn-wa btn-send-location" data-region="İstanbul">
               ${p.ICONS.whatsapp}
               <span>WhatsApp Konum Gönder</span>
@@ -332,6 +336,20 @@ ${p.renderHeader('home')}
         <p>Yolda kaldığınız andan aracınızın güvenle servise teslim edilmesine kadar net, şeffaf ve hızlı 4 adımlı sevk süreci uyguluyoruz.</p>
       </div>
       ${p.renderHowWeWork('İstanbul')}
+    </div>
+  </section>
+
+  <section class="mid-call-section" aria-label="7/24 Acil Çekici Arama">
+    <div class="container">
+      <div class="direct-call-box">
+        <span class="direct-call-kicker">7/24 İstanbul Acil Çekici Hattı</span>
+        <a href="tel:${biz.phoneHref}" class="direct-call-btn" data-call-placement="sayfa_ortasi_arama_butonu">
+          ${p.ICONS.phone}
+          <span>${biz.phoneDisplay}</span>
+          <span class="direct-call-divider">|</span>
+          <span>Hemen Ara</span>
+        </a>
+      </div>
     </div>
   </section>
 
@@ -647,12 +665,13 @@ ${p.renderHeader('regions', r)}
             .map((sec, sIdx) => {
               const midCta =
                 sIdx === 1
-                  ? `<div class="direct-call-strip" style="margin: 26px 0;">
+                  ? `<div class="direct-call-box" style="margin: 28px auto;">
+            <span class="direct-call-kicker">${p.esc(r.name)} 7/24 Acil Çekici Hattı</span>
             <a href="tel:${biz.phoneHref}" class="direct-call-btn" data-call-placement="sayfa_ortasi_arama_butonu">
               ${p.ICONS.phone}
               <span>${biz.phoneDisplay}</span>
               <span class="direct-call-divider">|</span>
-              <span>${p.esc(r.name)} Çekici Çağır</span>
+              <span>Hemen Ara</span>
             </a>
           </div>`
                   : '';

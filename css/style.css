@@ -677,10 +677,44 @@ p:last-child {
   background: var(--bg-tint);
 }
 
-/* Region Direct Center Call CTA */
+/* Direct Center Call CTA (Homepage + All 100 Region Pages — Visible Mobile & Desktop) */
 .direct-call-strip {
   display: flex;
+  flex-direction: column;
+  align-items: center;
   justify-content: center;
+  gap: 6px;
+  width: 100%;
+}
+
+.mid-call-section {
+  padding: 28px 0;
+  background: var(--bg);
+}
+
+.direct-call-box {
+  width: 100%;
+  max-width: 540px;
+  margin: 0 auto;
+  padding: 18px 16px;
+  border-radius: var(--r-lg);
+  background: var(--carbon);
+  border: 1px solid var(--line-inv);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  box-shadow: var(--shadow-md);
+}
+
+.direct-call-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #FF8A70;
 }
 
 .direct-call-btn {
@@ -690,15 +724,16 @@ p:last-child {
   gap: 10px;
   width: 100%;
   max-width: 440px;
-  min-height: 54px;
+  min-height: 56px;
   padding: 14px 22px;
   border-radius: 14px;
   background: var(--accent);
   color: #FFFFFF;
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: 1.02rem;
-  box-shadow: 0 14px 30px -6px rgba(229, 62, 27, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  font-size: 1.12rem;
+  letter-spacing: 0.01em;
+  box-shadow: 0 14px 30px -6px rgba(229, 62, 27, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.25);
   transition: transform 0.18s var(--ease), background 0.18s var(--ease);
 }
 
