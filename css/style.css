@@ -685,6 +685,49 @@ p:last-child {
 }
 
 /* Direct Center Call CTA (Homepage + All 100 Region Pages — Visible Mobile & Desktop) */
+@keyframes btnSheen {
+  0% {
+    transform: translateX(-140%) skewX(-22deg);
+  }
+  45%, 100% {
+    transform: translateX(260%) skewX(-22deg);
+  }
+}
+
+.direct-call-btn,
+.btn-call,
+.header-call-btn,
+.sticky-btn-call {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.direct-call-btn::after,
+.btn-call::after,
+.header-call-btn::after,
+.sticky-btn-call::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 42%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.42) 50%, transparent 100%);
+  transform: translateX(-140%) skewX(-22deg);
+  animation: btnSheen 2.2s ease-in-out infinite;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.direct-call-btn > *,
+.btn-call > *,
+.header-call-btn > *,
+.sticky-btn-call > * {
+  position: relative;
+  z-index: 2;
+}
+
 .direct-call-strip {
   display: flex;
   flex-direction: column;
@@ -2213,28 +2256,28 @@ p:last-child {
   height: 15px;
 }
 
-/* Primary CTA: Crisp Luminous White Capsule + Vermilion Signal Badge */
+/* Primary CTA: High-Contrast Vibrant Vermilion Pill with Specular Sheen */
 .sticky-btn-call {
-  background: #FFFFFF;
-  color: #0C0D10;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+  background: linear-gradient(135deg, #FF512F 0%, #E53E1B 55%, #C92A0D 100%);
+  color: #FFFFFF;
+  box-shadow: 0 8px 24px rgba(229, 62, 27, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.38);
 }
 
 .sticky-ico-call {
-  background: var(--accent);
+  background: rgba(255, 255, 255, 0.22);
   color: #FFFFFF;
 }
 
-/* Secondary CTA: Smoked Translucent Glass Capsule + WhatsApp Emerald Badge */
+/* Secondary CTA: High-Contrast Emerald Pill */
 .sticky-btn-wa {
-  background: rgba(255, 255, 255, 0.10);
+  background: linear-gradient(135deg, #25D366 0%, #16A34A 100%);
   color: #FFFFFF;
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 8px 20px rgba(22, 163, 74, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.32);
 }
 
 .sticky-ico-wa {
-  background: rgba(37, 211, 102, 0.18);
-  color: #4ADE80;
+  background: rgba(255, 255, 255, 0.22);
+  color: #FFFFFF;
 }
 
 @media (min-width: 769px) {
