@@ -1,0 +1,15 @@
+{
+  "name": "7/24 Oto Kurtarıcı — İstanbul Oto Çekici",
+  "short_name": "7/24 Kurtarıcı",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B1F3A",
+  "theme_color": "#0B1F3A",
+  "icons": [
+    {
+      "src": "/images/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
