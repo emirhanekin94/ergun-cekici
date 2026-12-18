@@ -49,7 +49,7 @@ module.exports = [
         h2: 'Şeffaf Çekici Ücretlendirmesi ve Kurumsal Belgelendirme',
         paragraphs: [
           'Sürücülerin yolda kaldığında en çok çekindiği konu, araç yüklendikten sonra ortaya çıkan sürpriz ek masraflardır. 0543 604 45 99 hattımızı aradığınızda bulunduğunuz nokta, gidilecek hedef adres, aracın segmenti ve tekerleklerin dönüp dönmediği sorulur. Bu dört parametreye göre tek ve net bir taşıma bedeli belirlenir; yolda ekstra bekleme veya mesafe değişikliği talep edilmediği sürece telefonda konuşulan tutar kesin olarak korunur.',
-          'Ödeme sırasında nakit, havale veya araçlarımızda bulunan mobil POS cihazı aracılığıyla kredi kartı seçeneklerini kullanabilirsiniz. Kasko poliçenizde yol yardım geri ödeme teminatı bulunuyorsa veya şirket filonuza ait bir aracı taşıtıyorsanız, vergi bilgilerinize düzenlenmiş resmi fatura ve taşıma makbuzu anında tarafınıza iletilir.'
+          'Ödeme sırasında nakit, havale veya araçlarımızda bulunan mobil POS cihazı aracılığıyla kredi kartı seçeneklerini kullanabilirsiniz. kurumsal poliçenizde yol yardım geri ödeme teminatı bulunuyorsa veya şirket filonuza ait bir aracı taşıtıyorsanız, vergi bilgilerinize düzenlenmiş resmi fatura ve taşıma makbuzu anında tarafınıza iletilir.'
         ]
       }
     ],
@@ -68,7 +68,7 @@ module.exports = [
       },
       {
         title: 'Servis Teslimatı ve Fatura',
-        desc: 'Hedef serviste kontrollü indirme yapılır, dilerseniz kasko geri ödemesi için faturanız kesilir.'
+        desc: 'Hedef serviste kontrollü indirme yapılır, dilerseniz kurumsal geri ödemesi için faturanız kesilir.'
       }
     ],
     faqs: [
@@ -101,13 +101,13 @@ module.exports = [
     shortTitle: 'Acil Oto Kurtarma',
     img: 'kazali-kurtarma',
     metaTitle: 'Acil Oto Kurtarma & Kaza Çekici | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Trafik kazası, şarampole çıkma ve aks kırılması durumlarında vinçli acil oto kurtarma. Hasarlı aracınızı ikincil darbe olmadan kasko uyumlu taşıyoruz.',
+    metaDescription: 'Trafik kazası, şarampole çıkma ve aks kırılması durumlarında vinçli acil oto kurtarma. Hasarlı aracınızı ikincil darbe olmadan kurumsal uyumlu taşıyoruz.',
     summary: 'Kaza sonrası yürüyemez hale gelen, bariyere saplanan veya yoldan çıkan araçlar için yüksek tonajlı tamburlu vinç ve kontrollü kurtarma operasyonu.',
     features: [
       '4.5 - 6 ton çekiş kapasiteli çift halatlı tamburlu vinç',
       'Aks ve rot kırılmalarına özel askı aparatı ve palanga sistemi',
       'Kaza tespit tutanağı sonrası hızlı trafik tahliye koordinasyonu',
-      'Kasko dosyasına uygun detaylı faturalandırma ve servis teslimi'
+      'kurumsal muhasebena uygun detaylı faturalandırma ve servis teslimi'
     ],
     heroLead: 'Trafik kazası, refüje çıkma veya şarampol kayması gibi stresli anlarda, hasarı büyütmeden profesyonel vinç donanımıyla aracınızı güvenle kurtarıyoruz.',
     sections: [
@@ -144,7 +144,7 @@ module.exports = [
         h2: 'Kaza Kurtarma Fiyatlandırmasında Belirleyici Unsurlar',
         paragraphs: [
           'Standart arıza çekimi ile vinçli oto kurtarma arasında kullanılan ekipman, yardımcı personel ve operasyon süresi bakımından belirgin farklar bulunur. Ücretlendirme yapılırken aracın yoldan kaç metre dışarıda olduğu, tekerleklerin yürür durumda olup olmadığı, palanga veya ikinci kurtarıcı desteği gerekip gerekmediği ile teslim edilecek servisin mesafesi değerlendirilir.',
-          'Olay yerinden göndereceğiniz 2-3 açı fotoğraf, operatörümüzün doğru ekipmanlı aracı seçmesini ve size telefonda net bir fiyat sunmasını sağlar. Kasko poliçesinde kurtarma teminatı bulunan araç sahipleri, kestiğimiz fatura ile sigorta şirketlerinden poliçe limitleri dahilinde geri ödeme talebinde bulunabilir.',
+          'Olay yerinden göndereceğiniz 2-3 açı fotoğraf, operatörümüzün doğru ekipmanlı aracı seçmesini ve size telefonda net bir fiyat sunmasını sağlar. kurumsal faturande kurtarma teminatı bulunan araç sahipleri, kestiğimiz fatura ile sigorta şirketlerinden poliçe limitleri dahilinde geri ödeme talebinde bulunabilir.',
           'Ödemelerde nakit, EFT/havale veya araç içi mobil POS cihazıyla kredi kartı seçenekleri sunulur. Kaza stresini yaşayan sürücülere yol kenarında ek bürokrasi çıkarmadan tüm teslimat belgelerini ve servis giriş bilgisini dijital olarak anında iletiyoruz.'
         ]
       }
@@ -164,7 +164,7 @@ module.exports = [
       },
       {
         title: 'Yetkili Servise Eksiksiz Teslim',
-        desc: 'Araç seçtiğiniz kaporta servisine indirilir; kasko dosyanız için fatura ve teslim bilgisi paylaşılır.'
+        desc: 'Araç seçtiğiniz kaporta servisine indirilir; kurumsal dosyanız için fatura ve teslim bilgisi paylaşılır.'
       }
     ],
     faqs: [
@@ -181,8 +181,8 @@ module.exports = [
         a: 'İsterseniz servisin gece güvenlik nöbetçisine tutanakla teslim edebilir, isterseniz ertesi sabah servis açılışında bırakılmak üzere güvenli muhafaza veya ev adresinize indirme planlayabiliriz.'
       },
       {
-        q: 'Kasko sigortam kurtarma ücretini karşılar mı?',
-        a: 'Birçok kasko poliçesinde kaza sonrası çekici ve kurtarma teminatı yer alır. Hizmet sonunda düzenlediğimiz resmi fatura ile sigorta şirketinizden poliçe şartları kapsamında iade talep edebilirsiniz.'
+        q: 'kurumsal sigortam kurtarma ücretini karşılar mı?',
+        a: 'Birçok kurumsal faturande kaza sonrası çekici ve kurtarma teminatı yer alır. Hizmet sonunda düzenlediğimiz resmi fatura ile sigorta şirketinizden poliçe şartları kapsamında iade talep edebilirsiniz.'
       },
       {
         q: 'Bariyer üstünde askıda kalmış araçlarda ikinci kurtarıcı gerekir mi?',
@@ -241,7 +241,7 @@ module.exports = [
         paragraphs: [
           'Bize ulaşmadan önce garaj girişindeki yükseklik tabelasına (örneğin 1.90 m veya 2.10 m) ve aracınızın bulunduğu kat numarasına bakmanız süreci hızlandırır. Aracın iki kolon arasında veya duvara sıfır park edilmiş olması durumunda, çekici arkasının hizalanabilmesi için hidrolik go-jack tekerlek krikolarımızla aracı önce park cebinden paralel olarak koridora alırız.',
           'Fiyatlandırma belirlenirken garajın kat derinliği, tekerlek pateni (dolly) ihtiyacı, varsa dışarıda ikinci kayar kasa aktarım talebi ve nihai servis mesafesi açıkça hesaplanır. Site içinde beklenmedik bir fiziksel engel çıkmadığı sürece telefonda teyit edilen rakam sabit tutulur.',
-          'Aynı zamanda site güvenlik kaydı için gerekli araç ve sürücü bilgilerini yola çıkmadan paylaşarak kapıda bekleme süresini ortadan kaldırıyoruz. İşlem tamamlandığında kredi kartı veya havale ile ödeme yapabilir, kasko ya da şirket muhasebesi için resmi faturanızı teslim alabilirsiniz.'
+          'Aynı zamanda site güvenlik kaydı için gerekli araç ve sürücü bilgilerini yola çıkmadan paylaşarak kapıda bekleme süresini ortadan kaldırıyoruz. İşlem tamamlandığında kredi kartı veya havale ile ödeme yapabilir, kurumsal ya da şirket muhasebesi için resmi faturanızı teslim alabilirsiniz.'
         ]
       }
     ],
@@ -698,7 +698,7 @@ module.exports = [
         h2: 'Yüklü Panelvanlarda Ağırlık Merkezi ve Aktarım Koordinasyonu',
         paragraphs: [
           'Dağıtım veya lojistik sırasında arızalanan ticari araçların kargo bölmesi çoğu zaman doludur. Yüklü bir panelvanın ya da soğutuculu kasanın toplam ağırlığı çekici taşıma limitlerini aşıyorsa veya kargo ağırlığı arka aksa dengesiz yığılmışsa, operatörümüz yükleme öncesi güvenlik değerlendirmesi yapar. Taşıma sınırları dahilindeki yüklü araçlar, yükün kasa içinde kaymaması kontrol edilerek düşük hız ve ekstra gerdirme kemeriyle taşınır.',
-          'Eğer araç içi emtia çok ağırsa ve ikinci bir nakliye aracına aktarım gerekiyorsa, şirketinizin göndereceği yedek araç gelene kadar trafik güvenliğini koruyarak aktarım sürecine alan açar, aktarım biter bitmez arızalı ticari aracı doğrudan yetkili servise naklederiz. Özellikle soğuk zincir gıda taşıyan frigorifik araçlarda zaman kaybını minimize etmek için öncelikli çıkış uygulanır.'
+          'Eğer araç içi güvenli taşıma çok ağırsa ve ikinci bir nakliye aracına aktarım gerekiyorsa, şirketinizin göndereceği yedek araç gelene kadar trafik güvenliğini koruyarak aktarım sürecine alan açar, aktarım biter bitmez arızalı ticari aracı doğrudan yetkili servise naklederiz. Özellikle soğuk zincir gıda taşıyan frigorifik araçlarda zaman kaybını minimize etmek için öncelikli çıkış uygulanır.'
         ]
       },
       {
@@ -772,13 +772,13 @@ module.exports = [
     shortTitle: 'Lüks & Elektrikli Taşıma',
     img: 'luks-tasima',
     metaTitle: 'Lüks, Spor & Elektrikli Araç Taşıma | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Alçak tamponlu spor otomobiller ve %100 elektrikli araçlar için uzatma rampalı, sıfır sürüklemeli ve taşıma kaskolu VIP araç nakliye hizmeti.',
+    metaDescription: 'Alçak tamponlu spor otomobiller ve %100 elektrikli araçlar için uzatma rampalı, sıfır sürüklemeli ve taşıma hasarsız VIP araç nakliye hizmeti.',
     summary: 'Karbon difüzörlü süper spor araçlar, havalı süspansiyonu inmiş lüks sedanlar ve batarya korumalı elektrikli otomobiller için milimetrik yükleme protokolü.',
     features: [
       '4 dereceye kadar düşen alüminyum uzatma rampalı sıfır sürtme açısı',
       'Elektrikli araçlarda 4 teker serbest, sıfır çekişli tam platform nakil',
       'Janta değmeyen lastik sırtı kavrayıcı (over-the-tire) yumuşak kemer',
-      'Taşıma kaskosu ve yükleme öncesi 8 açılı görsel teslim tutanağı'
+      'Hasarsız Taşıma ve yükleme öncesi 8 açılı görsel teslim tutanağı'
     ],
     heroLead: 'Yere santimetreler kadar yakın karbon tamponlu spor otomobiller ve yüksek voltajlı bataryaya sahip elektrikli araçlar için özel uzatma rampalı, tam sigortalı VIP taşıma standardı sunuyoruz.',
     sections: [
@@ -811,9 +811,9 @@ module.exports = [
         ]
       },
       {
-        h2: 'Taşıma Kaskosu ve Şeffaf Fiyatlandırma Kriterleri',
+        h2: 'Hasarsız Taşıma ve Şeffaf Fiyatlandırma Kriterleri',
         paragraphs: [
-          'Yüksek değerli araç sahipleri için güven yalnızca operatör tecrübesiyle değil, hukuki güvenceyle de desteklenmelidir. Taşıma sürecimiz, yükleme anından tekerleklerin hedef zemine inmesine kadar emtia ve taşıyıcı sorumluluk sigortası kapsamında yürütülür. İstenildiği takdirde poliçe bilgileri operasyon öncesinde paylaşılır.',
+          'Yüksek değerli araç sahipleri için güven yalnızca operatör tecrübesiyle değil, hukuki güvenceyle de desteklenmelidir. Taşıma sürecimiz, yükleme anından tekerleklerin hedef zemine inmesine kadar güvenli taşıma ve taşıyıcı sorumluluk sigortası kapsamında yürütülür. İstenildiği takdirde poliçe bilgileri operasyon öncesinde paylaşılır.',
           'VIP ve elektrikli araç taşıma ücreti; uzatma rampa gereksinimi, taşıma modu kilidi olup olmaması, mesafe ve randevulu bekleme süresine göre 0543 604 45 99 hattımızdan net olarak hesaplanır. Aracınızın değerine yakışan özenli hizmet, şeffaf ve sabit fiyat prensibiyle sunulur.',
           'Klasik ve koleksiyonluk otomobillerin ekspertiz merkezine, fuar alanına veya restorasyon atölyesine taşınmasında da aynı sıfır temas protokolü uygulanır. Dilerseniz yükleme ve indirme saatlerini takviminize göre önceden planlayarak gün içinde hiçbir aksama yaşamadan randevulu VIP transfer gerçekleştirebilirsiniz.'
         ]
@@ -856,21 +856,21 @@ module.exports = [
       },
       {
         q: 'Taşıma sırasında aracım sigorta kapsamında oluyor mu?',
-        a: 'Evet, lüks ve elektrikli araç taşımalarımız taşıyıcı sorumluluk ve emtia taşıma kaskosu güvencesi altında gerçekleştirilir.'
+        a: 'Evet, lüks ve elektrikli araç taşımalarımız taşıyıcı sorumluluk ve güvenli taşıma Hasarsız Taşıma güvencesi altında gerçekleştirilir.'
       }
     ],
     relatedRegionSlugs: ['bagdat-caddesi', 'atasehir', 'levent', 'maslak', 'kavacik', 'besiktas']
   },
   {
     slug: 'sehirlerarasi-arac-tasima',
-    title: 'Kaskolu Şehirlerarası Araç Taşıma',
+    title: 'Güvenli Şehirlerarası Araç Taşıma',
     shortTitle: 'Şehirlerarası Taşıma',
     img: 'sehirlerarasi',
-    metaTitle: 'Kaskolu Şehirlerarası Araç Taşıma | 7/24 Oto Kurtarıcı',
+    metaTitle: 'Güvenli Şehirlerarası Araç Taşıma | 7/24 Oto Kurtarıcı',
     metaDescription: 'İstanbul çıkışlı Türkiye geneli sigortalı şehirlerarası oto taşıma. Tekli ekspres VIP çekici ve planlı çoklu nakliye, canlı konum takibi ve sabit fiyat.',
-    summary: 'İstanbul’dan Türkiye’nin 81 iline ve şehir dışından İstanbul’a sözleşmeli, taşıma kaskolu, tekli ekspres veya planlı şehirlerarası araç nakliyesi.',
+    summary: 'İstanbul’dan Türkiye’nin 81 iline ve şehir dışından İstanbul’a sözleşmeli, taşıma hasarsız, tekli ekspres veya planlı şehirlerarası araç nakliyesi.',
     features: [
-      'Emtia ve taşıyıcı sorumluluk sigortası kapsamında güvenli nakliye',
+      'güvenli taşıma ve taşıyıcı sorumluluk sigortası kapsamında güvenli nakliye',
       'Acil durumlar için aynı gün çıkışlı tekli ekspres VIP çekici',
       'Yükleme ve indirme anında 8 açılı fotoğraflı hasar-kilometre tutanağı',
       'Yol boyunca WhatsApp canlı konum paylaşımı ve sabit fiyat sözleşmesi'
@@ -889,7 +889,7 @@ module.exports = [
         h2: 'Sigortalı Sözleşme, Fotoğraflı Tutanak ve Canlı Konum Takibi',
         paragraphs: [
           'Yüzlerce kilometrelik uzun yol nakliyesinde en önemli unsur şeffaf kayıt ve yasal güvencedir. Aracınızı teslim alırken operatörümüz araç ruhsat bilgilerini, mevcut kilometre saatini, yakıt seviyesini ve kaporta üzerindeki varsa önceki çizikleri teslim tutanağına işler; sekiz farklı açıdan çekilen yüksek çözünürlüklü fotoğrafları WhatsApp üzerinden sizinle paylaşır.',
-          'Taşıma başlamadan önce emtia taşıma sigortası poliçesi düzenlenir. Yolculuk boyunca aracınızın nerede olduğunu merak etmemeniz için canlı konum paylaşımı veya düzenli güzergah bilgilendirmesi yapılır. Varış şehrinde aracı siz ya da yetkilendirdiğiniz bir yakınınız teslim alabilir; araç indirildiğinde son kontrol yapılarak tutanak karşılıklı kapatılır. Özellikle farklı bir şehirdeki servise bırakılacak arızalı otomobillerde, servis kabul sorumlusuyla önceden telefon iletişimi kurularak kapıda bekleme yaşanmadan indirme ve anahtar teslimi gerçekleştirilir.'
+          'Taşıma başlamadan önce güvenli taşıma taşıma sigortası poliçesi düzenlenir. Yolculuk boyunca aracınızın nerede olduğunu merak etmemeniz için canlı konum paylaşımı veya düzenli güzergah bilgilendirmesi yapılır. Varış şehrinde aracı siz ya da yetkilendirdiğiniz bir yakınınız teslim alabilir; araç indirildiğinde son kontrol yapılarak tutanak karşılıklı kapatılır. Özellikle farklı bir şehirdeki servise bırakılacak arızalı otomobillerde, servis kabul sorumlusuyla önceden telefon iletişimi kurularak kapıda bekleme yaşanmadan indirme ve anahtar teslimi gerçekleştirilir.'
         ]
       },
       {

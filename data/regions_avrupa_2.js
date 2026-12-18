@@ -123,7 +123,7 @@ module.exports = [
         h2: 'Cevizlibağ İş Merkezleri, Kapalı Garajlar ve Gece Nöbeti',
         paragraphs: [
           'Cevizlibağ çevresindeki yeni iş merkezleri, hastane kampüsleri, Maltepe caddesi plazaları ve öğrenci yurtlarının yeraltı otoparklarında aküsü boşalan veya elektronik anahtar hatası veren binek otomobiller için düşük tavanlı kurtarıcı ve taşınabilir akü takviye cihazı bulunduruyoruz. Kapalı otopark içinde yürütülemeyen araçlar dar spiral rampalardan tekerlekli aparatlarla önce açık alana çıkarılır, ardından uzun mesafeye gidecekse kayar kasaya alınır. Bu aşamada kolon kenarları ve otopark bariyer mesafesi ikinci bir gözetmen gözüyle takip edilerek en ufak sürtünme riski dahi ortadan kaldırılır.',
-          'Silivrikapı, Pazartekke, Şehremini geçişi ve Topkapı sur kenarı boyunca gece saatlerinde yaşanan tüm arızalarda sabit fiyat teyidiyle şeffaf hizmet sunuyoruz. Yükleme öncesinde konuşulan rakam yolculuk bitiminde değişmez; resmi fatura ihtiyacı olan kurumsal filo ve kasko müşterileri için belge aynı gün düzenlenir. Ayrıca akşam saatlerinde Aksaray alt geçidinde yakıtı biten veya lastiği yarılan sürücüler için de yerinde güvenli şerit ikazı kurularak hızlı aktarım yapılır.'
+          'Silivrikapı, Pazartekke, Şehremini geçişi ve Topkapı sur kenarı boyunca gece saatlerinde yaşanan tüm arızalarda sabit fiyat teyidiyle şeffaf hizmet sunuyoruz. Yükleme öncesinde konuşulan rakam yolculuk bitiminde değişmez; resmi fatura ihtiyacı olan kurumsal filo ve sigorta/kurumsal müşterileri için belge aynı gün düzenlenir. Ayrıca akşam saatlerinde Aksaray alt geçidinde yakıtı biten veya lastiği yarılan sürücüler için de yerinde güvenli şerit ikazı kurularak hızlı aktarım yapılır.'
         ]
       }
     ],
@@ -145,8 +145,8 @@ module.exports = [
         a: 'Aracınızı dilerseniz ikamet adresinizin önüne, dilerseniz nöbetçi servis otoparkına ya da sabah ustanız açılana kadar güvenle teslim edileceği bir noktaya çekebiliriz.'
       },
       {
-        q: 'Kaskolu araçlar için çekici faturası düzenliyor musunuz?',
-        a: 'Evet. Hizmet bitiminde kasko şirketinizden yol yardım geri ödemesi alabilmeniz için gerekli resmi belge ve detayları eksiksiz olarak paylaşıyoruz.'
+        q: 'güvenli araçlar için çekici faturası düzenliyor musunuz?',
+        a: 'Evet. Hizmet bitiminde sigorta/kurumsal şirketinizden yol yardım geri ödemesi alabilmeniz için gerekli resmi belge ve detayları eksiksiz olarak paylaşıyoruz.'
       }
     ],
     nearbySlugs: ['fatih', 'zeytinburnu', 'bayrampasa', 'eyupsultan', 'gungoren', 'e5-d100']
@@ -348,7 +348,7 @@ module.exports = [
         h2: 'Sinan Erdem Çevresi, Ataköy E-5 Yan Yolu ve Sabit Fiyatlı Sevk',
         paragraphs: [
           'Sinan Erdem Spor Salonu etkinlik çıkışları, Ataköy Olimpiyatevi kavşağı, Bakırköy-Ataköy köprülü geçişi ve E-5 yan yol kollarında yoğun dur-kalk trafiği yaşanır. Bu kesimde soğutma suyu kaçağı, şanzıman ısınması, fren hidroliği uyarısı veya yakıt sistemi hatası nedeniyle duran araçlar için 0543 604 45 99 hattına ulaşmanız yeterlidir. Aracınız Bakırköy, Basın Ekspres, Maslak veya İstanbul genelindeki yetkili servise sabit fiyat teyidiyle ulaştırılır.',
-          'Araç içi kamera, vale teslimatı, sıfır kilometre bayi aktarımı veya kasko şirketine sunulacak görsel kayıt hassasiyeti bulunan müşterilerimiz için yükleme ve indirme aşamaları eksiksiz fotoğraflanarak paylaşılır. Teslim noktasında aracın çevresi birlikte kontrol edilerek servis danışmanına ya da vekilinize resmi teslimat yapılır.'
+          'Araç içi kamera, vale teslimatı, sıfır kilometre bayi aktarımı veya sigorta/kurumsal şirketine sunulacak görsel kayıt hassasiyeti bulunan müşterilerimiz için yükleme ve indirme aşamaları eksiksiz fotoğraflanarak paylaşılır. Teslim noktasında aracın çevresi birlikte kontrol edilerek servis danışmanına ya da vekilinize resmi teslimat yapılır.'
         ]
       }
     ],
@@ -423,7 +423,7 @@ module.exports = [
         h2: 'Florya ve Yeşilköy’de Motosiklet, Akü ve Özel Transfer Hizmeti',
         paragraphs: [
           'Sahil hattında hafta sonları yoğunlaşan motosiklet kullanıcıları için özel ön tekerlek kızağı ve yumuşak gergi kemerleriyle devrilme riski olmadan taşıma yapıyoruz. Büyük hacimli touring, racing ve scooter motosikletler kaymaz rampa üzerinde dengelenerek tek noktaya aşırı yük bindirilmeden ve grenaj yüzeyine temas etmeden sabitlenir.',
-          'Florya ve Yeşilköy çıkışlı tüm binek, SUV, elektrikli ve lüks araç aktarımlarında mesafe bazlı sabit fiyat politikası uygulanır. Aracınız ister Küçükçekmece, İkitelli ve Basın Ekspres yetkili servislerine, ister İstanbul dışı bir ile gidecek olsun işlem başlamadan tek rakam onaylanır; kasko geri ödemesi için fatura düzenlenerek güvenle teslim edilir.'
+          'Florya ve Yeşilköy çıkışlı tüm binek, SUV, elektrikli ve lüks araç aktarımlarında mesafe bazlı sabit fiyat politikası uygulanır. Aracınız ister Küçükçekmece, İkitelli ve Basın Ekspres yetkili servislerine, ister İstanbul dışı bir ile gidecek olsun işlem başlamadan tek rakam onaylanır; sigorta/kurumsal geri ödemesi için fatura düzenlenerek güvenle teslim edilir.'
         ]
       }
     ],
@@ -798,7 +798,7 @@ module.exports = [
         h2: 'Metris TEM Bağlantısı ve Esenler Çıkışlı Şehirlerarası Oto Taşıma',
         paragraphs: [
           'Esenler Davutpaşa Caddesi devamı, Kemer viyadüğü ile Metris-TEM bağlantısı üzerinden çevre illere uzanan uzun yol güzergahlarında motor, soğutma veya elektrik aksamında yürümeye engel arıza tespit edilen araçlar kayar platforma dört noktadan güvenle sabitlenir. Yol üzerindeki akaryakıt istasyonlarında, dinlenme ceplerinde veya otoyol bağlantı kollarında bekleyen sürücülere gece gündüz fark etmeksizin aynı hızla ulaşılır.',
-          'Hem İstanbul içindeki tüm yetkili ve özel servis aktarımlarında hem de Ankara, Bursa, İzmir, Kocaeli, Sakarya ve Edirne gibi şehirlerarası rotalarda tekli kayar kasalı kurtarıcılarla işlem öncesi sabit fiyat teyidi veriyoruz. Yolda ek masraf çıkarılmadan, kasko ve filo faturalandırmasına uygun belgelerle doğrudan dilediğiniz adrese teslimat sağlıyoruz.'
+          'Hem İstanbul içindeki tüm yetkili ve özel servis aktarımlarında hem de Ankara, Bursa, İzmir, Kocaeli, Sakarya ve Edirne gibi şehirlerarası rotalarda tekli kayar kasalı kurtarıcılarla işlem öncesi sabit fiyat teyidi veriyoruz. Yolda ek masraf çıkarılmadan, sigorta/kurumsal ve filo faturalandırmasına uygun belgelerle doğrudan dilediğiniz adrese teslimat sağlıyoruz.'
         ]
       }
     ],
@@ -859,7 +859,7 @@ module.exports = [
         h2: 'TEM Bağcılar Kavşağı ve Medipol Çevresinde Kazalı Kurtarma',
         paragraphs: [
           'TEM Otoyolu Bağcılar ve Göztepe bağlantı kolları ile Medipol Mega Üniversite Hastanesi ve Bağcılar Eğitim Araştırma Hastanesi çevresi gün boyunca yüksek hızlı geçişler ve yoğun kavşak birleşimleri barındırır. Ani frenleme sonucu meydana gelen maddi hasarlı kazalarda ön takımı kilitlenen, direksiyon kutusu hasar alan veya bariyere temas eden araçların sıradan halat çekimiyle yürütülmesi mümkün değildir. Olay yerine ulaştığımız anda reflektör ikazlarıyla güvenli şerit koridoru açıp aracın hasar durumuna en uygun kaldırma ekipmanını hazırlıyoruz.',
-          'Bu tür vakalarda ahtapot vinçli veya kızaklı kayar kasa araçlarımızı olay yerine yönlendiriyoruz. Aracın dört tekerleğinden dengeli biçimde kaldırılıp platforma alınması sayesinde kaporta, şasi ve alt koruma aksamında ikinci bir hasar oluşmaz. Yükleme sırasında yola dökülen parça ve sıvılara karşı çevre güvenliği gözetilir. Kaza tutanağı tamamlandıktan sonra kasko veya sigorta anlaşmalı yetkili servise kadar aracın tüm gövde güvenliği tekerlek takozlarıyla korunur.'
+          'Bu tür vakalarda ahtapot vinçli veya kızaklı kayar kasa araçlarımızı olay yerine yönlendiriyoruz. Aracın dört tekerleğinden dengeli biçimde kaldırılıp platforma alınması sayesinde kaporta, şasi ve alt koruma aksamında ikinci bir hasar oluşmaz. Yükleme sırasında yola dökülen parça ve sıvılara karşı çevre güvenliği gözetilir. Kaza tutanağı tamamlandıktan sonra sigorta/kurumsal veya sigorta anlaşmalı yetkili servise kadar aracın tüm gövde güvenliği tekerlek takozlarıyla korunur.'
         ]
       },
       {

@@ -109,7 +109,7 @@ module.exports = [
         h2: 'Capitol AVM, Plaza ve Hastane Kapalı Otoparklarından Hassas Çıkarma',
         paragraphs: [
           'Bölgedeki iş merkezleri, Capitol AVM ve Acıbadem Altunizade Hastanesi çevresindeki çok katlı yeraltı otoparkları dar spiral rampalara ve düşük tavan geçişlerine sahiptir. Elektrikli ya da yeni nesil otomatik araçların aküsü tamamen boşaldığında vites kolu boşa alınamaz ve direksiyon kilidi açılmaz. Sıradan çekiciler tavan yüksekliği sebebiyle bu katlara inemediği için yanlış çekim girişimleri tampon ve alt takım hasarına yol açabilir.',
-          'Ekibimiz kapalı garaj operasyonlarında kompakt yüksekliğe sahip çekici ve dört tekerlekli rulmanlı paten takımıyla doğrudan aracın park ettiği kata iner. Aracı kolonlara santimetre mesafede dahi olsa sürüklemeden döndürüp rampa çıkışına hizalar, açık alana ulaştırdıktan sonra uzun yol veya servis nakline uygun kayar kasaya aktarır. Kurumsal filo araçları ve kasko destekli çekimler için anında fatura ve teslim tutanağı düzenlenir.'
+          'Ekibimiz kapalı garaj operasyonlarında kompakt yüksekliğe sahip çekici ve dört tekerlekli rulmanlı paten takımıyla doğrudan aracın park ettiği kata iner. Aracı kolonlara santimetre mesafede dahi olsa sürüklemeden döndürüp rampa çıkışına hizalar, açık alana ulaştırdıktan sonra uzun yol veya servis nakline uygun kayar kasaya aktarır. Kurumsal filo araçları ve sigorta/kurumsal destekli çekimler için anında fatura ve teslim tutanağı düzenlenir.'
         ]
       },
       {
@@ -416,14 +416,14 @@ module.exports = [
         h2: 'Göztepe, Bostancı ve Ümraniye Oto Sanayi Sitelerine Hızlı Aktarım',
         paragraphs: [
           'Libadiye ve Kısıklı’nın merkezi konumu sayesinde aracınızı arıza sonrası en yakın yetkili servise ya da kendi ustanıza ulaştırmak oldukça kısadır. E-5 Göztepe Köprüsü üzerinden Bostancı Oto Sanayi ve Kartal yetkili servislerine, Alemdağ Caddesi üzerinden ise Ümraniye Kadosan ve İMES sanayi bölgesine tek seferde, aktarmasız taşıma gerçekleştiriyoruz.',
-          'Fiyat şeffaflığı gereği 0543 604 45 99 hattımızı aradığınızda bulunduğunuz blok/cadde ve gidilecek servis adresine göre sabit ücret onaylanır. Ticari panelvanlardan lüks SUV modellere kadar tüm araç tiplerinde kaskolu ve tutanaklı taşıma güvencesiyle 7/24 yanınızdayız.'
+          'Fiyat şeffaflığı gereği 0543 604 45 99 hattımızı aradığınızda bulunduğunuz blok/cadde ve gidilecek servis adresine göre sabit ücret onaylanır. Ticari panelvanlardan lüks SUV modellere kadar tüm araç tiplerinde güvenli ve tutanaklı taşıma güvencesiyle 7/24 yanınızdayız.'
         ]
       },
       {
         h2: 'Ünalan, Esatpaşa ve Fetih Mahallesi Bağlantılarında Yerinde Yol Yardım',
         paragraphs: [
           'Libadiye’nin Ataşehir ve Kadıköy sınırına açılan Ünalan, Esatpaşa ve Fetih Mahallesi sokaklarında her arıza mutlaka servis çekimi gerektirmez. Akşam mesai çıkışı otoparkta aküsü zayıflayan, kaldırım kenarında lastiği yarılan veya şifreli bijon yüzünden stepnesini takamayan sürücülere mobil yol yardım desteğiyle vakit kazandırıyoruz. Yerinde çözüm mümkün olmadığında ise aynı ekip vakit kaybetmeden aracı kayar kasaya yükler.',
-          'Müşterilerimizin çoğu iş yoğunluğu sebebiyle çekiciye eşlik edemeyebiliyor. Bu durumda aracı teslim alırken dört açıdan fotoğraf çekiyor, servis danışmanının adına resmi teslim tutanağı düzenleyip size WhatsApp üzerinden iletiyoruz. Kısıklı’dan Ünalan’a uzanan bu yoğun koridorda araç güvenliğiniz ilk dakikadan son teslime kadar kayıt altında tutulur. Özellikle Libadiye Kavşağı ile Küçük Çamlıca eteklerinde akşam saatlerinde yaşanan şanzıman arızaları, su kaynatma ve ani lastik yarılmalarında ikinci bir araca çarpmayı önlemek için yüksek görünürlüklü uyarı konileriyle çalışma alanı güvene alınır. Hem bireysel sürücüler hem de bölgedeki plazalara bağlı kiralık filo araçları için kasko geri ödemesine uygun faturalı, sabit fiyatlı ve aktarmasız taşıma hizmeti sunarak süreci zahmetsiz hale getiriyoruz.'
+          'Müşterilerimizin çoğu iş yoğunluğu sebebiyle çekiciye eşlik edemeyebiliyor. Bu durumda aracı teslim alırken dört açıdan fotoğraf çekiyor, servis danışmanının adına resmi teslim tutanağı düzenleyip size WhatsApp üzerinden iletiyoruz. Kısıklı’dan Ünalan’a uzanan bu yoğun koridorda araç güvenliğiniz ilk dakikadan son teslime kadar kayıt altında tutulur. Özellikle Libadiye Kavşağı ile Küçük Çamlıca eteklerinde akşam saatlerinde yaşanan şanzıman arızaları, su kaynatma ve ani lastik yarılmalarında ikinci bir araca çarpmayı önlemek için yüksek görünürlüklü uyarı konileriyle çalışma alanı güvene alınır. Hem bireysel sürücüler hem de bölgedeki plazalara bağlı kiralık filo araçları için sigorta/kurumsal geri ödemesine uygun faturalı, sabit fiyatlı ve aktarmasız taşıma hizmeti sunarak süreci zahmetsiz hale getiriyoruz.'
         ]
       }
     ],
@@ -445,8 +445,8 @@ module.exports = [
         a: 'Panelvan, minibüs ve hafif ticari araçlar için güçlendirilmiş uzun şasi kayar kasa çekicilerimizle 7/24 hizmet veriyoruz.'
       },
       {
-        q: 'Kasko poliçemdeki yol yardım hakkı için fatura düzenleniyor mu?',
-        a: 'Tüm çekim işlemlerinde plaka, tarih ve güzergah bilgilerini içeren resmi fatura düzenleyip kasko geri ödeme sürecinizde kullanmanız için teslim ediyoruz.'
+        q: 'sigorta/kurumsal poliçemdeki yol yardım hakkı için fatura düzenleniyor mu?',
+        a: 'Tüm çekim işlemlerinde plaka, tarih ve güzergah bilgilerini içeren resmi fatura düzenleyip sigorta/kurumsal geri ödeme sürecinizde kullanmanız için teslim ediyoruz.'
       }
     ],
     nearbySlugs: ['camlica', 'altunizade', 'uskudar', 'acibadem', 'umraniye', 'kadikoy']
@@ -498,7 +498,7 @@ module.exports = [
         h2: 'Poyrazköy, Akbaba ve Bozhane Köylerinde Karavan, 4x4 ve Motosiklet Çekimi',
         paragraphs: [
           'Hafta sonu kaçamaklarının popüler rotaları olan Poyrazköy, Anadolu Feneri, Akbaba ve Bozhane köy yollarında yalnızca binek otomobiller değil; tur motosikletleri, kamp karavanları ve arazi araçları da zaman zaman mekanik arıza ya da arazi saplanması yaşar. Dar köy yollarına manevra yapabilen kurtarıcılarımız, motosikletler için özel ön tekerlek kıskacı ve karavanlar için ağırlık dengeli uzun platform donanımıyla sahaya çıkar.',
-          'Gece aydınlatmasının zayıf olduğu Karadeniz kıyısı köy yollarında telefonla tarif vermekte zorlandığınızda WhatsApp konum pini göndermeniz yeterlidir. Operatörlerimiz GPS koordinatından doğrudan bulunduğunuz noktaya ulaşır, hem aracınızı hem de yolcuları güvenli kabin eşliğinde merkeze ya da servis kapısına kadar ulaştırır. Polonezköy tabiat parkı çevresinde yağış sonrası yumuşayan toprak bankete oturan, Riva plaj yolunda kuma gömülen veya Dereseki–Akbaba virajlarında rot kolu kırılan araçlarda ahtapot vinç ve tekstil sapan tekniğiyle sıfır gövde hasarıyla kurtarma yapılır. Ayrıca Beykoz’daki müstakil ev ve çiftlik yollarında uzun süre çalışmayan araçların bakım veya muayene öncesi sanayiye nakli için randevulu kayar kasa çekici planlaması da sunuyoruz. Yalıköy’den Cumhuriyetköy’e kadar her noktada kaskolu, tutanaklı ve net fiyatlı kurtarma desteği 7/24 elinizin altındadır.'
+          'Gece aydınlatmasının zayıf olduğu Karadeniz kıyısı köy yollarında telefonla tarif vermekte zorlandığınızda WhatsApp konum pini göndermeniz yeterlidir. Operatörlerimiz GPS koordinatından doğrudan bulunduğunuz noktaya ulaşır, hem aracınızı hem de yolcuları güvenli kabin eşliğinde merkeze ya da servis kapısına kadar ulaştırır. Polonezköy tabiat parkı çevresinde yağış sonrası yumuşayan toprak bankete oturan, Riva plaj yolunda kuma gömülen veya Dereseki–Akbaba virajlarında rot kolu kırılan araçlarda ahtapot vinç ve tekstil sapan tekniğiyle sıfır gövde hasarıyla kurtarma yapılır. Ayrıca Beykoz’daki müstakil ev ve çiftlik yollarında uzun süre çalışmayan araçların bakım veya muayene öncesi sanayiye nakli için randevulu kayar kasa çekici planlaması da sunuyoruz. Yalıköy’den Cumhuriyetköy’e kadar her noktada hasarsız, tutanaklı ve net fiyatlı kurtarma desteği 7/24 elinizin altındadır.'
         ]
       }
     ],
@@ -573,7 +573,7 @@ module.exports = [
         h2: 'Göksu Evleri, Çavuşbaşı ve Otağtepe Bağlantılarında Kurumsal ve Bireysel Destek',
         paragraphs: [
           'Kavacık’ın hemen çevresindeki Göksu Evleri, Çavuşbaşı Caddesi ve Otağtepe sırtları hem yoğun site yerleşimi hem de Ümraniye–Çekmeköy kestirme geçişi nedeniyle sabah ve akşam saatlerinde yüksek araç hacmi taşır. Bu ara yollarda özellikle yağışlı günlerde çukura düşüp jant kıran veya hararet göstergesi yükselen araçlara vakit kaybetmeden ulaşarak çekim ya da yerinde lastik desteği sunuyoruz.',
-          'Bölgedeki şirket araçları için kasko ve filo prosedürlerine tam uyumlu çalışıyoruz. Araç tesliminde kilometre, hasar durumu ve anahtar teslim bilgisini içeren düzenli belge oluşturarak hem bireysel araç sahiplerinin hem de kurumsal filo yöneticilerinin sonradan hiçbir evrak eksikliği yaşamamasını sağlıyoruz. Yeni Riva Yolu başlangıcı ile TEM Kavacık katılım rampasında gece geç saatlerde yaşanan alternatör arızası, debriyaj hidroliği boşalması veya çift lastik patlaması vakalarında nöbetçi kayar kasa araçlarımız 10–15 dakika içinde olay yerine iner. Sürücü ve yolcular yüksek hızlı otoyol kenarında tehlike altında beklemeden konforlu kabinle güvenli biçimde istedikleri adrese taşınır; işlem öncesi telefonda teyit edilen sabit tutar dışında hiçbir ek masraf talep edilmez.'
+          'Bölgedeki şirket araçları için sigorta/kurumsal ve filo prosedürlerine tam uyumlu çalışıyoruz. Araç tesliminde kilometre, hasar durumu ve anahtar teslim bilgisini içeren düzenli belge oluşturarak hem bireysel araç sahiplerinin hem de kurumsal filo yöneticilerinin sonradan hiçbir evrak eksikliği yaşamamasını sağlıyoruz. Yeni Riva Yolu başlangıcı ile TEM Kavacık katılım rampasında gece geç saatlerde yaşanan alternatör arızası, debriyaj hidroliği boşalması veya çift lastik patlaması vakalarında nöbetçi kayar kasa araçlarımız 10–15 dakika içinde olay yerine iner. Sürücü ve yolcular yüksek hızlı otoyol kenarında tehlike altında beklemeden konforlu kabinle güvenli biçimde istedikleri adrese taşınır; işlem öncesi telefonda teyit edilen sabit tutar dışında hiçbir ek masraf talep edilmez.'
         ]
       }
     ],
@@ -798,7 +798,7 @@ module.exports = [
         h2: 'Ağva Göksu–Yeşilçay, Ovacık ve Teke Hattında Karavan ile Planlı Transfer',
         paragraphs: [
           'Ağva’da Göksu ve Yeşilçay dereleri boyunca konumlanan butik oteller ile Ovacık, Teke ve Yeşilvadi köy güzergahları yaz-kış yoğun ziyaretçi çeker. Bu uzak kırsal kesimlerde otomobillerin yanında motokaravanlar, tekne römorkları, off-road arazi araçları ve ticari dağıtım kamyonetleri için de güçlü kurtarıcı desteği sağlıyoruz.',
-          'Acil yol arızalarının dışında, Şile’deki yazlığınızda uzun süre yatan ve muayene ya da periyodik bakım için İstanbul’a getirmek istediğiniz araçlarda randevulu, tek araçlık güvenli taşıma planlayabilirsiniz. Operatörlerimiz aracınızı adresinizden tutanakla teslim alır ve şehir içi servisinize ya da Kocaeli–Sakarya istikametindeki istediğiniz noktaya zamanında ulaştırır. Ayrıca Şile Feneri çevresi, Çayırbaşı ve Ahmetli rampalarında gece saatlerinde yakıtı biten, marş basmayan veya lastiği yarılan sürücülere mobil yol yardım desteğiyle de yardımcı oluyoruz. Tüm uzun yol taşımalarında ağır hizmet tipi tekerlek gerdirme kemerleri ve kaskolu nakliye güvencesiyle aracınızın her kilometrede emniyette kalmasını sağlıyoruz.'
+          'Acil yol arızalarının dışında, Şile’deki yazlığınızda uzun süre yatan ve muayene ya da periyodik bakım için İstanbul’a getirmek istediğiniz araçlarda randevulu, tek araçlık güvenli taşıma planlayabilirsiniz. Operatörlerimiz aracınızı adresinizden tutanakla teslim alır ve şehir içi servisinize ya da Kocaeli–Sakarya istikametindeki istediğiniz noktaya zamanında ulaştırır. Ayrıca Şile Feneri çevresi, Çayırbaşı ve Ahmetli rampalarında gece saatlerinde yakıtı biten, marş basmayan veya lastiği yarılan sürücülere mobil yol yardım desteğiyle de yardımcı oluyoruz. Tüm uzun yol taşımalarında ağır hizmet tipi tekerlek gerdirme kemerleri ve hasarsız nakliye güvencesiyle aracınızın her kilometrede emniyette kalmasını sağlıyoruz.'
         ]
       }
     ],

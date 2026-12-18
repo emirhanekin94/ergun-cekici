@@ -44,7 +44,7 @@ function buildUniqueRegionSteps(r, idx) {
     [
       { t: `${r.district} Operatör Teyidi`, d: `Arıza veya kaza bilgisini iletmenizle birlikte ${r.name} bölgesi için şeffaf tarife onaylanır.` },
       { t: 'Hızlı Yerel İntikal', d: `${a0} aksında görevli ekibimiz reflektör ve güvenlik ışıklarıyla ${r.eta} aralığında sahaya varır.` },
-      { t: 'Kaskolu Sabitleme', d: 'Taşıma emtia güvencesi altında jant dostu spanzetlerle platform üzerinde tam denge sağlanır.' },
+      { t: '4 Nokta Sabitleme', d: 'Taşıma Hasarsız Taşıma altında jant dostu spanzetlerle platform üzerinde tam denge sağlanır.' },
       { t: 'Güvenli İndirme', d: 'İstanbul’un dilediğiniz sanayi sitesine veya otoparkına hasarsız teslimat gerçekleştirilir.' }
     ],
     [
@@ -69,7 +69,7 @@ function buildUniqueRegionSteps(r, idx) {
       { t: `${r.name} İhbar & Ekipman Seçimi`, d: `Binek, SUV, motosiklet ya da ticari sınıfa göre ${r.name} sahasına uygun kurtarıcı belirlenir.` },
       { t: 'Doğrudan Konuma İniş', d: `${a2} yönünden yaklaşan sürücümüz canlı konumunuzu takip ederek ortalama ${r.eta} içinde ulaşır.` },
       { t: 'Hidrolik Kasa Operasyonu', d: 'Sıfır darbe prensibiyle araç platforma çıkarılır ve yol boyunca sarsıntısız biçimde taşınır.' },
-      { t: 'Şeffaf Kapanış', d: 'Anlaşılan sabit fiyatla işlem sonlanır; kasko dosyası için resmi fatura düzenlenir.' }
+      { t: 'Şeffaf Kapanış', d: 'Anlaşılan sabit fiyatla işlem sonlanır; kurumsal muhasebe için resmi fatura düzenlenir.' }
     ],
     [
       { t: '7/24 Canlı Fiyat Onayı', d: `${r.name} sınırlarındaki arızanız için gece veya gündüz fark etmeksizin net fiyat verilir.` },
@@ -112,7 +112,7 @@ function buildUniqueRegionTable(r, idx) {
     [
       ['Otomatik Vites Binek', 'P konumu kilitli tekerlek taşıyıcı', 'Şanzıman dişlilerini koruyan tam platform taşıma'],
       ['Kazalı / Yürüyemez Araç', 'Ahtapot vinçli 4 askılı kurtarıcı', 'Tekerleği kopuk veya sıkışmış araçlara kaldırma'],
-      ['Lüks Segment Otomobil', 'Korumalı jant kayışlı kapalı protokol', `${r.name} lokasyonundan yetkili servise kaskolu nakil`],
+      ['Lüks Segment Otomobil', 'Korumalı jant kayışlı kapalı protokol', `${r.name} lokasyonundan yetkili servise Güvenli Nakil`],
       ['Kamyonet & İş Aracı', 'Ağır hizmet hidrolik kurtarma kasası', 'Yük dengeli profesyonel yol güvenlik şeridi']
     ],
     [
@@ -168,8 +168,8 @@ function buildHome() {
       a: 'Filomuzda tavan yüksekliği 1.95 metreye kadar inebilen özel alçak kabinli kapalı otopark kurtarıcıları mevcuttur. Dar rampalı rezidans ve AVM garajlarından aracı dışarı alıp kayar kasaya aktarıyoruz.'
     },
     {
-      q: 'Kasko poliçesi için fatura ve kredi kartı ile ödeme seçeneğiniz var mı?',
-      a: 'Tüm çekici araçlarımızda mobil POS cihazı bulunur. Talep ettiğinizde kasko şirketinizin yol yardım geri ödemesinde kullanabileceğiniz resmi KDV’li fatura düzenlenir.'
+      q: 'kurumsal fatura için fatura ve kredi kartı ile ödeme seçeneğiniz var mı?',
+      a: 'Tüm çekici araçlarımızda mobil POS cihazı bulunur. Talep ettiğinizde kurumsal muhasebe veya bireysel gider kayıtlarınızda kullanabileceğiniz resmi KDV’li fatura düzenlenir.'
     }
   ];
 
@@ -251,7 +251,7 @@ function buildHome() {
 
   const html = `${p.renderHead({
     title: 'İstanbul Oto Çekici & 7/24 Yol Yardım | 7/24 Oto Kurtarıcı',
-    description: 'İstanbul Anadolu ve Avrupa Yakası’nda 100 bölge ve tüm otoyollarda 7/24 kaskolu kayar kasa çekici. 10-15 dakikada intikal, telefonda sabit fiyat: 0543 604 45 99.',
+    description: 'İstanbul Anadolu ve Avrupa Yakası’nda 100 bölge ve tüm otoyollarda 7/24 profesyonel kayar kasa çekici. 10-15 dakikada intikal, telefonda sabit fiyat: 0543 604 45 99.',
     canonical: `${biz.domain}/`,
     heroBase: 'hero-istanbul',
     schemaObj
@@ -261,7 +261,7 @@ ${p.renderHeader('home')}
   <section class="hero-section">
     <div class="container">
       <div class="hero-editorial-head">
-        <h1>İstanbul 7/24 Oto Çekici <span class="hero-h1-muted">&amp; Kaskolu Kurtarma</span></h1>
+        <h1>İstanbul 7/24 Oto Çekici <span class="hero-h1-muted">&amp; Profesyonel Kurtarma</span></h1>
       </div>
 
       <div class="hero-grid">
@@ -270,16 +270,6 @@ ${p.renderHeader('home')}
         </div>
 
         <div class="hero-bento-panel">
-          <div class="hero-telemetry">
-            <span>41.0246°N · 29.1086°E</span>
-            <span>100 BÖLGE · 7/24</span>
-          </div>
-          <p class="hero-lead">Anadolu ve Avrupa Yakası’nın 100 merkezi noktasında, TEM, E-5 ve Kuzey Marmara Otoyolu’nda hidrolik kayar kasa, ahtapot vinç ve kapalı otopark filomuzla yanınızdayız.</p>
-          <div class="hero-key-pillars">
-            <span class="pillar-pill">${p.ICONS.clock} 10–15 Dk İntikal</span>
-            <span class="pillar-pill">${p.ICONS.shield} %100 Kaskolu</span>
-            <span class="pillar-pill">${p.ICONS.card} Sabit Fiyat</span>
-          </div>
           <div class="direct-call-strip">
             <a href="tel:${biz.phoneHref}" class="direct-call-btn" data-call-placement="hero_orta_arama_butonu">
               ${p.ICONS.phone}
@@ -288,6 +278,7 @@ ${p.renderHeader('home')}
               <span>Hemen Ara</span>
             </a>
           </div>
+          <p class="hero-lead">Anadolu ve Avrupa Yakası’nın 100 merkezi noktasında, TEM, E-5 ve Kuzey Marmara Otoyolu’nda hidrolik kayar kasa, ahtapot vinç ve kapalı otopark filomuzla yanınızdayız.</p>
           <div class="hero-desktop-actions">
             <button type="button" class="btn btn-wa btn-send-location" data-region="İstanbul">
               ${p.ICONS.whatsapp}
@@ -381,11 +372,11 @@ ${p.renderHeader('home')}
       <div class="section-head">
         <span class="section-kicker">04 // Neden 7/24 Oto Kurtarıcı?</span>
         <h2>Kurumsal Güven ve Sıfır Hasar Standartlarımız</h2>
-        <p>Yolda kalma stresini dürüst fiyat politikası, donanımlı kayar kasa filosu ve taşıma kaskosu ile güvene dönüştürüyoruz.</p>
+        <p>Yolda kalma stresini dürüst fiyat politikası, donanımlı kayar kasa filosu ve Hasarsız Taşıma ile güvene dönüştürüyoruz.</p>
       </div>
       <div class="why-split">
         <div class="why-visual">
-          <img src="/images/luks-tasima.webp" alt="7/24 Oto Kurtarıcı kaskolu araç taşıma filosu" width="800" height="600" loading="lazy" decoding="async">
+          <img src="/images/luks-tasima.webp" alt="7/24 Oto Kurtarıcı Hasarsız Araç Taşıma filosu" width="800" height="600" loading="lazy" decoding="async">
         </div>
         ${p.renderWhyUsGrid()}
       </div>
@@ -463,7 +454,7 @@ ${p.renderHeader('home')}
       <div class="section-head">
         <span class="section-kicker">08 // Merak Edilenler</span>
         <h2>Sıkça Sorulan Sorular</h2>
-        <p>İstanbul oto çekici süresi, fiyatlandırma, kasko faturalandırması ve araç güvenliği hakkında net yanıtlar.</p>
+        <p>İstanbul oto çekici süresi, fiyatlandırma, kurumsal faturalandırması ve araç güvenliği hakkında net yanıtlar.</p>
       </div>
       ${p.renderFaqList(homeFaqs)}
     </div>
@@ -574,7 +565,7 @@ function buildRegionPages() {
     const sidebarCopy = [
       `${r.name} genelinde ${a0} hattına en yakın kayar kasa aracımız anında yönlendirilir.`,
       `${r.district} ve ${r.name} çevresindeki arızalarda telefonda net sabit fiyatla çıkış yapılır.`,
-      `${r.name} bölgesinden yetkili servise veya sanayiye kaskolu taşıma için doğrudan arayın.`,
+      `${r.name} bölgesinden yetkili servise veya sanayiye Hasarsız Taşıma için doğrudan arayın.`,
       `${a0} ve bağlantı yollarında ortalama ${r.eta} intikal süresiyle 7/24 nöbetçi filo.`
     ][idx % 4];
 
@@ -603,16 +594,6 @@ ${p.renderHeader('regions', r)}
         </div>
 
         <div class="hero-bento-panel">
-          <div class="hero-telemetry">
-            <span>${Number(r.lat).toFixed(4)}°N · ${Number(r.lng).toFixed(4)}°E</span>
-            <span>${p.esc(r.eta.toLocaleUpperCase('tr-TR'))} VARIŞ</span>
-          </div>
-          <p class="hero-lead">${p.esc(r.heroLead)}</p>
-          <div class="hero-key-pillars">
-            <span class="pillar-pill">${p.ICONS.clock} ${p.esc(r.eta)} İntikal</span>
-            <span class="pillar-pill">${p.ICONS.shield} Kaskolu Sevk</span>
-            <span class="pillar-pill">${p.ICONS.card} Sabit Fiyat</span>
-          </div>
           <div class="direct-call-strip">
             <a href="tel:${biz.phoneHref}" class="direct-call-btn" data-call-placement="hero_orta_arama_butonu">
               ${p.ICONS.phone}
@@ -621,6 +602,7 @@ ${p.renderHeader('regions', r)}
               <span>Hemen Ara</span>
             </a>
           </div>
+          <p class="hero-lead">${p.esc(r.heroLead)}</p>
           <div class="hero-desktop-actions">
             <button type="button" class="btn btn-wa btn-send-location" data-region="${p.esc(r.name)}">
               ${p.ICONS.whatsapp}
@@ -640,7 +622,7 @@ ${p.renderHeader('regions', r)}
       </div>
       <div class="assurance-item">
         <div class="assurance-ico">${p.ICONS.shield}</div>
-        <div class="assurance-txt"><strong>%100 Kaskolu</strong><span>Emtia Güvencesi</span></div>
+        <div class="assurance-txt"><strong>%100 hasarsız</strong><span>Hasarsız Taşıma</span></div>
       </div>
       <div class="assurance-item">
         <div class="assurance-ico">${p.ICONS.card}</div>
@@ -708,13 +690,6 @@ ${p.renderHeader('regions', r)}
         </div>
 
         <div class="sidebar-card">
-          <h3>${p.esc(r.name)} Ana Arterler</h3>
-          <div class="region-tags">
-            ${(r.arteries || []).map(a => `<span class="region-tag">${p.esc(a)}</span>`).join('')}
-          </div>
-        </div>
-
-        <div class="sidebar-card">
           <h3>${p.esc(r.name)} Hizmet Seçenekleri</h3>
           <div class="sidebar-links">
             ${services.slice(0, 6).map(s => `<a href="/hizmetler/${s.slug}.html"><span>${p.esc(s.shortTitle)}</span>${p.ICONS.arrow}</a>`).join('\n            ')}
@@ -765,7 +740,7 @@ function buildRegionsIndex() {
 
   const regionIndexFaqs = [
     { q: 'İstanbul’un hangi ilçelerine çekici gönderiyorsunuz?', a: `Anadolu Yakası’nda ${anadolu.length} ilçe ve semt, Avrupa Yakası’nda ${avrupa.length} ilçe ve semt ile ${otoyol.length} ana otoyol, köprü ve havalimanı koridoru dahil toplam ${regions.length} bölgede 7/24 aktif hizmet veriyoruz.` },
-    { q: 'Anadolu Yakası’ndan Avrupa Yakası’na veya tersi yönde araç çekiyor musunuz?', a: 'Evet. 15 Temmuz Şehitler Köprüsü, FSM Köprüsü ve YSS Köprüsü geçişleriyle iki yaka arasında kaskolu araç transferi yapıyoruz.' },
+    { q: 'Anadolu Yakası’ndan Avrupa Yakası’na veya tersi yönde araç çekiyor musunuz?', a: 'Evet. 15 Temmuz Şehitler Köprüsü, FSM Köprüsü ve YSS Köprüsü geçişleriyle iki yaka arasında güvenli araç transferi yapıyoruz.' },
     { q: 'Mahalle ve ara sokaklara çekici girebiliyor mu?', a: 'Dar ve yokuşlu semt sokakları için kompakt kayar kasa ve ahtapot kurtarıcı seçeneklerimizle mahalle içi arızalara sorunsuz müdahale ediyoruz.' },
     { q: 'TEM, E-5 veya Kuzey Marmara Otoyolu’nda konumumu nasıl paylaşabilirim?', a: 'WhatsApp Konum At butonuna basarak anlık GPS konumunuzu gönderin; ayrıca en yakın gişe veya kilometre levhası bilgisini eklemeniz en doğru şeritten yaklaşmamızı sağlar.' },
     { q: 'Gece yarısı veya resmi tatillerde tüm bölgelerde ekip var mı?', a: 'Evet, 7/24 Oto Kurtarıcı filosu gece vardiyasında, hafta sonlarında ve resmi tatillerde kesintisiz görev başındadır.' }
@@ -886,7 +861,7 @@ function buildServicesPages() {
     { q: 'Hangi araç tipleri için çekici ve kurtarma hizmeti veriyorsunuz?', a: 'Binek otomobiller, düşük şasili spor araçlar, elektrikli ve hibrit modeller, 4x4 SUV araçlar, motosikletler, minibüs ve hafif ticari panelvanlar için uygun kasa ve aparatlarla hizmet veriyoruz.' },
     { q: 'Sadece çekici mi yoksa yerinde akü ve lastik yol yardım da var mı?', a: 'Evet. Aracın çekilmesine gerek olmayan bitik akü veya patlak lastik durumlarında dijital akü booster ve mobil lastik destek ekibimizle yerinde çözüm sunuyoruz.' },
     { q: 'Kilitli direksiyon veya arızalı otomatik şanzıman durumunda nasıl yükleme yapılır?', a: 'Tekerlek altı taşıyıcı kızak aparatları veya 4 tekerlekten kaldıran ahtapot vinçli kurtarıcımızla şanzımana ve yürüyen aksama sıfır yük bindirerek aracınızı platforma alıyoruz.' },
-    { q: 'Şehirlerarası oto taşıma hizmetiniz kaskolu mudur?', a: 'İstanbul’dan Türkiye’nin tüm illerine yapılan tekli ve çoklu araç transferlerimiz yükleme anından teslimata kadar taşıma emtia kaskosu ve teslim tutanağı ile güvence altındadır.' },
+    { q: 'Şehirlerarası oto taşıma hizmetiniz hasarsız mudur?', a: 'İstanbul’dan Türkiye’nin tüm illerine yapılan tekli ve çoklu araç transferlerimiz yükleme anından teslimata kadar hasarsız taşıma protokolü ve teslim tutanağı ile güvence altındadır.' },
     { q: 'Fiyat teklifi alırken hangi bilgileri paylaşmalıyım?', a: 'Aracınızın marka/modeli, bulunduğu semt veya konum, gideceği adres ve arıza/kaza durumunu (tekerlekler dönüyor mu, kapalı otoparkta mı) paylaşmanız kesin fiyat için yeterlidir.' }
   ];
 
@@ -917,7 +892,7 @@ ${p.renderHeader('services')}
           <p class="hero-lead">Her araç sınıfı ve arıza türü için özel donanımlı kayar kasa, ahtapot vinç, alçak tavan kapalı otopark ve mobil yol yardım çözümleri.</p>
           <div class="hero-key-pillars">
             <span class="pillar-pill">${p.ICONS.truck} 10 Hizmet Sınıfı</span>
-            <span class="pillar-pill">${p.ICONS.shield} %100 Kaskolu</span>
+            <span class="pillar-pill">${p.ICONS.shield} %100 hasarsız</span>
             <span class="pillar-pill">${p.ICONS.clock} 7/24 Nöbetçi</span>
           </div>
         </div>
@@ -1326,7 +1301,7 @@ ${p.renderHeader('blog')}
       <aside class="sidebar-stack">
         <div class="sidebar-card sidebar-card-navy">
           <h3>Acil Çekici mi Lazım?</h3>
-          <p style="font-size:0.9rem;color:var(--muted-inv);margin-bottom:14px;">İstanbul geneli 10–15 dakikada kaskolu kayar kasa yönlendirmesi.</p>
+          <p style="font-size:0.9rem;color:var(--muted-inv);margin-bottom:14px;">İstanbul geneli 10–15 dakikada profesyonel kayar kasa yönlendirmesi.</p>
           <a href="tel:${biz.phoneHref}" class="btn btn-call" style="width:100%;margin-bottom:10px;" data-call-placement="blog_sidebar_call">${p.ICONS.phone}<span>${biz.phoneDisplay}</span></a>
           <button type="button" class="btn btn-wa btn-send-location" style="width:100%;" data-region="İstanbul">${p.ICONS.whatsapp}<span>Konum Gönder</span></button>
         </div>
@@ -1364,7 +1339,7 @@ function buildStaticPages() {
     { q: 'Galerideki fotoğraflar gerçek operasyonlara mı ait?', a: 'Evet. Kayar kasa yükleme, kapalı otopark çıkışı, ahtapot vinçli kurtarma ve otoyol sevk operasyonlarımızdan sahada çekilmiş karelerdir.' },
     { q: 'Yükleme sırasında aracın tamponu veya alt muhafazası sürter mi?', a: 'Sıfır eğime yaklaşan hidrolik kayar kasa açısı ve gerektiğinde kullanılan uzatma takozları sayesinde spor ve alçak şasili araçlar sürtme olmadan yüklenir.' },
     { q: 'Araç platform üzerinde kaç noktadan sabitlenir?', a: 'Her araç jant ve lastik yüzeyine zarar vermeyen 4 adet yüksek dayanımlı gerdirme spanzeti ile 4 tekerlekten kilitlenerek taşınır.' },
-    { q: 'Yükleme öncesi araç durumu kayıt altına alınıyor mu?', a: 'İhtiyaç halinde araç teslim alım anında şoförlerimiz tarafından durum kontrolü yapılarak kaskolu taşıma protokolü eksiksiz uygulanır.' }
+    { q: 'Yükleme öncesi araç durumu kayıt altına alınıyor mu?', a: 'İhtiyaç halinde araç teslim alım anında şoförlerimiz tarafından durum kontrolü yapılarak Hasarsız Taşıma protokolü eksiksiz uygulanır.' }
   ];
   writeOut(
     'galeri.html',
@@ -1455,9 +1430,9 @@ ${p.renderStickyActions('İstanbul')}`
   // --- HAKKIMIZDA (hakkimizda.html — 8 Mandatory Blocks) ---
   const aboutBc = [{ label: 'Ana Sayfa', href: '/' }, { label: 'Hakkımızda' }];
   const aboutFaqs = [
-    { q: 'Araç taşıma sırasında kasko teminatı geçerli mi?', a: 'Evet. Platforma yükleme anından araç teslimine kadar tüm operasyonlarımız taşıma emtia kaskosu kapsamındadır.' },
+    { q: 'Araç taşıma sırasında hasarsız taşıma güvencesi geçerli mi?', a: 'Evet. Platforma yükleme anından araç teslimine kadar tüm operasyonlarımız hasarsız taşıma protokolü kapsamındadır.' },
     { q: 'Telefonda verilen fiyat araç yüklendikten sonra değişir mi?', a: 'Kesinlikle hayır. Konum, mesafe ve araç durumu teyit edildikten sonra verilen sabit fiyat haricinde ek bedel çıkarılmaz.' },
-    { q: 'Şirket araçları ve filo müşterileri için fatura kesiyor musunuz?', a: 'Evet. Kurumsal firmalar, kiralama filoları ve kasko dosyaları için resmi KDV’li e-fatura / fatura düzenlenir ve mobil POS ile ödeme alınır.' },
+    { q: 'Şirket araçları ve filo müşterileri için fatura kesiyor musunuz?', a: 'Evet. Kurumsal firmalar, kiralama filoları ve kurumsal talepler için resmi KDV’li e-fatura / fatura düzenlenir ve mobil POS ile ödeme alınır.' },
     { q: 'Gece 03:00 veya resmi bayram günlerinde hizmet alabilir miyim?', a: 'Filomuz gerçek nöbetçi vardiya sistemiyle çalışır; gece saatlerinde ve tüm resmi tatillerde ortalama 10–15 dakikada sevk sağlanır.' },
     { q: 'Hangi yetki ve güvenlik standartlarıyla taşımacılık yapıyorsunuz?', a: 'Tüm kurtarıcı araçlarımız yasal taşımacılık yetki belgelerine, periyodik hidrolik bakım kayıtlarına ve tam yol güvenlik ekipmanlarına sahiptir.' }
   ];
@@ -1473,7 +1448,7 @@ ${p.renderStickyActions('İstanbul')}`
     'hakkimizda.html',
     `${p.renderHead({
       title: 'Hakkımızda & Kurumsal Filomuz | 7/24 Oto Kurtarıcı İstanbul',
-      description: '7/24 Oto Kurtarıcı kurumsal geçmişi, İstanbul 100 bölge nöbetçi çekici filosu, taşıma kaskosu, sabit fiyat ilkesi ve modern kurtarıcı ekipman standartları.',
+      description: '7/24 Oto Kurtarıcı kurumsal geçmişi, İstanbul 100 bölge nöbetçi çekici filosu, Hasarsız Taşıma, sabit fiyat ilkesi ve modern kurtarıcı ekipman standartları.',
       canonical: `${biz.domain}/hakkimizda.html`,
       heroBase: 'hero-istanbul',
       schemaObj: { '@context': 'https://schema.org', '@graph': [p.breadcrumbSchema(aboutBc), p.faqSchema(aboutFaqs)] }
@@ -1488,7 +1463,7 @@ ${p.renderHeader('about')}
       <div class="corp-stats">
         <div class="corp-stat"><strong>10–15 Dk</strong><span>Ortalama İntikal Süresi</span></div>
         <div class="corp-stat"><strong>100 Bölge</strong><span>7/24 Nöbetçi Kapsama</span></div>
-        <div class="corp-stat"><strong>%100</strong><span>Kaskolu Araç Taşıma</span></div>
+        <div class="corp-stat"><strong>%100</strong><span>Hasarsız Araç Taşıma</span></div>
         <div class="corp-stat"><strong>7/24</strong><span>Kesintisiz Saha Kadrosu</span></div>
       </div>
     </div>
@@ -1562,7 +1537,7 @@ ${p.renderHeader('about')}
     <div class="container">
       <div class="section-head">
         <span class="section-kicker">Kurumsal SSS</span>
-        <h2>Kasko, Faturalandırma ve Hizmet Standartları</h2>
+        <h2>kurumsal, Faturalandırma ve Hizmet Standartları</h2>
       </div>
       ${p.renderFaqList(aboutFaqs)}
     </div>
@@ -1710,7 +1685,7 @@ ${p.renderHeader('')}
         <p>Acil oto çekici ve yol yardım talebinizin karşılanabilmesi için yalnızca hizmetin ifasına yönelik bilgiler (telefon numarası, konum bilgisi, araç marka/model ve faturalandırma talep edilirse fatura bilgileri) kullanılır. Bu veriler; en yakın çekici aracın sevk edilmesi, sabit fiyat teyidi, güvenli taşıma operasyonunun tamamlanması ve yasal faturalandırma yükümlülüklerinin yerine getirilmesi dışında hiçbir amaçla kullanılmaz.</p>
 
         <h2>3. Kişisel Verilerin Korunması (6698 Sayılı KVKK)</h2>
-        <p>6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında kişisel verileriniz üçüncü kişilere satılmaz, kiralanmaz veya izinsiz pazarlama faaliyetlerinde kullanılmaz. Verileriniz yalnızca kanunen yetkili kamu kurumlarının talebi veya sigorta/kasko süreçlerinde sizin açık yönlendirmeniz halinde paylaşılır.</p>
+        <p>6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında kişisel verileriniz üçüncü kişilere satılmaz, kiralanmaz veya izinsiz pazarlama faaliyetlerinde kullanılmaz. Verileriniz yalnızca kanunen yetkili kamu kurumlarının talebi veya sigorta/kurumsal süreçlerinde sizin açık yönlendirmeniz halinde paylaşılır.</p>
 
         <h2>4. Çerezler (Cookies) ve Analitik Araçlar</h2>
         <p>Web sitemizde sayfa performansını ölçmek, reklam tıklama güvenliğini sağlamak ve kullanıcı deneyimini iyileştirmek amacıyla temel teknik çerezler ve anonimleştirilmiş ölçümleme araçları kullanılabilir. Tarayıcı ayarlarınızdan çerez tercihlerinizi dilediğiniz zaman değiştirebilirsiniz.</p>

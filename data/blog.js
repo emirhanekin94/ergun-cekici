@@ -57,14 +57,14 @@ module.exports = [
         h2: 'Çekici Gelmeden Önce Araç İçi ve Çevresi Nasıl Hazırlanmalı?',
         paragraphs: [
           'Kurtarıcı yola çıktıktan sonraki on beş dakikalık süreç, yüklemeyi hızlandırmak için verimli kullanılabilir. Öncelikle bagajdaki avadanlık çantasından aracın vidalı çekme halkasını çıkarın; ön tampondaki küçük kapağın yerini biliyorsanız plastik tırnağı kırmadan kontrol edin. Çekme halkası eksikse operatöre bunu önceden söyleyin ki ekip alt salıncak veya tekerlek bağlantı kayışlarını hazır tutsun.',
-          'Aracın içinde ruhsat, ehliyet, kasko poliçesi örneği ve değerli kişisel eşyalarınız bulunuyorsa yanınıza alın. Araç yetkili servise ya da İMES, Bostancı Oto Sanayi gibi bir noktaya bırakılıp siz başka araçla ayrılacaksanız camların tam kapalı olduğundan emin olun. Şayet akü tamamen bitmişse kapıları mekanik anahtarla kilitleme düzenini kontrol edin. Aracın önü başka bir otomobil tarafından bloke edilmişse, çekici gelmeden çevre esnaftan veya site güvenliğinden ön alanın açılması için destek istemek sahada zaman kazandırır.'
+          'Aracın içinde ruhsat, ehliyet, kurumsal fatura örneği ve değerli kişisel eşyalarınız bulunuyorsa yanınıza alın. Araç yetkili servise ya da İMES, Bostancı Oto Sanayi gibi bir noktaya bırakılıp siz başka araçla ayrılacaksanız camların tam kapalı olduğundan emin olun. Şayet akü tamamen bitmişse kapıları mekanik anahtarla kilitleme düzenini kontrol edin. Aracın önü başka bir otomobil tarafından bloke edilmişse, çekici gelmeden çevre esnaftan veya site güvenliğinden ön alanın açılması için destek istemek sahada zaman kazandırır.'
         ]
       },
       {
         id: 'bolum-5',
         h2: 'Yükleme Sırasında Hasarsızlık ve Sabit Fiyat Teyidi',
         paragraphs: [
-          'Kurtarıcı yanınıza ulaştığında yükleme başlamadan önce iki noktayı sakin biçimde gözden geçirin: fiyat mutabakatı ve yükleme yöntemi. Telefonda 0543 604 45 99 hattından teyit edilen sabit ücretin üzerine araç başında beklenmedik kalemler eklenmemelidir; mesafe, geçiş ücreti ve özel aparat ihtiyacı zaten çağrı sırasında konuşulmuş olmalıdır. Aynı şekilde kurumsal taşıma kaskosu kapsamının geçerli olduğunu bilmek, özellikle yüksek maliyetli yeni nesil araçlarda sürücüye gönül rahatlığı verir.',
+          'Kurtarıcı yanınıza ulaştığında yükleme başlamadan önce iki noktayı sakin biçimde gözden geçirin: fiyat mutabakatı ve yükleme yöntemi. Telefonda 0543 604 45 99 hattından teyit edilen sabit ücretin üzerine araç başında beklenmedik kalemler eklenmemelidir; mesafe, geçiş ücreti ve özel aparat ihtiyacı zaten çağrı sırasında konuşulmuş olmalıdır. Aynı şekilde kurumsal Hasarsız Taşıma kapsamının geçerli olduğunu bilmek, özellikle yüksek maliyetli yeni nesil araçlarda sürücüye gönül rahatlığı verir.',
           'Yükleme aşamasında kayar kasa platformunun zemine tam oturduğunu, düşük ön tamponlu otomobillerde ek ahşap veya alüminyum uzatma rampası konulduğunu gözlemleyin. Halatın tampon plastiğine ya da alt koruma bakalitine sürtmemesi gerekir. Araç kasa üzerine çıktığında dört tekerleğin takozlarla desteklenmesi ve lastik üzerinden geçen gerdirme kayışlarıyla sabitlenmesi, fren veya viraj anında aracın milim dahi kaymasını önler.',
           'Teslimat sırasında ise aracın indirileceği servis önü veya sanayi sokağı dar ise kayar kasanın açılma payı önceden hesaplanmalıdır. Araç zemine indiğinde dört tekerleğin düz bastığını, alt muhafazada sürtme olmadığını ve kaporta köşelerinin teslim alındığı durumla birebir örtüştüğünü birlikte kontrol etmek her iki taraf için de sağlıklı bir teslim tutanağı oluşturur.'
         ]
@@ -73,7 +73,7 @@ module.exports = [
         id: 'bolum-6',
         h2: 'Aracın Bırakılacağı Servis veya Sanayi Sitesi Nasıl Belirlenir?',
         paragraphs: [
-          'Yolda kalan sürücülerin önemli bir bölümü, aracın arıza nedenini tam bilmediği için nereye çektireceğine o an karar veremez. Garantisi devam eden ya da kasko anlaşmalı onarım hakkı bulunan otomobiller için en sağlıklı rota ilgili yetkili servislerdir. Ancak mesai saatleri dışında, özellikle gece 21:00’den sonra pek çok yetkili servis araç kabul kapısını kapatır. Bu gibi durumlarda aracın güvenli bir kapalı otoparka, evinizin önüne ya da ertesi sabah doğrudan kabul verecek tanıdığınız bir ustanın dükkanına nakledilmesi planlanabilir.',
+          'Yolda kalan sürücülerin önemli bir bölümü, aracın arıza nedenini tam bilmediği için nereye çektireceğine o an karar veremez. Garantisi devam eden ya da sigorta/kurumsal anlaşmalı onarım hakkı bulunan otomobiller için en sağlıklı rota ilgili yetkili servislerdir. Ancak mesai saatleri dışında, özellikle gece 21:00’den sonra pek çok yetkili servis araç kabul kapısını kapatır. Bu gibi durumlarda aracın güvenli bir kapalı otoparka, evinizin önüne ya da ertesi sabah doğrudan kabul verecek tanıdığınız bir ustanın dükkanına nakledilmesi planlanabilir.',
           'Anadolu Yakası’nda özel servis ve usta ağının kalbi İMES Oto Sanayi, Kadosan, Bostancı Oto Sanayi ve Kartal Oto Sanayi sitelerinde atar. Mekanik, şanzıman, oto elektrik veya kaporta ihtiyacına göre en yakın sanayi sitesini seçmek hem çekici kilometresini kısaltır hem de aracınızın aynı gün lifte alınma şansını artırır. Kararsız kaldığınızda saha ekibinden güzergah üzerindeki açık nöbetçi elektrikçi veya lastikçi bilgisi de isteyebilirsiniz.'
         ]
       }
@@ -269,7 +269,7 @@ module.exports = [
         h2: 'Otopark Çıkışında Kayar Kasa Platforma Aktarma ve Servise Sevk',
         paragraphs: [
           'Alçak tavanlı kurtarıcının temel görevi, aracınızı dar ve alçak garaj katından hasarsız biçimde açık havaya, düz cadde seviyesine çıkarmaktır. Gidilecek yetkili servis veya oto sanayi sitesi kısa bir mesafedeyse ve aracın aktarma yapısı elveriyorsa taşıma doğrudan devam edebilir. Ancak otomatik şanzımanlı, elektrikli, dört çeker ya da uzun mesafeye gidecek araçlarda açık alana çıkıldığı anda araç dışarıda hazır bekleyen kayar kasa platforma aktarılır.',
-          'Bu çift aşamalı aktarma yöntemi, hem kapalı otopark mimarisine uyum sağlar hem de uzun İstanbul yolunda aracın dört tekerleği tamamen platform üzerinde, sarsıntısız ve kaskolu biçimde servise ulaşmasını garantiler. 7/24 Oto Kurtarıcı ekibiyle 0543 604 45 99 üzerinden iletişime geçerken kapalı garaj bilgisini baştan paylaştığınızda, iki aşamalı operasyon tek bir planlama altında koordine edilerek zamandan kazanılır.',
+          'Bu çift aşamalı aktarma yöntemi, hem kapalı otopark mimarisine uyum sağlar hem de uzun İstanbul yolunda aracın dört tekerleği tamamen platform üzerinde, sarsıntısız ve hasarsız biçimde servise ulaşmasını garantiler. 7/24 Oto Kurtarıcı ekibiyle 0543 604 45 99 üzerinden iletişime geçerken kapalı garaj bilgisini baştan paylaştığınızda, iki aşamalı operasyon tek bir planlama altında koordine edilerek zamandan kazanılır.',
           'Aktarma işlemi sırasında cadde trafiğinin en sakin olduğu cep alanı veya site önü geniş giriş seçilir. Böylece hem araç ikinci kez zorlanmadan sıfır eğimle platforma alınır hem de apartman ya da AVM çıkış kapısı gereksiz yere meşgul edilmeden operasyon düzenli şekilde noktalanır.'
         ]
       }
@@ -303,8 +303,8 @@ module.exports = [
     readTime: '7 dk okuma',
     category: 'Fiyatlandırma',
     metaTitle: 'İstanbul Oto Çekici Fiyat Hesaplama | 7/24 Oto Kurtarıcı',
-    metaDescription: 'İstanbul oto çekici ücretlerini belirleyen kilometre, ekipman, köprü geçişi ve kasko iade kalemlerini öğrenin; yükleme öncesi sabit fiyat teyidi alın.',
-    excerpt: 'Yolda kaldığınızda en büyük endişelerden biri, araç yüklendikten sonra sürpriz bir faturayla karşılaşmaktır. İstanbul’da çekici ücretlerinin hangi objektif kalemlerle hesaplandığını ve kasko haklarınızı şeffaf biçimde özetledik.',
+    metaDescription: 'İstanbul oto çekici ücretlerini belirleyen kilometre, ekipman, köprü geçişi ve sigorta/kurumsal iade kalemlerini öğrenin; yükleme öncesi sabit fiyat teyidi alın.',
+    excerpt: 'Yolda kaldığınızda en büyük endişelerden biri, araç yüklendikten sonra sürpriz bir faturayla karşılaşmaktır. İstanbul’da çekici ücretlerinin hangi objektif kalemlerle hesaplandığını ve sigorta/kurumsal haklarınızı şeffaf biçimde özetledik.',
     callout: {
       title: 'Şeffaf Fiyat Kuralı',
       text: 'Aracınız platforma yüklenmeden önce toplam tutarı, köprü veya otoyol geçişlerinin fiyata dahil olup olmadığını ve ek aparat gerekip gerekmediğini telefonda tek kalem olarak netleştirin. Belirsiz "gidelim bakarız" ifadeleri sahada beklenmedik farklar doğurur.'
@@ -347,10 +347,10 @@ module.exports = [
       },
       {
         id: 'bolum-4',
-        h2: 'Kasko Poliçesinde Çekici Hakkı ve Faturalı Ödeme Süreci',
+        h2: 'kurumsal faturande Çekici Hakkı ve Faturalı Ödeme Süreci',
         paragraphs: [
-          'Birçok araç sahibi, her yıl yenilediği kasko poliçesinin içinde yılda bir veya iki kez geçerli yol yardım ve çekici teminatı bulunduğunu ancak yolda kaldıktan sonra hatırlar. Kasko şirketinin yönlendirdiği çekiciler yoğun saatlerde veya gece vardiyasında 90 dakikayı aşan bekleme süreleri verebildiği için sürücüler bazen kendi imkanlarıyla en yakın profesyonel ekibi çağırmayı tercih eder. Bu durumda kasko poliçenizdeki "serbest çekici / fatura ibrazıyla geri ödeme" maddesini kontrol etmeniz faydalıdır.',
-          'Kasko geri ödemesinden yararlanabilmek için hizmet aldığınız çekiciden resmi e-fatura veya e-arşiv fatura kesilmesi, faturada araç bilgisi ile kalkış-varış güzergahının açıkça yer alması gerekir. 7/24 Oto Kurtarıcı tüm operasyonlarda kurumsal fatura düzenler ve mobil POS cihazıyla kredi kartı veya havale ile belgeli ödeme imkanı sunar. Böylece poliçe limitiniz dahilindeki tutarı sigorta şirketinize ibraz ederek geri alma şansınız korunur.',
+          'Birçok araç sahibi, her yıl yenilediği kurumsal faturanin içinde yılda bir veya iki kez geçerli yol yardım ve çekici teminatı bulunduğunu ancak yolda kaldıktan sonra hatırlar. sigorta/kurumsal şirketinin yönlendirdiği çekiciler yoğun saatlerde veya gece vardiyasında 90 dakikayı aşan bekleme süreleri verebildiği için sürücüler bazen kendi imkanlarıyla en yakın profesyonel ekibi çağırmayı tercih eder. Bu durumda sigorta/kurumsal poliçenizdeki "serbest çekici / fatura ibrazıyla geri ödeme" maddesini kontrol etmeniz faydalıdır.',
+          'sigorta/kurumsal geri ödemesinden yararlanabilmek için hizmet aldığınız çekiciden resmi e-fatura veya e-arşiv fatura kesilmesi, faturada araç bilgisi ile kalkış-varış güzergahının açıkça yer alması gerekir. 7/24 Oto Kurtarıcı tüm operasyonlarda kurumsal fatura düzenler ve mobil POS cihazıyla kredi kartı veya havale ile belgeli ödeme imkanı sunar. Böylece poliçe limitiniz dahilindeki tutarı sigorta şirketinize ibraz ederek geri alma şansınız korunur.',
           'Şirket araçları ve filo kiralama otomobilleri için de kurumsal fatura kritik bir gerekliliktir. Muhasebe departmanına gider gösterilebilecek eksiksiz vergi numaralı fatura ve teslimat bilgisi aynı gün dijital olarak iletildiğinde, şirket çalışanı kendi cebinden yaptığı acil ödemeyi kolayca mahsuplaştırabilir.'
         ]
       },
@@ -359,7 +359,7 @@ module.exports = [
         h2: 'Şehirlerarası Taşımada Tekli ve Çoklu (Parsiyel) Nakliye Ekonomisi',
         paragraphs: [
           'Aracınızın İstanbul’dan Ankara, İzmir, Bursa, Antalya veya Karadeniz hattındaki başka bir şehre gitmesi gerektiğinde karşınıza iki farklı fiyatlandırma modeli çıkar: tekli (özel) taşıma ve çoklu (parsiyel) oto taşıyıcı. Tekli kayar kasa ile taşıma, aracınızın yalnızca size özel bir araçla aynı gün kapıdan kapıya ve hızla teslim edilmesini sağlar; acil servis randevusu veya yüksek değerli sıfır araç nakilleri için idealdir.',
-          'Zaman esnekliğiniz varsa ve maliyeti düşürmek istiyorsanız çoklu taşıyıcı (parsiyel) seçeneği kilometre başı birim maliyeti belirgin biçimde aşağı çeker. Bu yöntemde aracınız sigortalı taşıma sözleşmesiyle aynı rotaya giden diğer araçlarla birlikte planlı seferde nakledilir. Her iki seçenekte de taşıma kaskosu belgesinin düzenlenmesi ve teslimat öncesi aracın dört cepheden durum kaydının alınması standart güvencedir.'
+          'Zaman esnekliğiniz varsa ve maliyeti düşürmek istiyorsanız çoklu taşıyıcı (parsiyel) seçeneği kilometre başı birim maliyeti belirgin biçimde aşağı çeker. Bu yöntemde aracınız sigortalı taşıma sözleşmesiyle aynı rotaya giden diğer araçlarla birlikte planlı seferde nakledilir. Her iki seçenekte de Hasarsız Taşıma belgesinin düzenlenmesi ve teslimat öncesi aracın dört cepheden durum kaydının alınması standart güvencedir.'
         ]
       },
       {

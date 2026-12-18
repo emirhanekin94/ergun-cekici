@@ -62,7 +62,7 @@ Sitemap: ${biz.domain}/sitemap.xml
 
 const llmsTxt = `# ${biz.brandName}
 
-> İstanbul Anadolu ve Avrupa Yakası’nda 100 bölge, TEM, E-5 (D-100), Kuzey Marmara Otoyolu ve havalimanlarında 7/24 kaskolu kayar kasa oto çekici, oto kurtarma, kapalı otopark çekici ve yol yardım hizmeti.
+> İstanbul Anadolu ve Avrupa Yakası’nda 100 bölge, TEM, E-5 (D-100), Kuzey Marmara Otoyolu ve havalimanlarında 7/24 profesyonel kayar kasa oto çekici, oto kurtarma, kapalı otopark çekici ve yol yardım hizmeti.
 
 ## İletişim
 - Web: ${biz.domain}

@@ -13,8 +13,8 @@ module.exports = [
     fieldPhoto: 'saha-gunbatimi',
     fieldCaption: 'Küçükçekmece Gölü sahil şeridi ve E-5 Cennet hattında gün batımında kayar kasa araç yüklemesi.',
     metaTitle: 'Küçükçekmece Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Küçükçekmece çekici ve oto kurtarma: E-5 Cennet, Beşyol ve göl sahiline 15–20 dk içinde kaskolu kayar kasa ekip. Sabit fiyat için 0543 604 45 99.',
-    shortDesc: 'E-5 Cennet, Beşyol ve göl sahili hattında 15–20 dakikada kaskolu kayar kasa çekici.',
+    metaDescription: 'Küçükçekmece çekici ve oto kurtarma: E-5 Cennet, Beşyol ve göl sahiline 15–20 dk içinde profesyonel kayar kasa ekip. Sabit fiyat için 0543 604 45 99.',
+    shortDesc: 'E-5 Cennet, Beşyol ve göl sahili hattında 15–20 dakikada profesyonel kayar kasa çekici.',
     arteries: [
       'E-5 Cennet ve Beşyol Kavşağı',
       'Küçükçekmece Gölü Sahil Yolu',
@@ -41,7 +41,7 @@ module.exports = [
         h2: 'Beşyol Sanayi ve Çevre Yetkili Servislere Hasarsız Teslimat',
         paragraphs: [
           'Aracınız arızalandığında en doğru tamir noktasına gitmek en az hızlı müdahale kadar önemlidir. Küçükçekmece içindeki Beşyol Oto Sanayi ustalarına, Florya ve Yenibosna eksenindeki yetkili servislere ya da doğrudan ikamet ettiğiniz sitenin otoparkına taşıma yapıyoruz. Yükleme öncesinde aracın mevcut dış kondisyonu kontrol edilir, dört tekerlek yumuşak polyester gerdirme kemerleriyle ve lastik takozlarıyla platforma sabitlenir.',
-          'Sürpriz ücret tartışmalarına yer bırakmamak için 0543 604 45 99 hattımızı aradığınızda alınacak konum, gidilecek adres ve araç tipine göre net rakam paylaşılır. Kasko ve sigorta evrakı gerektiren durumlarda anında fatura düzenlenir; tüm nakil süreci taşıma sigortası güvencesi altında tamamlanır.'
+          'Sürpriz ücret tartışmalarına yer bırakmamak için 0543 604 45 99 hattımızı aradığınızda alınacak konum, gidilecek adres ve araç tipine göre net rakam paylaşılır. sigorta/kurumsal ve sigorta evrakı gerektiren durumlarda anında fatura düzenlenir; tüm nakil süreci taşıma sigortası güvencesi altında tamamlanır.'
         ]
       },
       {
@@ -88,7 +88,7 @@ module.exports = [
     fieldPhoto: 'saha-sedan',
     fieldCaption: 'Halkalı Atakent site garaj çıkışında sedan binek otomobilin açılı platforma güvenli alınışı.',
     metaTitle: 'Halkalı & Sefaköy Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Halkalı & Sefaköy çekici: Atakent kapalı otoparkları, Halkalı Gümrük ve Basın Ekspres hattında 7/24 kaskolu kurtarma. Hemen arayın: 0543 604 45 99.',
+    metaDescription: 'Halkalı & Sefaköy çekici: Atakent kapalı otoparkları, Halkalı Gümrük ve Basın Ekspres hattında 7/24 Profesyonel Kurtarma. Hemen arayın: 0543 604 45 99.',
     shortDesc: 'Atakent site garajları, Halkalı Gümrük ve Sefaköy hattında 7/24 alçak tavan ve kayar kasa kurtarma.',
     arteries: [
       'Halkalı Gümrük Yolu',
@@ -147,7 +147,7 @@ module.exports = [
       },
       {
         q: 'Şirket aracı için kurumsal e-fatura kesiyor musunuz?',
-        a: 'Evet, tüm bireysel ve filo çağrılarında resmi fatura düzenliyor, taşıma kaskosu kapsamında güvenli teslimat sağlıyoruz.'
+        a: 'Evet, tüm bireysel ve filo çağrılarında resmi fatura düzenliyor, Hasarsız Taşıma kapsamında güvenli teslimat sağlıyoruz.'
       }
     ],
     nearbySlugs: ['kucukcekmece', 'ikitelli', 'basaksehir', 'mahmutbey', 'bagcilar', 'e5-d100']
@@ -164,8 +164,8 @@ module.exports = [
     fieldPhoto: 'luks-tasima',
     fieldCaption: 'Başakşehir Olimpiyat Bulvarı hattında dört çeker SUV aracın takozlu platformla emniyetli nakli.',
     metaTitle: 'Başakşehir Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Başakşehir çekici: Çam ve Sakura Hastanesi, Mall of İstanbul ve 1.–5. Etap çevresine 15–20 dk kaskolu oto kurtarma. 7/24 ulaşın: 0543 604 45 99.',
-    shortDesc: 'Çam ve Sakura Hastanesi, Mall of İstanbul ve Etap sitelerinde 15–20 dk kaskolu çekici.',
+    metaDescription: 'Başakşehir çekici: Çam ve Sakura Hastanesi, Mall of İstanbul ve 1.–5. Etap çevresine 15–20 dk hasarsız oto kurtarma. 7/24 ulaşın: 0543 604 45 99.',
+    shortDesc: 'Çam ve Sakura Hastanesi, Mall of İstanbul ve Etap sitelerinde 15–20 dk hasarsız çekici.',
     arteries: [
       'Çam ve Sakura Şehir Hastanesi Yolu',
       'Mall of İstanbul – TEM Bağlantısı',
@@ -189,7 +189,7 @@ module.exports = [
         ]
       },
       {
-        h2: 'TEM Bağlantısından İkitelli ve Yetkili Servislere Kaskolu Taşıma',
+        h2: 'TEM Bağlantısından İkitelli ve Yetkili Servislere Hasarsız Taşıma',
         paragraphs: [
           'Başakşehir’in TEM otoyoluna ve Kuzey Marmara bağlantı yollarına komşu konumu, arıza anında yüksek hızlı trafiğin ortasında kalma riskini artırır. Otoyol bağlantı kollarında lastik yarılması, motor harareti veya kaza sonrası şerit ihlali yaşandığında öncelikle emniyet şeridi reflektör hattını kuruyoruz. Hasarlı veya yürüyemez durumdaki araçlar, vinçli yükleme sırasında şasiye ek gerilme bindirmeden çekme gözünden dengeli biçimde platforma alınır.',
           'Aracınızı ister hemen yakındaki İkitelli Organize Sanayi ustalarına ister Maslak, Bağcılar, Florya veya Beylikdüzü’ndeki marka yetkili servislerine taşıyoruz. Yükleme anından teslimat imzasına kadar aracınız taşıma sigortamız güvencesindedir ve telefonda teyit edilen net fiyat dışına çıkılmaz.'
@@ -219,7 +219,7 @@ module.exports = [
       },
       {
         q: 'Başakşehir’den Anadolu Yakası’ndaki bir yetkili servise çekim yapıyor musunuz?',
-        a: 'Evet, İstanbul’un tüm ilçelerine köprü ve otoyol geçişleri dahil önceden belirlenmiş sabit fiyatla kaskolu oto taşıma hizmeti veriyoruz.'
+        a: 'Evet, İstanbul’un tüm ilçelerine köprü ve otoyol geçişleri dahil önceden belirlenmiş sabit fiyatla hasarsız oto taşıma hizmeti veriyoruz.'
       },
       {
         q: 'Kaza sonrası trafik tutanağı beklenirken çekici bekletilebilir mi?',
@@ -240,7 +240,7 @@ module.exports = [
     fieldPhoto: 'kamyonet-cekici',
     fieldCaption: 'İkitelli Organize Sanayi Bölgesi Bağcılar-Güngören Sanayi bloğunda hafif ticari aracın uzun şasi platforma yüklenmesi.',
     metaTitle: 'İkitelli OSB Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'İkitelli OSB çekici: MASKO, Bağcılar-Güngören, Dolapdere ve Atatürk Oto Sanayi için ticari ve binek 7/24 kaskolu oto kurtarma. Tel: 0543 604 45 99.',
+    metaDescription: 'İkitelli OSB çekici: MASKO, Bağcılar-Güngören, Dolapdere ve Atatürk Oto Sanayi için ticari ve binek 7/24 hasarsız oto kurtarma. Tel: 0543 604 45 99.',
     shortDesc: 'İkitelli OSB, MASKO ve Atatürk Oto Sanayi’de binek ve ticari araçlar için 7/24 kurtarıcı.',
     arteries: [
       'İkitelli Bağcılar-Güngören Sanayi',
@@ -268,7 +268,7 @@ module.exports = [
         h2: 'Atatürk Oto Sanayi ve Dolapdere Ustalarına Direkt Teslimat',
         paragraphs: [
           'İkitelli aynı zamanda Avrupa Yakası’nın en kapsamlı tamir merkezlerinden olan Atatürk Oto Sanayi ve Dolapdere Sanayi Sitesi’ne ev sahipliği yapar. İstanbul’un herhangi bir ilçesinden ya da doğrudan İkitelli içindeki başka bir bloktan arızalanan aracınızı kaporta, mekanik, şanzıman veya elektrik ustanızın dükkân kapısına kadar taşıyoruz. Dar sanayi koridorlarında dükkan önü manevrası zor olduğunda arka hidrolik indirimi ve tekerlek takozlarıyla aracı tam istenen hizada indiririz.',
-          'Kurumsal şirketler ve lojistik filoları için 0543 604 45 99 hattımızdan düzenli faturalı ve taşıma kaskolu çalışıyoruz. Gece vardiyasında yolda kalan personel araçları için nöbetçi ekibimiz sabahı beklemeden devreye girer; fiyat bilgisi operasyondan önce netleştirilir.'
+          'Kurumsal şirketler ve lojistik filoları için 0543 604 45 99 hattımızdan düzenli faturalı ve taşıma hasarsız çalışıyoruz. Gece vardiyasında yolda kalan personel araçları için nöbetçi ekibimiz sabahı beklemeden devreye girer; fiyat bilgisi operasyondan önce netleştirilir.'
         ]
       },
       {
@@ -316,7 +316,7 @@ module.exports = [
     fieldPhoto: 'spor-arac',
     fieldCaption: 'Bahçeşehir Gölet ve Akbatı hattında alçak tamponlu spor otomobilin uzatma rampalı kayar kasaya alınışı.',
     metaTitle: 'Bahçeşehir Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Bahçeşehir çekici: TEM gişeleri, Ispartakule, Akbatı ve Gölet çevresinde lüks ve düşük şasili araçlara özel kaskolu kurtarıcı. Tel: 0543 604 45 99.',
+    metaDescription: 'Bahçeşehir çekici: TEM gişeleri, Ispartakule, Akbatı ve Gölet çevresinde lüks ve düşük şasili araçlara özel hasarsız kurtarıcı. Tel: 0543 604 45 99.',
     shortDesc: 'Bahçeşehir Gölet, Ispartakule ve Akbatı hattında düşük şasi ve rezidans garajlarına özel çekici.',
     arteries: [
       'TEM Bahçeşehir Gişeleri',
@@ -337,7 +337,7 @@ module.exports = [
         h2: 'Lüks Sedan, Spor Coupe ve Düşük Tamponlu Araçlarda Sıfır Temas',
         paragraphs: [
           'Bahçeşehir Gölet çevresi, Bahçekent, Esenkent ve Koza Mahallesi’nde yüksek donanımlı sedanlar, havalı süspansiyonlu (airmatic) SUV’lar ve yere yakın spor otomobiller oldukça fazladır. Hava körüğü inmiş bir lüks aracı sıradan dik açılı bir rampaya çekmeye çalışmak, ön karbon lipin kırılmasına ya da marşpiyel ezilmesine yol açar.',
-          'Bu hassasiyeti bilen ekibimiz hidrolik kayar kasayı en düşük eğime getirir, rampanın asfaltla buluştuğu noktaya ek alüminyum uzatma rampaları ve kauçuk destek takozları yerleştirir. Lastiklerden çapraz gerdirme yöntemiyle sabitleme yapılır; hiçbir metal kanca alaşımlı jantlara veya salıncak kollarına değmez. Taşıma sürecinin tamamı araç değerine uygun kasko teminatıyla yürütülür.'
+          'Bu hassasiyeti bilen ekibimiz hidrolik kayar kasayı en düşük eğime getirir, rampanın asfaltla buluştuğu noktaya ek alüminyum uzatma rampaları ve kauçuk destek takozları yerleştirir. Lastiklerden çapraz gerdirme yöntemiyle sabitleme yapılır; hiçbir metal kanca alaşımlı jantlara veya salıncak kollarına değmez. Taşıma sürecinin tamamı araç değerine uygun hasarsız taşıma güvencesiyla yürütülür.'
         ]
       },
       {
@@ -351,7 +351,7 @@ module.exports = [
         h2: 'Bahçekent, Hoşdere ve Gece Yolculuklarında Kesintisiz Kurtarma',
         paragraphs: [
           'Bahçeşehir’in batıya açılan yeni yerleşim bölgeleri Bahçekent, Hoşdere ve Hayat Park çevresi özellikle akşam ve gece saatlerinde sakin ancak rüzgâra açık geniş bulvarlara sahiptir. Bu kesimde gece geç vakitte lastik yanağı yarılan, elektronik gaz kelebeği arızasına düşen veya marş motoru kitlenen sürücüler yakın çevrede açık servis bulamadığı için saatlerce beklemek zorunda kalabilir. 7/24 Oto Kurtarıcı nöbetçi birimleri Bahçeşehir merkez ve Hadımköy hattında sürekli devriye düzeninde beklediği için gece çağrılarına gündüzden bile daha hızlı yanıt verir.',
-          'Aracınızı servise kendiniz götüremediğiniz mesai dışı saatlerde güvenli teslimat seçeneğimiz de devrededir. Yükleme öncesi dört açıdan durum fotoğrafları çekilip tarafınıza WhatsApp üzerinden iletilir; aracınız ertesi sabah açılacak yetkili servisin güvenlikli kabul alanına ya da kendi kapalı site otoparkınıza kadar taşıma kaskosuyla ulaştırılır. Kredi kartı, havale veya nakit ödeme kolaylığıyla her işlemde resmi fatura düzenlenir.',
+          'Aracınızı servise kendiniz götüremediğiniz mesai dışı saatlerde güvenli teslimat seçeneğimiz de devrededir. Yükleme öncesi dört açıdan durum fotoğrafları çekilip tarafınıza WhatsApp üzerinden iletilir; aracınız ertesi sabah açılacak yetkili servisin güvenlikli kabul alanına ya da kendi kapalı site otoparkınıza kadar Hasarsız Taşımayla ulaştırılır. Kredi kartı, havale veya nakit ödeme kolaylığıyla her işlemde resmi fatura düzenlenir.',
           'Bahçeşehir’de özellikle pazar günleri ailece yapılan gölet ve çevre gezileri sırasında lastik inmesi, stepne bijonunun sıkışması veya yedek lastiği olmayan run-flat tekerleklerin yanaktan yarılması sık rastlanan aksiliklerdir. Jant kenarını çizmeden kayar kasaya alınan otomobiliniz en yakın açık lastik servisine ya da kendi garajınıza kadar güvenle taşınır; tatil gününüz yarıda kalmadan kontrol altına alınır.'
         ]
       }
@@ -392,7 +392,7 @@ module.exports = [
     fieldPhoto: 'aku-takviye',
     fieldCaption: 'Kayaşehir Bulvarı üzerinde soğuk sabah saatlerinde start-stop uyumlu akü takviye ve çekici desteği.',
     metaTitle: 'Kayaşehir Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Kayaşehir çekici ve yol yardım: Kayabaşı etapları, Fenertepe ve Kuzey Marmara yolunda 15–20 dk kaskolu oto kurtarma ve akü takviye. 0543 604 45 99.',
+    metaDescription: 'Kayaşehir çekici ve yol yardım: Kayabaşı etapları, Fenertepe ve Kuzey Marmara yolunda 15–20 dk hasarsız oto kurtarma ve akü takviye. 0543 604 45 99.',
     shortDesc: 'Kayabaşı tüm bölgeler, Fenertepe ve Kuzey Marmara bağlantısında 7/24 çekici ve akü desteği.',
     arteries: [
       'Kayaşehir Bulvarı',
@@ -420,7 +420,7 @@ module.exports = [
         h2: 'Şamlar, Altınşehir ve Başakşehir Millet Bahçesi Çevresinde Kurtarma',
         paragraphs: [
           'Kayaşehir Bulvarı ile Başakşehir Millet Bahçesi çevresindeki geniş kavşakların yanı sıra Şamlar Tabiat Parkı yolu ve Altınşehir bağlantısı hafta sonları yoğunlaşır. Toprak omuzlu veya yağmurda çamurlaşan tali yollarda tekerleği çukura düşen, ön takım salıncağı kırılan ya da şanzıman karteri darbe alan araçları vinç halatı ve takoz desteğiyle zeminden kurtarıyoruz.',
-          'Yeni nesil kapalı site otoparklarında bariyer kartı, alçak giriş ve dar dönüş yarıçapı sorunları yaşamamak için araç sınıfına uygun kurtarıcıyı baştan seçiyoruz. Hizmet öncesinde açıkça bildirilen sabit fiyatlandırma ve taşıma kaskosuyla Kayaşehir sakinlerine günün 24 saati güvenilir çözüm sunuyoruz.'
+          'Yeni nesil kapalı site otoparklarında bariyer kartı, alçak giriş ve dar dönüş yarıçapı sorunları yaşamamak için araç sınıfına uygun kurtarıcıyı baştan seçiyoruz. Hizmet öncesinde açıkça bildirilen sabit fiyatlandırma ve Hasarsız Taşımayla Kayaşehir sakinlerine günün 24 saati güvenilir çözüm sunuyoruz.'
         ]
       },
       {
@@ -476,7 +476,7 @@ module.exports = [
       'Ambarlı Liman Yolu',
       'Firuzköy Bulvarı'
     ],
-    heroLead: 'Haramidere Kavşağı’ndan Ambarlı Liman yokuşuna ve Cihangir’in dar sokaklarına kadar Avcılar’ın her noktasında kaskolu kurtarma hizmeti veriyoruz.',
+    heroLead: 'Haramidere Kavşağı’ndan Ambarlı Liman yokuşuna ve Cihangir’in dar sokaklarına kadar Avcılar’ın her noktasında Profesyonel Kurtarma hizmeti veriyoruz.',
     sections: [
       {
         h2: 'E-5 Metrobüs Paraleli, İÜC Kampüsü ve Haramidere Kavşağı',
@@ -503,7 +503,7 @@ module.exports = [
         h2: 'Yeşilkent, Tahtakale ve Gece Saatlerinde Güvenli Servis Nakli',
         paragraphs: [
           'Avcılar’ın kuzey sınırındaki Yeşilkent ve Tahtakale mahalleleri ile Ispartakule’ye uzanan bağlantı yolları özellikle akşam iş çıkışından sonra yoğun bir yerleşim trafiğine sahne olur. Bu güzergâhlarda çukur kaynaklı lastik yarılması, marş dinamosu arızası ya da soğutma sıvısı kaçağı gibi anlık durmalarda sürücülerin güvenli bir cep bulması zordur. 7/24 Oto Kurtarıcı operatörleri yalnızca E-5 üzerinde değil, kuzey mahalle bağlantılarında da kısa varış süresiyle görev yaparak mağduriyeti hızla çözer.',
-          'Gece saatlerinde Avcılar içinde veya TEM bağlantısında gerçekleşen arızalarda aracınızı doğrudan sabah açılacak tamir atölyesine, Firuzköy ve Haramidere çevresindeki oto sanayi ustalarına ya da İstanbul genelindeki marka yetkili servislerine naklediyoruz. Yükleme öncesinde araç şasisi ve çekme halkası kontrol edilir, lastikler dört noktadan çapraz gerdirme kayışlarıyla sabitlenir ve taşıma kaskosu kapsamında şeffaf faturalı teslimat tamamlanır.',
+          'Gece saatlerinde Avcılar içinde veya TEM bağlantısında gerçekleşen arızalarda aracınızı doğrudan sabah açılacak tamir atölyesine, Firuzköy ve Haramidere çevresindeki oto sanayi ustalarına ya da İstanbul genelindeki marka yetkili servislerine naklediyoruz. Yükleme öncesinde araç şasisi ve çekme halkası kontrol edilir, lastikler dört noktadan çapraz gerdirme kayışlarıyla sabitlenir ve Hasarsız Taşıma kapsamında şeffaf faturalı teslimat tamamlanır.',
           'Üniversite öğrencilerinin, esnafın ve çevre ilçelerden geçiş yapan sürücülerin yoğunlukta olduğu Avcılar’da beklenmedik yol arızaları için bütçe dostu ve önceden teyitli fiyat politikası izliyoruz. İster basit bir akü takviyesi ister kaza sonrası ağır hasarlı araç kurtarması olsun, 0543 604 45 99 hattını aradığınızda tüm koşullar baştan konuşulur; mobil POS ile kartlı ödeme ve resmi fatura teslimat anında sağlanır.'
         ]
       }
@@ -518,8 +518,8 @@ module.exports = [
         a: 'Uzun şasi ve yüksek tonajlı ticari platform araçlarımızla Ambarlı Limanı ve çevresindeki panelvan, minibüs ve kamyonetleri güvenle taşıyoruz.'
       },
       {
-        q: 'Haramidere Kavşağı’nda kaza yaptım, aracı doğrudan kasko anlaşmalı servise götürür müsünüz?',
-        a: 'Tutanak ve güvenlik süreci tamamlanır tamamlanmaz aracınızı dilediğiniz yetkili servise veya kasko anlaşmalı tamir merkezine faturalı olarak teslim ediyoruz.'
+        q: 'Haramidere Kavşağı’nda kaza yaptım, aracı doğrudan sigorta/kurumsal anlaşmalı servise götürür müsünüz?',
+        a: 'Tutanak ve güvenlik süreci tamamlanır tamamlanmaz aracınızı dilediğiniz yetkili servise veya sigorta/kurumsal anlaşmalı tamir merkezine faturalı olarak teslim ediyoruz.'
       },
       {
         q: 'Avcılar E-5’te gece yarısı lastik yarılması veya akü arızasında ekip gönderiyor musunuz?',
@@ -544,7 +544,7 @@ module.exports = [
     fieldPhoto: 'motosiklet-cekici',
     fieldCaption: 'Beylikdüzü Adnan Kahveci Bulvarı’nda ön teker kızağı ve yumuşak kayışlarla motosiklet ve binek nakli.',
     metaTitle: 'Beylikdüzü Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Beylikdüzü çekici: Tüyap, Marmara Park, Yakuplu Marina ve Gürpınar hattında 15–20 dk kaskolu oto ve motosiklet kurtarma. Hemen arayın: 0543 604 45 99.',
+    metaDescription: 'Beylikdüzü çekici: Tüyap, Marmara Park, Yakuplu Marina ve Gürpınar hattında 15–20 dk hasarsız oto ve motosiklet kurtarma. Hemen arayın: 0543 604 45 99.',
     shortDesc: 'Tüyap, Marmara Park, Adnan Kahveci ve Yakuplu Marina hattında 7/24 oto ve motosiklet çekici.',
     arteries: [
       'Beylikdüzü Tüyap & E-5 Yolu',
@@ -565,7 +565,7 @@ module.exports = [
         h2: 'Yakuplu Marina, Mermerciler Sanayi ve Gürpınar Sahil Rampaları',
         paragraphs: [
           'Beylikdüzü’nün güney aksında yer alan Yakuplu Mahallesi, hem Batı İstanbul Marina’ya hem de Mermerciler ve Bakırcılar Sanayi Siteleri’ne ev sahipliği yapar. Sanayi bölgesinde malzeme taşıyan hafif ticari kamyonet ve panelvanların mekanik arızaları kadar, marina ve Gürpınar sahil yolundaki dik iniş-çıkışlarda fren ısınması veya akü bitmesi yaşayan binek araçlar da düzenli yardım talebinde bulunur.',
-          'Kavaklı ve Dereağzı mahallelerinin sakin sokaklarında gece saatlerinde arızalanan araçları sabahı beklemeden çekiyoruz. Yakuplu’daki Beylikdüzü Oto Sanayi esnafına, Haramidere servislerine ya da doğrudan aracın yetkili servisine taşıma kaskosu kapsamında teslimat yapıyoruz.'
+          'Kavaklı ve Dereağzı mahallelerinin sakin sokaklarında gece saatlerinde arızalanan araçları sabahı beklemeden çekiyoruz. Yakuplu’daki Beylikdüzü Oto Sanayi esnafına, Haramidere servislerine ya da doğrudan aracın yetkili servisine Hasarsız Taşıma kapsamında teslimat yapıyoruz.'
         ]
       },
       {
@@ -579,8 +579,8 @@ module.exports = [
         h2: 'Yaşam Vadisi, Sahil Mahallesi ve Kış Rüzgârlarında Gece Desteği',
         paragraphs: [
           'Beylikdüzü’nün denize bakan Sahil Mahallesi, Gürpınar Pekmez ve Yaşam Vadisi çevresi açık topoğrafyası nedeniyle yılın büyük bölümünde sert rüzgâr alır. Özellikle sonbahar ve kış akşamlarında sağanak yağışla birleşen bu hava koşullarında silecek mekanizması arızası, su birikintisinden geçerken ateşleme kesilmesi ya da akü voltaj düşüşü sık yaşanır. Çocuklu ailelerin veya gece mesaisinden dönen sürücülerin soğukta beklememesi adına bölgeye en yakın kurtarıcımızı dakika kaybetmeden sevk ediyoruz.',
-          'Aracınız arızalandığında hangi servise gideceğinize karar vermekte zorlanıyorsanız, Beylikdüzü Oto Sanayi, Haramidere ve E-5 üzerindeki yetkili servis güzergâhları konusunda operatörlerimiz pratik yönlendirme yapar. Yükleme anından indirme anına kadar araç kasko güvencesi altında tutulur; ister nakit ister mobil POS ile kredi kartı ödemesi yaparak resmi faturanızı anında teslim alabilirsiniz.',
-          'Beylikdüzü’nün geniş bulvarları ile Dereağzı ve Kavaklı’daki yokuşlu site girişlerinde her araç sınıfının ihtiyacı farklıdır. Düşük tamponlu coupe otomobillerde alüminyum uzatma rampası devreye girerken, kilitli şanzımanlı aile SUV’larında tekerlek patenleri kullanılır. Ayrıca Trakya yönüne ya da Anadolu Yakası’na uzun mesafe araç göndermek isteyen Beylikdüzü sakinlerine sözleşmeli ve kaskolu taşıma olanağı da sunuyoruz; tüm nakillerde önceden teyitli net ücret uygulanır.'
+          'Aracınız arızalandığında hangi servise gideceğinize karar vermekte zorlanıyorsanız, Beylikdüzü Oto Sanayi, Haramidere ve E-5 üzerindeki yetkili servis güzergâhları konusunda operatörlerimiz pratik yönlendirme yapar. Yükleme anından indirme anına kadar araç sıfır hasar güvencesi altında tutulur; ister nakit ister mobil POS ile kredi kartı ödemesi yaparak resmi faturanızı anında teslim alabilirsiniz.',
+          'Beylikdüzü’nün geniş bulvarları ile Dereağzı ve Kavaklı’daki yokuşlu site girişlerinde her araç sınıfının ihtiyacı farklıdır. Düşük tamponlu coupe otomobillerde alüminyum uzatma rampası devreye girerken, kilitli şanzımanlı aile SUV’larında tekerlek patenleri kullanılır. Ayrıca Trakya yönüne ya da Anadolu Yakası’na uzun mesafe araç göndermek isteyen Beylikdüzü sakinlerine sözleşmeli ve Hasarsız Taşıma olanağı da sunuyoruz; tüm nakillerde önceden teyitli net ücret uygulanır.'
         ]
       }
     ],
@@ -602,7 +602,7 @@ module.exports = [
         a: 'Ekibimiz 15–20 dakikada konumunuza ulaşır; yükleme ve Yakuplu’daki sanayiye teslimat toplamda yaklaşık 35–40 dakika içinde tamamlanır.'
       },
       {
-        q: 'Kasko poliçemdeki çekici hakkını kullanmak için fatura veriyor musunuz?',
+        q: 'sigorta/kurumsal poliçemdeki çekici hakkını kullanmak için fatura veriyor musunuz?',
         a: 'Hizmet bitiminde plaka ve güzergâh detaylarını içeren resmi fatura kesiyoruz; sigorta şirketinizden geri ödeme alırken kullanabilirsiniz.'
       }
     ],
@@ -620,7 +620,7 @@ module.exports = [
     fieldPhoto: 'saha-gece',
     fieldCaption: 'Esenyurt Doğan Araslı Bulvarı ve Haramidere bağlantısında gece saatlerinde güvenli kazalı araç kurtarma.',
     metaTitle: 'Esenyurt Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Esenyurt çekici ve oto kurtarma: Doğan Araslı, Haramidere, Kıraç ve Akçaburgaz hattında 15–20 dk kaskolu kurtarıcı ve gece desteği. Tel: 0543 604 45 99.',
+    metaDescription: 'Esenyurt çekici ve oto kurtarma: Doğan Araslı, Haramidere, Kıraç ve Akçaburgaz hattında 15–20 dk hasarsız kurtarıcı ve gece desteği. Tel: 0543 604 45 99.',
     shortDesc: 'Doğan Araslı, Haramidere, Kıraç ve Akçaburgaz’da 7/24 kazalı, arızalı ve ticari araç kurtarma.',
     arteries: [
       'Haramidere Sanayi & Torium Hattı',
@@ -648,7 +648,7 @@ module.exports = [
         h2: 'Kaza Sonrası Kurtarma, Hastane ve AVM Çevresi Gece Nöbeti',
         paragraphs: [
           'Torium ve City Center AVM çevresi, Esenyurt Necmi Kadıoğlu Devlet Hastanesi önü ile TEM bağlantı kavşaklarında yağışlı havalarda ve gece saatlerinde maddi hasarlı kazalar sık yaşanır. Aksı eğilmiş, lastiği janttan çıkmış veya hava yastığı açıldığı için kendini korumaya almış araçları çekme halkası ve yumuşak sapanlarla şasiye ek hasar vermeden kurtarıyoruz.',
-          'Olay yerinde sürücüyü strese sokan belirsiz fiyat uygulamalarına son veriyoruz. 0543 604 45 99 numarasını arayıp konum ve varış noktası paylaştığınızda kesin ücret önceden söylenir; nakit ya da kredi kartıyla ödeme yaparak aracınızı kasko güvencesiyle teslim ettirirsiniz.'
+          'Olay yerinde sürücüyü strese sokan belirsiz fiyat uygulamalarına son veriyoruz. 0543 604 45 99 numarasını arayıp konum ve varış noktası paylaştığınızda kesin ücret önceden söylenir; nakit ya da kredi kartıyla ödeme yaparak aracınızı sıfır hasar protokolüyle teslim ettirirsiniz.'
         ]
       },
       {
@@ -725,7 +725,7 @@ module.exports = [
         h2: 'Venezia, Karadeniz Mahallesi ve TEM Otoyolu Bağlantısı',
         paragraphs: [
           'Karadeniz Mahallesi’ndeki Venezia Mega Outlet çevresi, Taksim Eğitim ve Araştırma Hastanesi (Gaziosmanpaşa yerleşkesi) ve TEM Gaziosmanpaşa–Küçükköy bağlantı kolu günün her saati yüksek geçiş trafiğine sahiptir. Otoyol bağlantısında hararet, lastik yarılması veya zincirleme temas sonrasında hızlı refleksle olay yerine ulaşıyor, 15–20 dakikalık hedef süremizle sürücüleri riskli şeritten kurtarıyoruz.',
-          'Aracınızı bölgedeki ustalara, Topkapı–Bayrampaşa sanayi sitelerine veya İstanbul genelindeki yetkili servislere kaskolu biçimde naklediyoruz. Kapalı AVM otoparklarında alçak kabinli aracımızla hizmet veriyoruz; 0543 604 45 99 hattından sabit fiyat bilgisini alıp güvenle çağrı oluşturabilirsiniz.'
+          'Aracınızı bölgedeki ustalara, Topkapı–Bayrampaşa sanayi sitelerine veya İstanbul genelindeki yetkili servislere hasarsız biçimde naklediyoruz. Kapalı AVM otoparklarında alçak kabinli aracımızla hizmet veriyoruz; 0543 604 45 99 hattından sabit fiyat bilgisini alıp güvenle çağrı oluşturabilirsiniz.'
         ]
       },
       {
@@ -733,7 +733,7 @@ module.exports = [
         paragraphs: [
           'Gaziosmanpaşa’nın yoğun yerleşimli mahallelerinden Fevzi Çakmak, Kazım Karabekir, Mevlana, Barbaros Hayrettin Paşa ve Hürriyet sokaklarında gece saatlerinde park yoğunluğu en üst seviyeye çıkar. Özellikle akşam mesaisinden dönüp aracını sokağa bırakan sürücüler sabah kontağı çevirdiğinde boşalmış akü, ateşleme bobini hatası ya da debriyaj üst merkezi arızasıyla karşılaşabilir. Sokak genişliğinin iki aracın yan yana geçmesine dahi zor izin verdiği bu noktalarda aceleci ve bilinçsiz çekim girişimleri çamurluk sürtmelerine neden olur.',
           '7/24 Oto Kurtarıcı operatörleri dar mahalle müdahalelerinde önce sokak giriş-çıkış açısını ölçer, ardından en uygun dingil mesafeli kayar kasa ya da ahtapot vinçli aracı konumlandırır. Basit akü boşalmalarında aracı hiç yerinden oynatmadan voltaj korumalı dijital takviye cihazıyla yerinde çalıştırma gerçekleştirilir; mekanik arıza varsa dört tekerlekten takozlu sabitlemeyle araç en yakın açık sanayiye taşınır.',
-          'Gaziosmanpaşa meydanı ve çevre ana caddelerdeki nöbetçi araçlarımız sayesinde pazar günleri ve resmi tatiller dahil her çağrıya hızla yetişiriz. İşlem başlamadan verilen net ücret, mobil POS ile kartlı ödeme imkânı ve taşıma kaskosuyla aracınız baştan sona güvencededir.',
+          'Gaziosmanpaşa meydanı ve çevre ana caddelerdeki nöbetçi araçlarımız sayesinde pazar günleri ve resmi tatiller dahil her çağrıya hızla yetişiriz. İşlem başlamadan verilen net ücret, mobil POS ile kartlı ödeme imkânı ve Hasarsız Taşımayla aracınız baştan sona güvencededir.',
           'Bölgedeki ticari esnafın yoğun kullandığı panelvan, hafif kamyonet ve dağıtım minibüsleri için de yüksek taşıma kapasiteli platformlarımız aktiftir. Özellikle Cengiz Topel ve Bağlarbaşı yönünde mal indirirken debriyaj kaçıran veya şarj lambası yanan ticari taşıtları, yük güvenliğini koruyarak Topkapı, Bayrampaşa ya da İkitelli’deki uzman ustalara gecikmeden ulaştırıyoruz; kurumsal e-fatura işlem bitiminde anında hazırlanır.'
         ]
       }
@@ -774,7 +774,7 @@ module.exports = [
     fieldPhoto: 'lastik-yol-yardim',
     fieldCaption: 'Sultangazi Eski Edirne Asfaltı ve Cebeci hattında patlak lastik ve alt takım arızalarında hızlı yol yardım.',
     metaTitle: 'Sultangazi Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Sultangazi çekici: Eski Edirne Asfaltı, Sultançiftliği, Cebeci ve Habibler hattında 15–20 dk kaskolu oto kurtarma ve lastik desteği. Tel: 0543 604 45 99.',
+    metaDescription: 'Sultangazi çekici: Eski Edirne Asfaltı, Sultançiftliği, Cebeci ve Habibler hattında 15–20 dk hasarsız oto kurtarma ve lastik desteği. Tel: 0543 604 45 99.',
     shortDesc: 'Eski Edirne Asfaltı, Cebeci, Habibler ve Gazi Mahallesi’nde 7/24 oto kurtarma ve lastik yol yardım.',
     arteries: [
       'Eski Edirne Asfaltı',
@@ -810,8 +810,8 @@ module.exports = [
         paragraphs: [
           'Sultangazi’nin ticari hareketliliği yalnızca ana caddelerle sınırlı kalmaz; Zübeyde Hanım, Malkoçoğlu, Cumhuriyet ve Yayla mahallelerindeki tekstil atölyeleri ile toptan dağıtım noktalarında her gün yüzlerce panelvan ve kamyonet yük indirip bindirir. Yokuşlu sokaklarda ağır yük taşıyan ticari araçların şanzıman arızası, aks kırılması ya da fren hortumu patlaması gibi durumlarında yüksek tonajlı uzun şasi platformlarımızı devreye alıyoruz.',
           'Otomatik vitesli yeni nesil binek araçlarda ise vites kolunun park konumunda kilitlenmesi sık rastlanan bir arızadır. Bu durumda aracı zorlayarak çekmek şanzıman dişlisine büyük masraf çıkarır; ekibimiz kilitli tekerlek altına kaydırma patenleri yerleştirip hidrolik kayar kasayı minimum eğime indirerek sıfır sürtünmeyle yükleme yapar.',
-          'TEM Metris bağlantısı üzerinden İkitelli, Topkapı, Bayrampaşa veya Maslak yetkili servislerine yapılan tüm nakillerimiz taşıma kaskosu kapsamındadır. Gece vardiyasında yolda kalan sürücüler için kesintisiz açık hattımızla kredi kartı veya havale kolaylığı ve anında kurumsal e-fatura desteği sağlıyoruz.',
-          'Sultançiftliği, 75. Yıl ve Esentepe civarında kaza sonrası yürüyemez duruma gelen otomobillerde emniyet tutanağı ve görsel kayıtlar tamamlanırken ekibimiz trafik güvenliğini sağlamaya devam eder. Hasarlı tekerlek veya kopmuş tampon parçaları platforma zarar vermeden özenle toplanır; aracınız doğrudan kasko anlaşmalı kaporta atölyesine ya da tercih ettiğiniz yetkili servise teslim edilir.'
+          'TEM Metris bağlantısı üzerinden İkitelli, Topkapı, Bayrampaşa veya Maslak yetkili servislerine yapılan tüm nakillerimiz Hasarsız Taşıma kapsamındadır. Gece vardiyasında yolda kalan sürücüler için kesintisiz açık hattımızla kredi kartı veya havale kolaylığı ve anında kurumsal e-fatura desteği sağlıyoruz.',
+          'Sultançiftliği, 75. Yıl ve Esentepe civarında kaza sonrası yürüyemez duruma gelen otomobillerde emniyet tutanağı ve görsel kayıtlar tamamlanırken ekibimiz trafik güvenliğini sağlamaya devam eder. Hasarlı tekerlek veya kopmuş tampon parçaları platforma zarar vermeden özenle toplanır; aracınız doğrudan sigorta/kurumsal anlaşmalı kaporta atölyesine ya da tercih ettiğiniz yetkili servise teslim edilir.'
         ]
       }
     ],
@@ -834,7 +834,7 @@ module.exports = [
       },
       {
         q: 'Sultangazi’den İkitelli veya Maslak sanayiye çekim ücreti sabit midir?',
-        a: 'Telefonda güzergâh ve araç bilgisi netleştirilerek sabit fiyat teyidi verilir; taşıma kaskosu dahildir ve teslimatta sürpriz ücret çıkmaz.'
+        a: 'Telefonda güzergâh ve araç bilgisi netleştirilerek sabit fiyat teyidi verilir; Hasarsız Taşıma dahildir ve teslimatta sürpriz ücret çıkmaz.'
       }
     ],
     nearbySlugs: ['gaziosmanpasa', 'arnavutkoy', 'gokturk', 'kayasehir', 'basaksehir', 'tem-otoyolu']
@@ -851,8 +851,8 @@ module.exports = [
     fieldPhoto: 'saha-suv',
     fieldCaption: 'Göktürk İstanbul Caddesi ve D-020 Havalimanı yolunda lüks SUV aracın kayar kasaya özenle yüklenmesi.',
     metaTitle: 'Göktürk & Kemerburgaz Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Göktürk & Kemerburgaz çekici: İstanbul Caddesi, Kemer Country, D-020 Havalimanı ve Hasdal yolunda 7/24 kaskolu lüks oto kurtarma. Tel: 0543 604 45 99.',
-    shortDesc: 'Göktürk, Kemer Country, Kemerburgaz ve D-020 Havalimanı yolunda kaskolu lüks ve SUV çekici.',
+    metaDescription: 'Göktürk & Kemerburgaz çekici: İstanbul Caddesi, Kemer Country, D-020 Havalimanı ve Hasdal yolunda 7/24 hasarsız lüks oto kurtarma. Tel: 0543 604 45 99.',
+    shortDesc: 'Göktürk, Kemer Country, Kemerburgaz ve D-020 Havalimanı yolunda hasarsız lüks ve SUV çekici.',
     arteries: [
       'Göktürk İstanbul Caddesi',
       'Kemerburgaz – Hasdal Otoyolu',
@@ -879,7 +879,7 @@ module.exports = [
         h2: 'Kemerburgaz Kent Ormanı, Mithatpaşa ve Odayeri Virajlarında Gece Kurtarma',
         paragraphs: [
           'Kemerburgaz Kent Ormanı, Mithatpaşa, Işıklar, Pirinççi ve Odayeri yönüne uzanan orman içi yollar gece saatlerinde zifiri karanlık ve sisli olabilir. Yağışlı havalarda ıslak yaprak ve çamur nedeniyle virajdan kayıp bankete inen, dere kenarındaki yumuşak toprağa saplanan araçlar için uzun menzilli hidrolik tambur vinçli araçlarımızla çalışıyoruz.',
-          'Orman yolunda telefon sinyalinin zayıfladığı noktalarda 0543 604 45 99 hattına en son yakaladığınız WhatsApp konumunu veya kilometre taşını iletmeniz yeterlidir. Kaskolu, faturalı ve önceden sabitlenmiş fiyat politikamızla Göktürk–Kemerburgaz hattında yılın 365 günü görev başındayız.'
+          'Orman yolunda telefon sinyalinin zayıfladığı noktalarda 0543 604 45 99 hattına en son yakaladığınız WhatsApp konumunu veya kilometre taşını iletmeniz yeterlidir. hasarsız, faturalı ve önceden sabitlenmiş fiyat politikamızla Göktürk–Kemerburgaz hattında yılın 365 günü görev başındayız.'
         ]
       },
       {
@@ -963,7 +963,7 @@ module.exports = [
         paragraphs: [
           'Karadeniz’e açılan kuzey rüzgâr koridorunda yer alan Arnavutköy, Bolluca, Haraççı, Boğazköy İstiklal ve Hadımköy çevresi kış aylarında İstanbul’un en sert kar, buzlanma ve yoğun sis gören bölgelerindendir. Sabah erken saatlerde gizli buzlanma nedeniyle kayıp kaldırıma çarpan, ön rot kolu eğilen veya şarampol kenarına inen binek ve ticari araçlar için standart çekim yöntemleri yetersiz kalır.',
           'Bu zorlu hava koşullarında ağır çekişli tambur vinç, kaydırmaz tekerlek takozları ve yüksek görüş mesafeli reflektör donanımıyla sahaya çıkıyoruz. Dizel yakıt donması, akü marş gücünün tamamen tükenmesi veya elektronik fren kilidi sorunlarında yerinde akım korumalı takviye yapıp aracı çalıştırıyoruz; mekanik onarım gerekiyorsa kayar kasa ile en yakın açık servise naklediyoruz.',
-          'Arnavutköy ve Hadımköy’deki sanayi tesislerinden İstanbul merkezdeki marka yetkili servislerine ya da Trakya yönündeki illere kadar her mesafede taşıma kaskosu, kurumsal fatura ve sabit fiyat güvencesiyle yıl boyu görev başındayız.',
+          'Arnavutköy ve Hadımköy’deki sanayi tesislerinden İstanbul merkezdeki marka yetkili servislerine ya da Trakya yönündeki illere kadar her mesafede Hasarsız Taşıma, kurumsal fatura ve sabit fiyat güvencesiyle yıl boyu görev başındayız.',
           'Yeni yerleşim alanları olan Mustafa Kemal Paşa, Nenehatun, Adnan Menderes ve Mavigöl mahallelerindeki site otoparklarında da binek otomobil ve aile SUV’ları için alçak eğimli kayar kasa desteği veriyoruz. Aracınız otomatik şanzıman kilidine düştüyse tekerlek patenleriyle sürtünmesiz yükleme yapılır; böylece hem vites kutusu hem de alt muhafaza tam koruma altında taşınır.'
         ]
       }
@@ -987,7 +987,7 @@ module.exports = [
       },
       {
         q: 'Hadımköy’deki lojistik firmamız için kredi kartı ve kurumsal e-fatura imkânı var mı?',
-        a: 'Tüm ticari ve bireysel çağrılarda mobil POS ile kartlı ödeme kabul ediyor, resmi e-fatura ve taşıma kaskosuyla hizmet veriyoruz.'
+        a: 'Tüm ticari ve bireysel çağrılarda mobil POS ile kartlı ödeme kabul ediyor, resmi e-fatura ve Hasarsız Taşımayla hizmet veriyoruz.'
       }
     ],
     nearbySlugs: ['istanbul-havalimani', 'kayasehir', 'gokturk', 'sultangazi', 'esenyurt', 'kuzey-marmara-otoyolu']
@@ -1004,8 +1004,8 @@ module.exports = [
     fieldPhoto: 'otoyol-cekici',
     fieldCaption: 'Büyükçekmece Rampası ve Mimaroba sahil güzergâhında gün batımında kayar kasa araç nakliyesi.',
     metaTitle: 'Büyükçekmece Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Büyükçekmece çekici: E-5 Büyükçekmece Rampası, Mimaroba, Sinanoba, Kumburgaz ve Alkent hattında 20–25 dk kaskolu oto kurtarma. Tel: 0543 604 45 99.',
-    shortDesc: 'Büyükçekmece Rampası, Mimaroba, Sinanoba, Alkent ve Kumburgaz’da 7/24 kaskolu çekici.',
+    metaDescription: 'Büyükçekmece çekici: E-5 Büyükçekmece Rampası, Mimaroba, Sinanoba, Kumburgaz ve Alkent hattında 20–25 dk hasarsız oto kurtarma. Tel: 0543 604 45 99.',
+    shortDesc: 'Büyükçekmece Rampası, Mimaroba, Sinanoba, Alkent ve Kumburgaz’da 7/24 hasarsız çekici.',
     arteries: [
       'Büyükçekmece Rampası (E-5)',
       'Mimaroba – Sinanoba Sahil Yolu',
@@ -1029,7 +1029,7 @@ module.exports = [
         ]
       },
       {
-        h2: 'Alkent 2000, Karaağaç, Tepecik ve Göl Köprüsü Hattında Kaskolu Nakil',
+        h2: 'Alkent 2000, Karaağaç, Tepecik ve Göl Köprüsü Hattında Güvenli Nakil',
         paragraphs: [
           'Büyükçekmece Gölü’nün kuzeyindeki Alkent 2000, Karaağaç, Toskana Vadisi, Tepecik ve Türkoba bölgesi seçkin villa siteleriyle öne çıkar. Bu hattaki yüksek segment sedan, coupe ve elektrikli SUV’lar için düşük eğimli uzatma rampaları kullanarak tampon ve batarya alt korumasını tamamen güvence altına alıyoruz.',
           'Büyükçekmece Gölü köprüsü çevresinde sert lodos ve poyraz rüzgârlarında dahi dengeli yükleme yapan deneyimli operatörlerimiz, aracınızı ister Büyükçekmece ve Beylikdüzü sanayilerine ister şehir merkezindeki yetkili servislere taşır. 0543 604 45 99 hattından işlem öncesi net fiyat teyidi alabilirsiniz.'
@@ -1041,7 +1041,7 @@ module.exports = [
           'Büyükçekmece’nin iç mahallelerinden Pınartepe, Muratçeşme, Ulus, Mimarsinan Merkez ve Çakmaklı çevresi hem yerleşik konut nüfusunu hem de sanayi-ticaret trafiğini bir arada barındırır. Özellikle yaz aylarında hafta sonu tatilcilerinin eklenmesiyle sahil yollarında ve E-5 yan bağlantılarında trafik dur-kalk ilerler; bu yoğunlukta şarj dinamosu kesintisi, soğutma fanı arızası veya klima kompresörü kilitlenmesi sıkça görülür.',
           'Aracınız çalışır durumda değilse ya da motor arıza lambası kırmızı yanıyorsa aracı zorla yürütmek yerine yerinde profesyonel destek almak yüksek tamir faturalarının önüne geçer. Ekibimiz akü ölçümü, stepne montajı gibi hızlı çözümlerle yola devam etmenizi sağlar; çekim gerektiğinde ise tekerleklerden yumuşak polyester kayışlarla sabitleme yaparak aracınızı çiziksiz biçimde teslim noktasına ulaştırır.',
           'Gece saatlerinde Büyükçekmece sahilinden Kumburgaz sınırına kadar açık nöbetçi kurtarıcılarımızla tek telefonda sabit fiyat teyidi alıyor, mobil POS ile kartlı ödeme ve resmi fatura avantajıyla güvenle hizmet veriyoruz.',
-          'Ayrıca Büyükçekmece ve Mimaroba çıkışlı motosiklet kullanıcıları için de özel aparatlı taşıma sağlıyoruz. Sahil gezintisi sırasında zincir kopması, lastik patlaması veya ateşleme arızası yaşayan iki tekerlekli araçları ön teker kızağı ve yumuşak kayışlarla dik konumda sabitleyerek grenajlara tek çizik gelmeden en yakın motosiklet servisine teslim ediyoruz; taşıma boyunca tüm yük kasko kapsamındadır.'
+          'Ayrıca Büyükçekmece ve Mimaroba çıkışlı motosiklet kullanıcıları için de özel aparatlı taşıma sağlıyoruz. Sahil gezintisi sırasında zincir kopması, lastik patlaması veya ateşleme arızası yaşayan iki tekerlekli araçları ön teker kızağı ve yumuşak kayışlarla dik konumda sabitleyerek grenajlara tek çizik gelmeden en yakın motosiklet servisine teslim ediyoruz; taşıma boyunca tüm yük sigorta/kurumsal kapsamındadır.'
         ]
       }
     ],
@@ -1059,12 +1059,12 @@ module.exports = [
         a: 'Yedek lastiğiniz varsa yerinde değiştiriyoruz; yoksa aracınızı kayar kasa ile nöbetçi açık lastikçiye ya da güvenli ikamet adresinize çekiyoruz.'
       },
       {
-        q: 'Alkent 2000’deki lüks aracımı Maslak veya Florya yetkili servisine kaskolu taşır mısınız?',
+        q: 'Alkent 2000’deki lüks aracımı Maslak veya Florya yetkili servisine hasarsız taşır mısınız?',
         a: 'Evet. Uzatma rampalı kayar kasa aracımız ve taşıma sigortamızla Büyükçekmece’den İstanbul’un tüm yetkili servislerine çiziksiz teslimat yapıyoruz.'
       },
       {
         q: 'Büyükçekmece’den Çorlu veya Tekirdağ yönüne de çekici hizmetiniz bulunuyor mu?',
-        a: 'Elbette. Şehir içi servislerin yanı sıra Trakya ve tüm Türkiye yönüne sözleşmeli ve kaskolu şehirlerarası oto taşıma gerçekleştiriyoruz.'
+        a: 'Elbette. Şehir içi servislerin yanı sıra Trakya ve tüm Türkiye yönüne sözleşmeli ve Güvenli Şehirlerarası oto taşıma gerçekleştiriyoruz.'
       }
     ],
     nearbySlugs: ['beylikduzu', 'silivri', 'catalca', 'esenyurt', 'avcilar', 'e5-d100']
@@ -1079,9 +1079,9 @@ module.exports = [
     eta: '25–35 Dk',
     hero: 'sehirlerarasi',
     fieldPhoto: 'otoyol-cekici',
-    fieldCaption: 'Silivri TEM Otoyolu ve Kınalı Kavşağı koridorunda uzun mesafe kaskolu oto kurtarma ve şehirlerarası nakil.',
+    fieldCaption: 'Silivri TEM Otoyolu ve Kınalı Kavşağı koridorunda uzun mesafe hasarsız oto kurtarma ve şehirlerarası nakil.',
     metaTitle: 'Silivri Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Silivri çekici: TEM Silivri, Selimpaşa, Gümüşyaka ve Kınalı Kavşağı’nda 25–35 dk kaskolu oto kurtarma ve şehirlerarası taşıma. Tel: 0543 604 45 99.',
+    metaDescription: 'Silivri çekici: TEM Silivri, Selimpaşa, Gümüşyaka ve Kınalı Kavşağı’nda 25–35 dk hasarsız oto kurtarma ve şehirlerarası taşıma. Tel: 0543 604 45 99.',
     shortDesc: 'Silivri TEM, Selimpaşa, Gümüşyaka ve Kınalı hattında 7/24 otoyol çekici ve şehirlerarası nakil.',
     arteries: [
       'Silivri TEM Otoyolu & Gişeleri',
@@ -1109,7 +1109,7 @@ module.exports = [
         h2: 'Değirmenköy, Ortaköy, Fenerköy ve Şehirlerarası Oto Taşıma',
         paragraphs: [
           'Silivri’nin iç kesimlerindeki Ortaköy Sanayi, Değirmenköy, Fenerköy, Alipaşa, Büyükkılıçlı ve Çeltik köylerinde tarım ve sanayi araçlarının yanı sıra binek otomobiller de sıklıkla kırsal yollarda lastik veya mekanik arıza yaşar. Karanlık köy yollarında çukura veya şarampole kayan araçlar için güçlü vinç donanımlı kurtarıcılarımız devreye girer.',
-          'Ayrıca Silivri’de yolda kalan şehir dışı ziyaretçiler için yalnızca yerel sanayi değil, Edirne, Tekirdağ, Bursa, İzmir veya Ankara gibi illere taşıma kaskolu ve sözleşmeli şehirlerarası oto nakliye de yapıyoruz. 0543 604 45 99 hattından mesafeye göre net sabit fiyatınızı hemen öğrenebilirsiniz.'
+          'Ayrıca Silivri’de yolda kalan şehir dışı ziyaretçiler için yalnızca yerel sanayi değil, Edirne, Tekirdağ, Bursa, İzmir veya Ankara gibi illere taşıma güvenli ve sözleşmeli şehirlerarası oto nakliye de yapıyoruz. 0543 604 45 99 hattından mesafeye göre net sabit fiyatınızı hemen öğrenebilirsiniz.'
         ]
       },
       {
@@ -1129,7 +1129,7 @@ module.exports = [
       },
       {
         q: 'Trakya dönüşü Gümüşyaka’da aracım bozuldu, İstanbul’daki yetkili servisime kadar çeker misiniz?',
-        a: 'Evet. Gümüşyaka, Selimpaşa ve Silivri’nin her noktasından İstanbul’un Avrupa ve Anadolu Yakası’ndaki tüm servislerine kaskolu nakil yapıyoruz.'
+        a: 'Evet. Gümüşyaka, Selimpaşa ve Silivri’nin her noktasından İstanbul’un Avrupa ve Anadolu Yakası’ndaki tüm servislerine Güvenli Nakil yapıyoruz.'
       },
       {
         q: 'Silivri’de yolda kaldım ama aracımı Çorlu veya Edirne’deki servise göndermek istiyorum, mümkün mü?',
@@ -1158,7 +1158,7 @@ module.exports = [
     fieldPhoto: 'kazali-kurtarma',
     fieldCaption: 'Çatalca Subaşı ve Kuzey Marmara Nakkaş hattında virajlı orman yolundan kazalı ve arızalı araç kurtarma.',
     metaTitle: 'Çatalca Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Çatalca çekici: Muratbey, Subaşı, Binkılıç, Yalıköy ve Nakkaş Kuzey Marmara bağlantısında 25–35 dk vinçli ve kaskolu oto kurtarma. 0543 604 45 99.',
+    metaDescription: 'Çatalca çekici: Muratbey, Subaşı, Binkılıç, Yalıköy ve Nakkaş Kuzey Marmara bağlantısında 25–35 dk vinçli ve hasarsız oto kurtarma. 0543 604 45 99.',
     shortDesc: 'Çatalca merkez, Muratbey, Subaşı, Binkılıç, Yalıköy ve Nakkaş kavşağında 7/24 vinçli kurtarıcı.',
     arteries: [
       'TEM Çatalca – Muratbey Bağlantısı',
@@ -1186,7 +1186,7 @@ module.exports = [
         h2: 'Ferhatpaşa, Kaleiçi ve Kırsal Mahallelerde 7/24 Şeffaf Hizmet',
         paragraphs: [
           'Çatalca Merkez Ferhatpaşa, Kaleiçi, İzzettin, Elbasan, Ovayenice ve Akalan mahallelerinde akşam saatlerinden sonra nöbetçi tamirci veya lastikçi bulmak oldukça güçtür. Çiftlik evlerinden ya da köy içi yollardan İstanbul merkezdeki yetkili servislere kadar tek seferde kesintisiz taşıma yapıyoruz.',
-          'Orman içi noktalarda cep telefonu şebekesi zayıflasa bile sinyal yakaladığınız anda 0543 604 45 99 hattına en yakın köy tabelasını veya konum pini bilgisini iletmeniz yeterlidir. Kaskolu nakliye, mobil POS ile kartlı ödeme ve işlem öncesi sabit fiyat teyidiyle Çatalca’nın en uç noktasında dahi güvenle yanınızdayız.'
+          'Orman içi noktalarda cep telefonu şebekesi zayıflasa bile sinyal yakaladığınız anda 0543 604 45 99 hattına en yakın köy tabelasını veya konum pini bilgisini iletmeniz yeterlidir. hasarsız nakliye, mobil POS ile kartlı ödeme ve işlem öncesi sabit fiyat teyidiyle Çatalca’nın en uç noktasında dahi güvenle yanınızdayız.'
         ]
       },
       {
@@ -1194,7 +1194,7 @@ module.exports = [
         paragraphs: [
           'Çatalca’nın geniş kırsal coğrafyasında Çanakça, Dağyenice, Ormanlı, Çiftlikköy ve Kestanelik gibi yerleşimlere giden asfalt ve stabilize yollar mevsim geçişlerinde ciddi yıpranma gösterir. Özellikle sonbahar yağışlarında toprak banketlerin yumuşaması ve kış aylarında yüksek kesimlerde oluşan buzlanma, şehir içi lastiklerle bölgeye gelen sürücülerin yoldan çıkmasına veya aracın alt takımının taşlara sürtmesine neden olur.',
           'Karter korumasının delinmesi, şanzıman yağ soğutucusunun hasar görmesi veya iki lastiğin birden taş kesmesi gibi durumlarda aracı birkaç yüz metre bile yürütmek motoru tamamen kullanılamaz hale getirebilir. Kurtarıcı ekibimiz tekerlek takozları ve düşük eğimli kayar kasa platformuyla otomobili olduğu noktadan güvenle kaldırır; dilerseniz Çatalca merkezdeki ustalara, dilerseniz Beylikdüzü, İkitelli veya Maslak yetkili servislerine kadar tek aktarmayla götürür.',
-          'Hafta içi gümrük ve lojistik araçlarına, hafta sonu ise doğa gezginlerine kesintisiz destek veren nöbetçi filomuzla yılın her günü şeffaf, faturalı ve taşıma kaskolu kurtarma gerçekleştiriyoruz.',
+          'Hafta içi gümrük ve lojistik araçlarına, hafta sonu ise doğa gezginlerine kesintisiz destek veren nöbetçi filomuzla yılın her günü şeffaf, faturalı ve taşıma Profesyonel Kurtarma gerçekleştiriyoruz.',
           'Elektrikli araçlarla Çatalca yaylalarına ve Karadeniz sahiline çıkan sürücüler için de menzil bitmesi veya şarj istasyonuna erişememe durumlarında özel hassasiyet gösteriyoruz. Dört tekerleği platforma tamamen oturan kayar kasa kurtarıcımızla aracınızı en yakın hızlı şarj noktasına ya da İstanbul merkezdeki yetkili servisinize batarya alt muhafazasına zarar vermeden ulaştırıyoruz.'
         ]
       }
@@ -1214,7 +1214,7 @@ module.exports = [
       },
       {
         q: 'Subaşı veya İnceğiz’de gece geç saatte karter delindi, aracı İstanbul merkezdeki servisime götürür müsünüz?',
-        a: 'Motoru kesinlikle çalıştırmadan beklemenizi öneririz; aracınızı kayar kasaya alıp gece dahil dilediğiniz İstanbul yetkili servisine veya evinizin önüne kaskolu olarak teslim ediyoruz.'
+        a: 'Motoru kesinlikle çalıştırmadan beklemenizi öneririz; aracınızı kayar kasaya alıp gece dahil dilediğiniz İstanbul yetkili servisine veya evinizin önüne güvenle teslim ediyoruz.'
       },
       {
         q: 'Çatalca’nın uzak köylerine çağrıldığında ekstra sürpriz yol ücreti çıkar mı?',

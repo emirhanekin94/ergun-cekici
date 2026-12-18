@@ -179,7 +179,7 @@ function renderHead({
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="${fontsUrl}" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="${fontsUrl}"></noscript>
-  <link rel="stylesheet" href="/css/style.css?v=3">
+  <link rel="stylesheet" href="/css/style.css?v=4">
   <script>window.__SITE_ADS__=${adsConfig};</script>
   ${finalSchema ? `<script type="application/ld+json">${JSON.stringify(finalSchema)}</script>` : ''}
 </head>
@@ -264,7 +264,7 @@ function renderFooter(services, regions) {
           <img src="/images/logo.svg" alt="${esc(biz.brandName)}" width="40" height="40" loading="lazy">
           <div>
             <span class="f-brand-name">${esc(biz.brandName)}</span>
-            <span class="f-brand-sub">7/24 İstanbul Kaskolu Oto Çekici &amp; Kurtarma</span>
+            <span class="f-brand-sub">7/24 İstanbul Profesyonel Oto Çekici &amp; Kurtarma</span>
           </div>
         </a>
         <p class="f-brand-desc">Anadolu ve Avrupa Yakası’nda 100 bölge, TEM, E-5 ve Kuzey Marmara Otoyolu’nda kayar kasa, ahtapot vinç ve alçak tavan kurtarıcı filomuzla 7/24 kesintisiz hizmet veriyoruz.</p>
@@ -380,9 +380,6 @@ function renderRegionCard(r, extra = false) {
     </div>
     <h3>${esc(r.name)} Oto Çekici</h3>
     <p>${esc(r.shortDesc)}</p>
-    <div class="region-tags">
-      ${(r.arteries || []).slice(0, 3).map(a => `<span class="region-tag">${esc(a)}</span>`).join('')}
-    </div>
     <span class="card-link"><span>Bölgeyi İncele</span>${ICONS.arrow}</span>
   </a>`;
 }
@@ -401,7 +398,7 @@ function renderHowWeWork(regionLabel = 'İstanbul') {
     },
     {
       num: '03',
-      title: 'Hasarsız & Kaskolu Yükleme',
+      title: 'Hasarsız & hasarsız Yükleme',
       desc: 'Sıfır eğimli hidrolik platforma tampon ve şasi korumalı 4 noktadan gerdirme kayışlarıyla sabitleme yapılır.'
     },
     {
@@ -426,11 +423,11 @@ function renderHowWeWork(regionLabel = 'İstanbul') {
 function renderWhyUsGrid() {
   const items = [
     { ico: ICONS.clock, title: 'Ortalama 10–15 Dk Varış', desc: 'Anadolu ve Avrupa Yakası stratejik bekleme noktalarıyla uzun beklemeyi ortadan kaldırıyoruz.' },
-    { ico: ICONS.shield, title: '%100 Taşıma Kaskosu', desc: 'Yükleme anından teslimata kadar aracınız kurumsal taşıma emtia güvencesi altındadır.' },
+    { ico: ICONS.shield, title: '%100 Hasarsız Taşıma', desc: 'Yükleme anından teslimata kadar aracınız kurumsal taşıma Hasarsız Taşıma altındadır.' },
     { ico: ICONS.card, title: 'Telefonda Sabit Fiyat', desc: 'Yola çıkmadan önce tüm mesafe ve işlem ücreti netleştirilir, yükleme sonrası ek bedel çıkmaz.' },
     { ico: ICONS.truck, title: 'Sıfır Hasarlı Kayar Kasa', desc: 'Düşük tamponlu spor, otomatik vites ve elektrikli araçlar için düşük açılı hidrolik rampalar.' },
     { ico: ICONS.wrench, title: 'Ahtapot & Kapalı Otopark', desc: 'Tekerleği kilitli araçlar ve alçak tavanlı AVM/site garajları için özel donanımlı kurtarıcılar.' },
-    { ico: ICONS.check, title: 'Mobil POS & Kurumsal Fatura', desc: 'Kredi kartı ile yerinde ödeme imkânı, kasko dosyası ve şirket giderleri için resmi fatura.' }
+    { ico: ICONS.check, title: 'Mobil POS & Kurumsal Fatura', desc: 'Kredi kartı ile yerinde ödeme imkânı, kurumsal muhasebe ve şirket giderleri için resmi fatura.' }
   ];
   return `<div class="why-grid">
     ${items

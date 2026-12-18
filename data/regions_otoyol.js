@@ -13,7 +13,7 @@ module.exports = [
     fieldPhoto: 'saha-gunbatimi',
     fieldCaption: 'TEM Otoyolu Çamlıca gişeleri yönünde arıza yapan sedan otomobil, reflektörlü şerit korumasıyla kayar kasa platforma alınırken.',
     metaTitle: 'TEM Otoyolu (O-4) Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'TEM Otoyolu (O-4) Çamlıca, Mahmutbey, Ümraniye ve Kurtköy hattında 10-15 dk içinde 7/24 kaskolu oto çekici. Sabit fiyat için arayın: 0543 604 45 99.',
+    metaDescription: 'TEM Otoyolu (O-4) Çamlıca, Mahmutbey, Ümraniye ve Kurtköy hattında 10-15 dk içinde 7/24 Profesyonel Oto Çekici. Sabit fiyat için arayın: 0543 604 45 99.',
     shortDesc: 'Çamlıca–Mahmutbey ve Kurtköy O-4 hattında emniyet şeridi korumalı hızlı otoyol çekicisi.',
     arteries: [
       'Çamlıca Gişeleri',
@@ -41,14 +41,14 @@ module.exports = [
         h2: 'TEM Hattından Sanayi Sitelerine ve Yetkili Servislere Doğrudan Sevk',
         paragraphs: [
           'TEM Otoyolu üzerinde en sık karşılaştığımız arızalar uzun süreli yüksek devir kaynaklı turbo hortumu patlaması, soğutma suyu kaçakları, alternatör kayışı kopması ve ağır yük altındaki hafif ticari araçlarda şaft sorunlarıdır. Aracınız yürüyemez hale geldiğinde rastgele bir otoyol kenarı tamircisine bırakılmak yerine kendi güvendiğiniz ustaya veya markanın yetkili servisine gitmek istersiniz. Anadolu Yakası yönünde kalan araçları Dudullu İMES, Kadosan, Bostancı Oto Sanayi veya Pendik servis kümelerine; Avrupa Yakası geçişindeki araçları ise İkitelli Bağcılar-Güngören Sanayi, Maslak Atatürk Oto Sanayi veya Mahmutbey yetkili servislerine tek seferde ulaştırıyoruz.',
-          'Yolculuğunuz şehirler arası bir rota üzerindeyse ve aracın İstanbul içinde tamir edilmesi mümkün görünmüyorsa, doğrudan Kocaeli, Sakarya, Bursa ya da Tekirdağ yönündeki adresinize de kaskolu nakil planlayabiliyoruz. Böylece aracınızı ikinci kez indirme-bindirme maliyetine girmeden hedef noktaya teslim alırsınız.'
+          'Yolculuğunuz şehirler arası bir rota üzerindeyse ve aracın İstanbul içinde tamir edilmesi mümkün görünmüyorsa, doğrudan Kocaeli, Sakarya, Bursa ya da Tekirdağ yönündeki adresinize de Güvenli Nakil planlayabiliyoruz. Böylece aracınızı ikinci kez indirme-bindirme maliyetine girmeden hedef noktaya teslim alırsınız.'
         ]
       },
       {
-        h2: 'Yola Çıkmadan Sabit Fiyat Teyidi ve Kaskolu Taşıma Güvencesi',
+        h2: 'Yola Çıkmadan Sabit Fiyat Teyidi ve Hasarsız Taşıma Güvencesi',
         paragraphs: [
           'Otoyolda aracın arızalanması zaten yeterince stresli bir durumdur; buna bir de varışta değişen sürpriz ücretlerin eklenmesine izin vermiyoruz. 0543 604 45 99 hattımızdan yön, araç sınıfı ve teslim edilecek ilçe bilgisini verdiğiniz anda kilometresi, HGS otoyol geçişi ve olası özel aparat gereksinimi dahil net rakam telefonda bildirilir. Onayınız olmadan çekici hareket ettirilmez ve teslimat sonunda konuşulan tutarın dışına çıkılmaz.',
-          'Taşıma süreci boyunca aracınız taşıyıcı sorumluluk sigortası kapsamındadır. Kurumsal filo araçları, kiralık otomobiller veya kasko poliçesinden yol yardım bedeli rücu edecek bireysel sürücüler için resmi fatura ve taşıma evrakı aynı gün düzenlenir. Gece yarısı Çamlıca gişelerinde ya da yağmurlu bir sabah Mahmutbey çıkışında kaldığınızda, 7/24 Oto Kurtarıcı şeffaf fiyat ve dakik müdahale disipliniyle yanınızdadır.'
+          'Taşıma süreci boyunca aracınız taşıyıcı sorumluluk sigortası kapsamındadır. Kurumsal filo araçları, kiralık otomobiller veya kurumsal faturanden yol yardım bedeli rücu edecek bireysel sürücüler için resmi fatura ve taşıma evrakı aynı gün düzenlenir. Gece yarısı Çamlıca gişelerinde ya da yağmurlu bir sabah Mahmutbey çıkışında kaldığınızda, 7/24 Oto Kurtarıcı şeffaf fiyat ve dakik müdahale disipliniyle yanınızdadır.'
         ]
       }
     ],
@@ -95,7 +95,7 @@ module.exports = [
     fieldPhoto: 'sehirlerarasi',
     fieldCaption: 'Kuzey Marmara Otoyolu O-7 hattında uzun yol arızası yaşayan SUV model, acil cep alanında emniyetli biçimde çekiciye sabitlenirken.',
     metaTitle: 'Kuzey Marmara Otoyolu Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Kuzey Marmara Otoyolu (O-7) YSS Köprüsü, Hüseyinli, Fenertepe ve Kurnaköy hattında 7/24 kaskolu çekici. Hızlı müdahale için arayın: 0543 604 45 99.',
+    metaDescription: 'Kuzey Marmara Otoyolu (O-7) YSS Köprüsü, Hüseyinli, Fenertepe ve Kurnaköy hattında 7/24 hasarsız çekici. Hızlı müdahale için arayın: 0543 604 45 99.',
     shortDesc: 'O-7 YSS Köprüsü, Hüseyinli, Odayeri ve Kurnaköy aksında yüksek hızlı otoyol kurtarma.',
     arteries: [
       'Yavuz Sultan Selim Köprüsü Bağlantısı',
@@ -123,14 +123,14 @@ module.exports = [
         h2: 'Yüksek Hızda Lastik Yarılması ve Kazalı Araç Kurtarma Disiplini',
         paragraphs: [
           'Kuzey Marmara Otoyolu gibi açık ve rüzgarlı hatlarda yüksek süratte yaşanan lastik patlamaları çoğu zaman jant yanağının da eğilmesine neden olur; bu durumda stepne takmak hem teknik olarak mümkün olmaz hem de saniyede otuz beş metre hızla geçen araçların yanında kriko kurmak büyük risk taşır. Emniyet şeridinde kendi başınıza tekerlek değiştirmeye çalışmak yerine 0543 604 45 99 hattımızı arayarak aracınızı güvenli bir lastik servisine aldırmanız en doğru yaklaşımdır. Run-flat lastikli araçlarda dahi yanak yırtılması söz konusuysa yürüyerek devam etmek jantı ve süspansiyon bileşenlerini bozar.',
-          'Bariyer teması veya çoklu çarpışma yaşanan kazalarda ise önce polis ve otoyol jandarma tutanak süreçleri tamamlanır, ardından vinç donanımlı kurtarıcılarımız hasarlı aracı yürüyen aksamda ek kırılma oluşturmadan platforma çıkarır. Hüseyinli, Paşaköy, Kurnaköy, Fenertepe ve Odayeri bağlantılarından hem Anadolu hem Avrupa Yakası yetkili servislerine doğrudan kaskolu teslimat yapılır.'
+          'Bariyer teması veya çoklu çarpışma yaşanan kazalarda ise önce polis ve otoyol jandarma tutanak süreçleri tamamlanır, ardından vinç donanımlı kurtarıcılarımız hasarlı aracı yürüyen aksamda ek kırılma oluşturmadan platforma çıkarır. Hüseyinli, Paşaköy, Kurnaköy, Fenertepe ve Odayeri bağlantılarından hem Anadolu hem Avrupa Yakası yetkili servislerine doğrudan hasarsız teslimat yapılır.'
         ]
       },
       {
         h2: 'Gece Gündüz Şeffaf Fiyatlandırma ve Fatura Desteği',
         paragraphs: [
           'Şehir merkezine uzak bir otoyol noktasında kaldığınızda sürücülerin en büyük çekincesi mesafeye bağlı belirsiz çekici ücretleridir. 7/24 Oto Kurtarıcı olarak Kuzey Marmara Otoyolu üzerindeki her çağrıda hareket etmeden önce net mesafeyi ve köprü/otoyol geçiş kalemlerini hesaplayıp tek bir rakam sunuyoruz. Gece yarısı, resmi tatil veya yoğun yağış bahanesiyle sonradan ek masraf talep edilmez. Onayınız alındıktan sonra çekicinin plakası yerine doğrudan operatörümüzün adı, telefonu ve anlık varış süresi sizinle paylaşılır.',
-          'Kaskonuzun yol yardım teminatı sınırlıysa veya kasko çekicisinin saatler süren bekleme süresini göze almak istemiyorsanız, tarafımızdan kesilen resmi fatura ve çekim belgesiyle sigorta şirketinizden geri ödeme talebinde bulunabilirsiniz. YSS Köprüsü yaklaşımından Kınalı veya Gebze yönüne kadar tüm O-7 aksında 7/24 kesintisiz erişim sunuyoruz.'
+          'sigorta/kurumsalnuzun yol yardım teminatı sınırlıysa veya sigorta/kurumsal çekicisinin saatler süren bekleme süresini göze almak istemiyorsanız, tarafımızdan kesilen resmi fatura ve çekim belgesiyle sigorta şirketinizden geri ödeme talebinde bulunabilirsiniz. YSS Köprüsü yaklaşımından Kınalı veya Gebze yönüne kadar tüm O-7 aksında 7/24 kesintisiz erişim sunuyoruz.'
         ]
       }
     ],
@@ -212,7 +212,7 @@ module.exports = [
         h2: 'Düşük Tamponlu Araçlar ve Trafik İçinde Hasarsız Yükleme Tekniği',
         paragraphs: [
           'E-5 trafiğinde aceleyle yapılan özensiz çekimler, özellikle ön tamponu yere yakın sedan ve spor paketli araçlarda lip kırılmasına veya karter sürtmesine yol açabilir. 7/24 Oto Kurtarıcı ekibi hızlı olmayı asla acelecilikle karıştırmaz. Kayar kasa platformunu yere sıfıra yakın açıyla yatırıyor, gerekiyorsa ekstra ahşap veya kompozit uzatma rampası koyarak tampon altından rahat geçiş sağlıyoruz. Araç platforma çıktıktan sonra tekerlek takozları ve dört noktadan gerdirme kayışları kontrol edilmeden hareket edilmez.',
-          'Çekim öncesi telefonda bulunduğunuz metrobüs durağı veya kavşak adıyla teslimat adresini netleştirip sabit fiyat teyidi veriyoruz. E-5 yoğunluğunda trafiğin yavaş ilerlemesi nedeniyle saatlik bekleme ücreti eklenmez; konuştuğumuz fiyat neyse teslimat sonunda aynı rakam geçerlidir. Taşıma süreci boyunca aracınız kaskolu nakil güvencesi altında olup talep halinde fatura anında düzenlenir.'
+          'Çekim öncesi telefonda bulunduğunuz metrobüs durağı veya kavşak adıyla teslimat adresini netleştirip sabit fiyat teyidi veriyoruz. E-5 yoğunluğunda trafiğin yavaş ilerlemesi nedeniyle saatlik bekleme ücreti eklenmez; konuştuğumuz fiyat neyse teslimat sonunda aynı rakam geçerlidir. Taşıma süreci boyunca aracınız Güvenli Nakil güvencesi altında olup talep halinde fatura anında düzenlenir.'
         ]
       }
     ],
@@ -294,7 +294,7 @@ module.exports = [
         h2: 'Ümraniye Merkez Konum Avantajıyla Ekonomik ve Sabit Fiyat',
         paragraphs: [
           'Şile Otoyolu’nda kalan pek çok sürücü, uzak bölgelerden gelen çekicilerin yüksek kilometre açılış ücretleriyle karşılaşır. 7/24 Oto Kurtarıcı’nın ana üssünün Ümraniye merkezde ve Çekmeköy bağlantısının hemen başında yer alması, D-020 güzergahı için hem varış süresini kısaltır hem de maliyeti makul seviyede tutar. Taşdelen, Alemdağ, Nişantepe, Ömerli ve Şile istikametinde mesafe bazlı şeffaf ücretlendirme uygulanır. Araç kurtarma sırasında vinç veya özel aparat gerekecekse bu durum da daha araç hareket etmeden net olarak konuşulur.',
-          'Binek otomobil, 4x4 SUV, motosiklet veya karavan çekimi fark etmeksizin hangi ekipmanın gerektiğini telefonda netleştirir, yola çıkmadan kesin fiyatı bildiririz. Aracınız kaskolu taşımaya tabi olup talep halinde kurumsal fatura ve hasar servisine doğrudan teslim tutanağı sağlanır. İster Çekmeköy merkez bağlantısında ister Ömerli virajlarında olun, gece gündüz aynı disiplinle yanınızdayız.'
+          'Binek otomobil, 4x4 SUV, motosiklet veya karavan çekimi fark etmeksizin hangi ekipmanın gerektiğini telefonda netleştirir, yola çıkmadan kesin fiyatı bildiririz. Aracınız Hasarsız Taşımaya tabi olup talep halinde kurumsal fatura ve hasar servisine doğrudan teslim tutanağı sağlanır. İster Çekmeköy merkez bağlantısında ister Ömerli virajlarında olun, gece gündüz aynı disiplinle yanınızdayız.'
         ]
       }
     ],
@@ -368,7 +368,7 @@ module.exports = [
       {
         h2: 'Kurtköy – Viaport – TEM Bağlantısı ve Pendik Servis Ağına Nakil',
         paragraphs: [
-          'Havalimanı yalnızca terminal alanından ibaret değildir; TEM Sabiha Gökçen ayrımı, Teknopark Bulvarı, Kurtköy kavşağı ve Viaport çevresi günün her saatinde yoğun transfer, taksi ve bireysel araç trafiği taşır. Bu bağlantı yollarında yaşanan ani arızalarda veya hafif maddi hasarlı kazalarda aracın yoldan hızla alınması gerekir. Operatörlerimiz kaza tutanağı sonrası aracı kaskolu kayar kasa üzerine alarak Pendik Oto Sanayi, Kartal veya Ümraniye yetkili servislerine doğrudan sevk eder. Lastik patlaması durumunda stepnesi bulunmayan yeni nesil araçları da en yakın açık lastik servisine güvenle taşırız.',
+          'Havalimanı yalnızca terminal alanından ibaret değildir; TEM Sabiha Gökçen ayrımı, Teknopark Bulvarı, Kurtköy kavşağı ve Viaport çevresi günün her saatinde yoğun transfer, taksi ve bireysel araç trafiği taşır. Bu bağlantı yollarında yaşanan ani arızalarda veya hafif maddi hasarlı kazalarda aracın yoldan hızla alınması gerekir. Operatörlerimiz kaza tutanağı sonrası aracı profesyonel kayar kasa üzerine alarak Pendik Oto Sanayi, Kartal veya Ümraniye yetkili servislerine doğrudan sevk eder. Lastik patlaması durumunda stepnesi bulunmayan yeni nesil araçları da en yakın açık lastik servisine güvenle taşırız.',
           'Havalimanında çalışan rent a car ve kurumsal filo araçları için de düzenli çekim hizmeti veriyoruz. Arızalanan kiralık aracı havalimanı açık otoparkından ya da müşteri teslim noktasından alıp firmanın anlaşmalı bakım merkezine faturalı olarak teslim ediyoruz. Yoğun yaz sezonu ve bayram dönemlerinde terminal çevresindeki trafik kilitlense dahi yan yolları bilen Kurtköy ekibimiz en hızlı giriş koridorundan aracınıza ulaşır.'
         ]
       },
@@ -376,7 +376,7 @@ module.exports = [
         h2: 'Gece İnişlerinde 7/24 Ulaşılabilirlik ve Otopark Çıkış Koordinasyonu',
         paragraphs: [
           'Uçuşların önemli bir bölümü gece yarısı ile sabaha karşı 05.00 arasında iniş yapar. Gece yorgunluğu ve valizlerle otopark katında beklerken ulaşabileceğiniz gerçek bir saha ekibi büyük rahatlık sağlar. 0543 604 45 99 numaramızı aradığınızda otoparkın hangi bloğunda, kaçıncı katta ve hangi sütun harfinin yanında durduğunuzu bildirmeniz yeterlidir. Valizleriniz fazlaysa ve aracınız yürümüyorsa çekici kabininde ya da servis yönlendirmesiyle güvenli ulaşımınıza destek oluyoruz.',
-          'Otopark giriş-çıkış bariyer geçişleri ve kurtarıcı yüksekliği tarafımızdan planlanır. İşlem öncesinde alçak tavan çekim veya yerinde akü takviye ücreti net olarak söylenir; gece saatleri ya da havalimanı lokasyonu gerekçe gösterilerek sonradan farklı bir rakam çıkarılmaz. Kasko veya kurumsal gider bildirimi için resmi fatura aynı gün tarafınıza iletilir ve tüm yükleme süreci taşıyıcı sigortası güvencesi altında tamamlanır.'
+          'Otopark giriş-çıkış bariyer geçişleri ve kurtarıcı yüksekliği tarafımızdan planlanır. İşlem öncesinde alçak tavan çekim veya yerinde akü takviye ücreti net olarak söylenir; gece saatleri ya da havalimanı lokasyonu gerekçe gösterilerek sonradan farklı bir rakam çıkarılmaz. sigorta/kurumsal veya kurumsal gider bildirimi için resmi fatura aynı gün tarafınıza iletilir ve tüm yükleme süreci taşıyıcı sigortası güvencesi altında tamamlanır.'
         ]
       }
     ],
@@ -399,7 +399,7 @@ module.exports = [
       },
       {
         q: 'Havalimanı çevresinden Avrupa Yakası’ndaki evime veya servisime çekim yapıyor musunuz?',
-        a: 'Evet. Sabiha Gökçen çıkışlı olarak yalnızca Anadolu Yakası’na değil, İstanbul’un tüm ilçelerine ve çevre illere sabit fiyatlı kaskolu araç nakli gerçekleştiriyoruz.'
+        a: 'Evet. Sabiha Gökçen çıkışlı olarak yalnızca Anadolu Yakası’na değil, İstanbul’un tüm ilçelerine ve çevre illere sabit fiyatlı güvenli araç nakli gerçekleştiriyoruz.'
       }
     ],
     nearbySlugs: [
@@ -458,7 +458,7 @@ module.exports = [
         h2: 'Şehir Merkezine Uzak Lokasyonda Sabit ve Şeffaf Fiyat Politikası',
         paragraphs: [
           'İstanbul Havalimanı merkeze mesafeli olduğu için acil durumlarda bazı sürücüler afaki fiyatlarla karşılaşmaktan çekinir. 7/24 Oto Kurtarıcı’da fiyatlandırma baştan şeffaftır: otopark içi akü takviyesi, alçak tavan kat çıkarma veya havalimanından dilediğiniz ilçeye kayar kasa nakil bedeli telefonda netleştirilir. Otoyol geçişi ve gece çalışması dahil tek rakam üzerinde anlaşılır, araç indirilince sürpriz masraf çıkarılmaz. Aracınız yüklenmeden önce ve servis kapısına indirildiğinde görsel teyit alınarak tüm süreç kayıt altına alınır.',
-          'Kasko yol yardım hakkınızı sonradan rücu etmek veya kurumsal şirket gideri olarak işlemek istediğinizde resmi faturanız eksiksiz hazırlanır. İster gece 03.30’da gelen yolcu katında ister pazar sabahı Kuzey Marmara havalimanı çıkışında olun, tek telefonla 7/24 kesintisiz saha desteği alırsınız. Avrupa’dan Anadolu’ya uzanan uzun mesafe havalimanı çıkışlı nakillerde de aracınız sigortalı platformumuzla tek seferde adresinize teslim edilir.'
+          'sigorta/kurumsal yol yardım hakkınızı sonradan rücu etmek veya kurumsal şirket gideri olarak işlemek istediğinizde resmi faturanız eksiksiz hazırlanır. İster gece 03.30’da gelen yolcu katında ister pazar sabahı Kuzey Marmara havalimanı çıkışında olun, tek telefonla 7/24 kesintisiz saha desteği alırsınız. Avrupa’dan Anadolu’ya uzanan uzun mesafe havalimanı çıkışlı nakillerde de aracınız sigortalı platformumuzla tek seferde adresinize teslim edilir.'
         ]
       }
     ],
@@ -537,10 +537,10 @@ module.exports = [
         ]
       },
       {
-        h2: 'Köprü Geçiş Ücreti Dahil Şeffaf Fiyat ve Kaskolu Nakil',
+        h2: 'Köprü Geçiş Ücreti Dahil Şeffaf Fiyat ve Güvenli Nakil',
         paragraphs: [
           'Yaka değiştiren çekici taleplerinde en çok merak edilen konu köprü ve otoyol geçiş bedellerinin fiyata nasıl yansıdığıdır. Çağrınız sırasında bulunduğunuz köprü çıkışını ve teslimat ilçesini belirttiğinizde, gidiş-dönüş köprü geçişi ve mesafe dahil net bir toplam tutar telefonda teyit edilir. Trafik sıkışıklığı nedeniyle köprüde geçen süre ekstra ücret olarak yazılmaz. Onay vermediğiniz hiçbir ek kalem sonradan karşınıza çıkarılmaz.',
-          'Tüm taşıma operasyonlarımız taşıyıcı sorumluluk sigortası güvencesiyle yürütülür. Kurumsal filo araçları veya kasko rücu başvuruları için resmi fatura ve teslim tutanağı eksiksiz hazırlanır. İster 15 Temmuz Şehitler Köprüsü Altunizade ayrımında, ister FSM Kavacık gişelerinde, ister YSS bağlantı yolunda olun; 0543 604 45 99 hattımızdan 7/24 gerçek zamanlı çekici desteği alabilirsiniz.'
+          'Tüm taşıma operasyonlarımız taşıyıcı sorumluluk sigortası güvencesiyle yürütülür. Kurumsal filo araçları veya sigorta/kurumsal rücu başvuruları için resmi fatura ve teslim tutanağı eksiksiz hazırlanır. İster 15 Temmuz Şehitler Köprüsü Altunizade ayrımında, ister FSM Kavacık gişelerinde, ister YSS bağlantı yolunda olun; 0543 604 45 99 hattımızdan 7/24 gerçek zamanlı çekici desteği alabilirsiniz.'
         ]
       }
     ],
@@ -601,14 +601,14 @@ module.exports = [
         h2: 'Avrasya Tüneli Özel İşletme Protokolü ve Çıkış Noktasında Anında Teslim Alma',
         paragraphs: [
           'Deniz tabanının altından iki yakayı birbirine bağlayan Avrasya Tüneli, 2.80 metre yükseklik sınırına ve sıkı acil durum protokolüne sahiptir. Tünel tüpü içinde herhangi bir araç arızalandığında veya lastiği patladığında dışarıdan özel çekicilerin tünel içine girmesine izin verilmez; tünel işletmesinin kendi acil müdahale ekibi dakikalar içinde aracı güvenli biçimde dışarıya çıkarıp Anadolu tarafında Koşuyolu–Acıbadem, Avrupa tarafında ise Kazlıçeşme–Kennedy Caddesi üzerindeki teslim cebine bırakır. Tünel içinde acil durum anonslarını takip ederek araç içinde emniyet kemeri takılı beklemek ve kapıları trafik şeridine doğru açmamak temel güvenlik kuralıdır.',
-          'Bu noktadan sonra aracın sanayiye, yetkili servise veya eve taşınması tamamen sürücünün sorumluluğundadır. Aracınız tünel içinde arızalandığında işletme ekibini beklerken eş zamanlı olarak 0543 604 45 99 hattımızdan 7/24 Oto Kurtarıcı’yı aramanız size ciddi zaman kazandırır. Tünel ekibi aracınızı hangi yakaya çıkarıyorsa çekicimiz tam o çıkış noktasında hazır bekler; araç yere iner inmez kaskolu kayar kasa platformumuza alınıp yola çıkılır. Böylece sahil yolunun veya Koşuyolu kavşağının dar bekleme cebinde uzun süre mahsur kalmazsınız.'
+          'Bu noktadan sonra aracın sanayiye, yetkili servise veya eve taşınması tamamen sürücünün sorumluluğundadır. Aracınız tünel içinde arızalandığında işletme ekibini beklerken eş zamanlı olarak 0543 604 45 99 hattımızdan 7/24 Oto Kurtarıcı’yı aramanız size ciddi zaman kazandırır. Tünel ekibi aracınızı hangi yakaya çıkarıyorsa çekicimiz tam o çıkış noktasında hazır bekler; araç yere iner inmez profesyonel kayar kasa platformumuza alınıp yola çıkılır. Böylece sahil yolunun veya Koşuyolu kavşağının dar bekleme cebinde uzun süre mahsur kalmazsınız.'
         ]
       },
       {
         h2: 'Koşuyolu, Acıbadem ve Kennedy Caddesi Yaklaşım Yollarında Acil Kurtarma',
         paragraphs: [
           'Arızalar ve maddi hasarlı tampon çarpışmaları yalnızca tünel içinde değil, gişe yaklaşım şeritlerinde ve hızlanma rampalarında da sık yaşanır. Anadolu tarafında D-100 Uzunçayır bağlantısından Koşuyolu gişelerine inerken yaşanan ani frenlemeler veya Avrupa tarafında Kennedy Caddesi sahil yolundan Kazlıçeşme tünel girişine katılırken oluşan şerit sıkışmaları yürüyen aksamı etkileyen hasarlara yol açabilir. Ayrıca tünel içi eğimli tırmanışta soğutma suyu azalmış araçlar çıkışa yaklaştığında hararet uyarısı verip kendini korumaya alabilmektedir.',
-          'Bölgeye komşu Kadıköy, Üsküdar ve Zeytinburnu nöbetçi araçlarımız dar yaklaşım yollarında trafiği daha fazla kilitlemeden hızlı pozisyon alır. Hava yastığı açılmış, radyatörü delinmiş veya ön tekerleği kilitlenmiş kazalı otomobillerde tekerlek kızakları ve hidrolik vinç kullanılarak sürtmesiz yükleme yapılır; aracınız kasko anlaşmalı servise ya da dilediğiniz özel ustaya ulaştırılır. Kaza sonrası tutanak ve çekici yönlendirmesi esnasında ekibimiz yol güvenliğini koruyacak şekilde reflektör hattı oluşturur.'
+          'Bölgeye komşu Kadıköy, Üsküdar ve Zeytinburnu nöbetçi araçlarımız dar yaklaşım yollarında trafiği daha fazla kilitlemeden hızlı pozisyon alır. Hava yastığı açılmış, radyatörü delinmiş veya ön tekerleği kilitlenmiş kazalı otomobillerde tekerlek kızakları ve hidrolik vinç kullanılarak sürtmesiz yükleme yapılır; aracınız sigorta/kurumsal anlaşmalı servise ya da dilediğiniz özel ustaya ulaştırılır. Kaza sonrası tutanak ve çekici yönlendirmesi esnasında ekibimiz yol güvenliğini koruyacak şekilde reflektör hattı oluşturur.'
         ]
       },
       {

@@ -47,7 +47,7 @@ module.exports = [
         h2: 'Söğütlüçeşme, Ayrılık Çeşmesi ve Çevre Bağlantılarında Şeffaf Ücretlendirme',
         paragraphs: [
           'Gece vapurundan inip aracının başına geldiğinde aküsü bitmiş sürücülerden, Söğütlüçeşme viyadük bağlantısında lastiği yarılan ticari panelvanlara kadar her çağrıda önce kesin fiyat bilgisi paylaşıyoruz. Aracınızın bulunduğu konum, hedef servis noktası ve ek ekipman gereksinimi konuşulduktan sonra belirlenen tutar yükleme sonunda sürpriz ek kalemlerle değişmez.',
-          '7/24 Oto Kurtarıcı operatörleri Kadıköy içindeki her teslimatta tekerlek takozlarını ve dört noktadan tekstil jant kemerlerini eksiksiz uygular. Sigorta veya kasko yol yardım kaydınız varsa faturanızı aynı gün düzenleyerek geri ödeme sürecinizi kolaylaştırıyoruz. Acil destek için 0543 604 45 99 hattımızı günün her saatinde doğrudan arayabilirsiniz.'
+          '7/24 Oto Kurtarıcı operatörleri Kadıköy içindeki her teslimatta tekerlek takozlarını ve dört noktadan tekstil jant kemerlerini eksiksiz uygular. Sigorta veya sigorta/kurumsal yol yardım kaydınız varsa faturanızı aynı gün düzenleyerek geri ödeme sürecinizi kolaylaştırıyoruz. Acil destek için 0543 604 45 99 hattımızı günün her saatinde doğrudan arayabilirsiniz.'
         ]
       }
     ],
@@ -274,7 +274,7 @@ module.exports = [
       {
         h2: 'Göztepe’den Tüm Servis Noktalarına Sigorta Uyumlu Nakliye',
         paragraphs: [
-          'Göztepe çevresinde kalan araçlar sürücünün tercihine göre Bostancı Oto Sanayi, Hasanpaşa, Libadiye veya Ümraniye yetkili servislerine tek seferde ulaştırılır. Kaskonuzda çekici teminatı varsa fatura ve fiş evraklarınız eksiksiz kesilerek sigorta şirketinizden geri ödeme almanız kolaylaştırılır. Araç teslimatı tamamlandığında dilerseniz konum ve fotoğraf paylaşımıyla süreci uzaktan da takip edebilirsiniz.',
+          'Göztepe çevresinde kalan araçlar sürücünün tercihine göre Bostancı Oto Sanayi, Hasanpaşa, Libadiye veya Ümraniye yetkili servislerine tek seferde ulaştırılır. sigorta/kurumsalnuzda çekici teminatı varsa fatura ve fiş evraklarınız eksiksiz kesilerek sigorta şirketinizden geri ödeme almanız kolaylaştırılır. Araç teslimatı tamamlandığında dilerseniz konum ve fotoğraf paylaşımıyla süreci uzaktan da takip edebilirsiniz.',
           '7/24 Oto Kurtarıcı olarak aracın marka ve modeline göre uygun bağlantı noktalarını seçiyor, jant ya da alt muhafaza plastiğine hasar verecek amatör yöntemlerden uzak duruyoruz. Göztepe’de yolda kaldığınız her an 0543 604 45 99 üzerinden sabit fiyatla hemen çekici talep edebilirsiniz.'
         ]
       }
@@ -293,7 +293,7 @@ module.exports = [
         a: 'Evet. Ön ve arka mesafe çok darsa ahtapot çekici veya dört tekerlekli kızak paten kullanarak yan araçlara temas etmeden kurtarma yapıyoruz.'
       },
       {
-        q: 'Çekici faturası kasko yol yardım geri ödemesi için geçerli oluyor mu?',
+        q: 'Çekici faturası sigorta/kurumsal yol yardım geri ödemesi için geçerli oluyor mu?',
         a: 'Evet. Plaka bilgisi hariç gerekli tüm resmi ticari fatura kalemleri ve güzergâh detaylarıyla sigorta uyumlu e-fatura düzenlenmektedir.'
       },
       {
@@ -427,7 +427,7 @@ module.exports = [
         h2: 'Sahrayıcedid’den İçerenköy ve Bostancı Servislerine Zaman Kazandıran Nakil',
         paragraphs: [
           'Atatürk Caddesi boyunca Sahrayıcedid’den Kozyatağı Metro istasyonuna kadar uzanan konut ve ofis hattında, akşam iş çıkışında aracını çalıştıramayan sürücülerin en çok ihtiyaç duyduğu şey net varış saatidir. Çağrı merkezimiz yerine doğrudan sahayı yöneten operatörle konuşur, aracın tam olarak kaç dakikada kapınızda olacağını canlı takip edersiniz. Sahrayıcedid içindeki tek yönlü sokaklarda park yoğunluğu yüksek olsa bile kısa şasili kurtarıcımızla sokağı kilitlemeden pratik yükleme sağlıyoruz.',
-          'Aracınız ister Bostancı Oto Sanayi’ye, ister Ataşehir ve Ümraniye’deki yetkili servislere gitsin; yükleme öncesi sabit ücret teyidi alırsınız. Kasko poliçenizdeki çekici teminatından yararlanmak için gereken resmi fatura ve güzergâh bilgisi eksiksiz düzenlenir. 7/24 Oto Kurtarıcı’ya 0543 604 45 99 numarasından her an ulaşabilirsiniz.'
+          'Aracınız ister Bostancı Oto Sanayi’ye, ister Ataşehir ve Ümraniye’deki yetkili servislere gitsin; yükleme öncesi sabit ücret teyidi alırsınız. sigorta/kurumsal poliçenizdeki çekici teminatından yararlanmak için gereken resmi fatura ve güzergâh bilgisi eksiksiz düzenlenir. 7/24 Oto Kurtarıcı’ya 0543 604 45 99 numarasından her an ulaşabilirsiniz.'
         ]
       }
     ],
@@ -579,7 +579,7 @@ module.exports = [
         h2: 'Uzunçayır E-5 Kavşağında Hızlı Tahliye ve Sabit Ücret Güvencesi',
         paragraphs: [
           'Metrobüs, E-5, Avrasya Tüneli ve 15 Temmuz Şehitler Köprüsü bağlantılarının kesiştiği Uzunçayır Kavşağı’nda yolda kalmak sürücüler için yüksek stres anlamına gelir. Uzunçayır rampasında debriyaj sıyıran, elektrik kesen ya da yakıtı biten araçlara trafik akışını kollayarak ortalama 10–14 dakikada ulaşıyoruz. Kavşak kolunda hızlı reflektör dizilimi ve yüksek parlaklıklı uyarı tepe lambalarıyla arkadan gelen araçların erken şerit değiştirmesini sağlıyoruz.',
-          '7/24 Oto Kurtarıcı olarak mesafe ve ekipman detayına göre telefonda sabit fiyat teyidi veriyor, gece veya hafta sonu bahanesiyle sonradan ek ücret talep etmiyoruz. Kurumsal ticari araçlar ve kasko kapsamındaki bireysel çekimler için aynı gün resmi fatura kesiyoruz. Fikirtepe ve Hasanpaşa’daki tüm acil çağrılarınız için 0543 604 45 99 hattımız günün her saatinde açıktır.'
+          '7/24 Oto Kurtarıcı olarak mesafe ve ekipman detayına göre telefonda sabit fiyat teyidi veriyor, gece veya hafta sonu bahanesiyle sonradan ek ücret talep etmiyoruz. Kurumsal ticari araçlar ve sigorta/kurumsal kapsamındaki bireysel çekimler için aynı gün resmi fatura kesiyoruz. Fikirtepe ve Hasanpaşa’daki tüm acil çağrılarınız için 0543 604 45 99 hattımız günün her saatinde açıktır.'
         ]
       }
     ],
@@ -655,7 +655,7 @@ module.exports = [
         h2: 'Fenerbahçe Sahil Otoparkı ve Hafta Sonu Yoğunluğunda 7/24 Destek',
         paragraphs: [
           'Özellikle maç günleri ve güneşli hafta sonlarında Fenerbahçe Parkı, Kalamış ve Kurbağalıdere çevresinde trafik düğümlenebilir. Bu yoğunlukta bölgenin ara sokak çıkışlarını bilen sürücülerimiz ana arterlere saplanmadan doğrudan bulunduğunuz noktaya yaklaşır. Akü takviyesi veya lastik değişimiyle çözülebilecek basit durumlarda aracı çekmeye gerek bırakmadan yerinde çözüm üretiyoruz. Gece sahil dönüşünde yaşanan ani arızalarda ise aracınızı evinizin kapısına kadar emniyetle bırakıyoruz.',
-          '7/24 Oto Kurtarıcı ekibini aradığınızda otomobil veya motosiklet ayrımı yapmadan baştan net ücret bilgisi alırsınız. Kasko geri ödemesi için fatura gerektiğinde tüm resmi belgeler aynı gün hazırlanır. Moda ve Fenerbahçe’deki tüm acil talepleriniz için 0543 604 45 99 hattımızı günün her saatinde arayabilirsiniz.'
+          '7/24 Oto Kurtarıcı ekibini aradığınızda otomobil veya motosiklet ayrımı yapmadan baştan net ücret bilgisi alırsınız. sigorta/kurumsal geri ödemesi için fatura gerektiğinde tüm resmi belgeler aynı gün hazırlanır. Moda ve Fenerbahçe’deki tüm acil talepleriniz için 0543 604 45 99 hattımızı günün her saatinde arayabilirsiniz.'
         ]
       }
     ],
@@ -731,7 +731,7 @@ module.exports = [
         h2: 'Feyzullah, Bağlarbaşı ve Yalı Mahallelerinde Şeffaf Hizmet',
         paragraphs: [
           'Bağdat Caddesi’nin Maltepe merkezinden geçen bölümü, Feyzullah, Bağlarbaşı, Altayçeşme ve Yalı mahallelerindeki yoğun yerleşim sokakları hem binek araçların hem de dağıtım yapan ticari panelvanların aktif kullandığı alanlardır. Gece saatlerinde sokak ortasında marş basmayan veya yakıt sistemi hava yapan araçlara sabit fiyat teyidiyle yönlendirme yapıyoruz. Bağlarbaşı’ndaki tek yönlü sokaklara uygun kısa gövdeli kurtarıcılarımızla dar köşelerde ekstra zaman kaybı yaşanmaz.',
-          '7/24 Oto Kurtarıcı tüm çekimlerde dört noktadan jant koruyucu sabitleme ve tekerlek takozu kullanarak şasi güvenliğini tam tutar. Kasko veya kurumsal filo evrakları için aynı gün resmi fatura kesiyoruz. Maltepe’nin her mahallesinden 0543 604 45 99 numarasını arayarak anlık konum paylaşımıyla hemen destek alabilirsiniz.'
+          '7/24 Oto Kurtarıcı tüm çekimlerde dört noktadan jant koruyucu sabitleme ve tekerlek takozu kullanarak şasi güvenliğini tam tutar. sigorta/kurumsal veya kurumsal filo evrakları için aynı gün resmi fatura kesiyoruz. Maltepe’nin her mahallesinden 0543 604 45 99 numarasını arayarak anlık konum paylaşımıyla hemen destek alabilirsiniz.'
         ]
       }
     ],
@@ -883,7 +883,7 @@ module.exports = [
         h2: 'Bostancı Oto Sanayi’ye Dakikalar İçinde Ekonomik Kısa Çekim',
         paragraphs: [
           'Küçükyalı ve İdealtepe’nin en büyük avantajlarından biri Bostancı Oto Sanayi Sitesi’ne yalnızca birkaç dakikalık mesafede bulunmasıdır. Kısa mesafeli bu sevkiyatlarda abartılı ücretler yerine şeffaf ve makul açılış tarifesi uyguluyoruz. Aracınız ister mekanik arızalı ister hafif hasarlı olsun, dört noktadan tekstil jant kemerleriyle sabitlenerek sarsıntısız biçimde ustanızın önüne bırakılır. Küçükyalı içindeki hafif ticari dağıtım araçları ve motosikletler için de özel sabitleme ekipmanlarımız hazırdır.',
-          'Gece yarısı yaşanan arızalarda ise aracınızı evinizin otoparkına ya da ertesi sabah servise bırakılmak üzere güvenli alana ulaştırıyoruz. Kasko yol yardım geri ödemesi için fatura gerektiğinde aynı gün düzenliyoruz. Sabit fiyat ve hızlı yönlendirme için 7/24 Oto Kurtarıcı 0543 604 45 99 hattından bize ulaşabilirsiniz.'
+          'Gece yarısı yaşanan arızalarda ise aracınızı evinizin otoparkına ya da ertesi sabah servise bırakılmak üzere güvenli alana ulaştırıyoruz. sigorta/kurumsal yol yardım geri ödemesi için fatura gerektiğinde aynı gün düzenliyoruz. Sabit fiyat ve hızlı yönlendirme için 7/24 Oto Kurtarıcı 0543 604 45 99 hattından bize ulaşabilirsiniz.'
         ]
       }
     ],
@@ -959,7 +959,7 @@ module.exports = [
         h2: 'Büyükbakkalköy, Fındıklı ve E-5 İnişinde Net Fiyatlı Hizmet',
         paragraphs: [
           'Zümrütevler’den Büyükbakkalköy ve Fındıklı yönüne uzanan alternatif bağlantı yollarında ticari araçlar, servis minibüsleri ve binek otomobiller yoğun şekilde seyreder. Yüksek eğim nedeniyle hararet yapan veya fren sistemi arızalanan hafif ticari araçlar da güçlendirilmiş kayar kasalarımızla güvenle taşınır. Uzun inişlerde fren balatası aşırı ısınıp tutuşunu kaybeden araçlarda sürüşe kesinlikle devam edilmemeli, kontrollü nakliye tercih edilmelidir.',
-          '7/24 Oto Kurtarıcı olarak zorlu yol şartlarını bahane edip sonradan fiyat artırmıyor; konum ve aracın pozisyonuna göre gereken vinç veya çekici çalışmasını telefonda netleştirip sabit ücretle yola çıkıyoruz. Kasko veya kurumsal fatura taleplerinizde evraklarınızı aynı gün hazırlıyoruz. Zümrütevler ve Başıbüyük’te her saat 0543 604 45 99 hattından destek alabilirsiniz.'
+          '7/24 Oto Kurtarıcı olarak zorlu yol şartlarını bahane edip sonradan fiyat artırmıyor; konum ve aracın pozisyonuna göre gereken vinç veya çekici çalışmasını telefonda netleştirip sabit ücretle yola çıkıyoruz. sigorta/kurumsal veya kurumsal fatura taleplerinizde evraklarınızı aynı gün hazırlıyoruz. Zümrütevler ve Başıbüyük’te her saat 0543 604 45 99 hattından destek alabilirsiniz.'
         ]
       }
     ],

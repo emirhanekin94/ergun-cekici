@@ -110,7 +110,7 @@ module.exports = [
         h2: 'Uzun Şase Panelvan ve Filo Araçları İçin Yüksek Kapasiteli Kayar Kasa',
         paragraphs: [
           'Bölgede yalnızca binek otomobiller değil, yüksek tavanlı hafif ticari araçlar, çift kabin pikaplar ve açık kasa kamyonetler de yoğun biçimde çalışır. Standart binek çekiciler dingil mesafesi uzun panelvanları taşımakta zorlanır ve arka taşma dengesini bozar. 7/24 Oto Kurtarıcı filosundaki güçlendirilmiş uzun kasalı araçlarımız, yüklü ticari araçların ağırlık dağılımını koruyarak sarsıntısız taşıma sağlar.',
-          'Şirket filoları için kasko veya kurumsal muhasebe süreçlerine uygun faturalı çalışma imkânı sunuyoruz. Aracın alındığı kilometre, bırakıldığı servis ve yapılan işlem bilgisi düzenli şekilde paylaşılarak filo yöneticilerinin takip yükü hafifletilir. Aynı işletmeye ait birden fazla aracın muayene, bakım veya şube transferi gerektiğinde planlı randevulu nakil de düzenliyoruz. Dudullu Meydanı ile İMES sınırı arasındaki ticari geçişlerde yoğun saatlerde bile alternatif servis yollarını tercih ederek bekleme süresini aşağı çekiyoruz. Her seferde rampa açısı aracın dingil yüksekliğine göre ayarlanır ve arka tampon yere temas etmeden yükleme tamamlanır.'
+          'Şirket filoları için sigorta/kurumsal veya kurumsal muhasebe süreçlerine uygun faturalı çalışma imkânı sunuyoruz. Aracın alındığı kilometre, bırakıldığı servis ve yapılan işlem bilgisi düzenli şekilde paylaşılarak filo yöneticilerinin takip yükü hafifletilir. Aynı işletmeye ait birden fazla aracın muayene, bakım veya şube transferi gerektiğinde planlı randevulu nakil de düzenliyoruz. Dudullu Meydanı ile İMES sınırı arasındaki ticari geçişlerde yoğun saatlerde bile alternatif servis yollarını tercih ederek bekleme süresini aşağı çekiyoruz. Her seferde rampa açısı aracın dingil yüksekliğine göre ayarlanır ve arka tampon yere temas etmeden yükleme tamamlanır.'
         ]
       },
       {
@@ -295,7 +295,7 @@ module.exports = [
       },
       {
         q: 'Balkan Caddesi plazalarından Avrupa Yakası yetkili servisine taşıma yapıyor musunuz?',
-        a: 'Evet. FSM Köprüsü üzerinden Avrupa Yakasındaki tüm yetkili ve özel servislere tek seferde kaskolu standartlarda taşıma sağlıyoruz.'
+        a: 'Evet. FSM Köprüsü üzerinden Avrupa Yakasındaki tüm yetkili ve özel servislere tek seferde hasarsız standartlarda taşıma sağlıyoruz.'
       },
       {
         q: 'Otopark çıkışında güvenlik bariyeri çekici girişine sorun çıkarır mı?',
@@ -711,7 +711,7 @@ module.exports = [
         h2: 'Şile Otoyolu Çekmeköy Geçişi ve Kaza Sonrası Emniyetli Kurtarma',
         paragraphs: [
           'Şile Otoyolu Çekmeköy kavşağı ile Madenler alt geçidi arasındaki kesim, hem çevre ilçelerden gelen sabah trafiğini hem de hafta sonu sahil yönüne giden yüksek hızlı akışı taşır. Bu hatta lastik patlaması, motor arızası ya da maddi hasarlı kaza yaşandığında emniyet şeridinde uzun süre beklemek büyük risk oluşturur. Yönlendirdiğimiz ekip, olay yerine ulaşır ulaşmaz uyarı ışıklarını ve trafik konilerini konumlandırarak kontrollü bir çalışma koridoru açar.',
-          'Kaza nedeniyle ön takımı eğilen, rotili kırılan veya hava yastığı açıldığı için yakıt akışı kesilen araçlar, şase ve salıncak koruyucu kayışlar kullanılarak kasaya alınır. İsteğe bağlı olarak aracınız doğrudan kasko anlaşmalı servisinize ya da belirttiğiniz kaporta atölyesine bırakılır. Kaza sonrası polis tutanağı beklenirken de ekibimiz güvenli noktada hazır bekleyerek trafiğin açılmasına yardımcı olur.'
+          'Kaza nedeniyle ön takımı eğilen, rotili kırılan veya hava yastığı açıldığı için yakıt akışı kesilen araçlar, şase ve salıncak koruyucu kayışlar kullanılarak kasaya alınır. İsteğe bağlı olarak aracınız doğrudan sigorta/kurumsal anlaşmalı servisinize ya da belirttiğiniz kaporta atölyesine bırakılır. Kaza sonrası polis tutanağı beklenirken de ekibimiz güvenli noktada hazır bekleyerek trafiğin açılmasına yardımcı olur.'
         ]
       },
       {

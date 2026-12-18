@@ -4,7 +4,7 @@ module.exports = {
   brandName: '7/24 Oto Kurtarıcı',
   shortName: '7/24 Oto Kurtarıcı',
   legalEntity: '7/24 Oto Kurtarıcı',
-  tagline: 'İstanbul 7/24 Kaskolu Oto Çekici & Kurtarma',
+  tagline: 'İstanbul 7/24 Profesyonel Oto Çekici & Kurtarma',
   domain: 'https://724otokurtarici.com',
   phoneDisplay: '0543 604 45 99',
   phoneHref: '+905436044599',
@@ -66,7 +66,7 @@ module.exports = {
     {
       img: 'kazali-kurtarma',
       title: 'Kaza Sonrası Güvenli Kurtarma',
-      caption: 'Hasarlı ve yürüyemez durumdaki araçların kasko güvencesiyle yetkili servise nakli.',
+      caption: 'Hasarlı ve yürüyemez durumdaki araçların sıfır hasar protokolüyle yetkili servise nakli.',
       category: 'Oto Kurtarma'
     },
     {
@@ -102,7 +102,7 @@ module.exports = {
     {
       img: 'sehirlerarasi',
       title: 'İstanbul Çıkışlı Şehirlerarası Taşıma',
-      caption: 'İstanbul genelinden Türkiye’nin tüm illerine taşıma kaskolu ve sözleşmeli oto nakliye.',
+      caption: 'İstanbul genelinden Türkiye’nin tüm illerine taşıma güvenli ve sözleşmeli oto nakliye.',
       category: 'Şehirlerarası'
     }
   ],

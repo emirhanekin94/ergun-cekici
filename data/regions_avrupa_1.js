@@ -116,7 +116,7 @@ module.exports = [
         h2: 'Büyükdere Caddesi Mesai Çıkışı ve Filo Araç Desteği',
         paragraphs: [
           'Sabah 08:30 ile akşam 19:30 saatleri arasında Büyükdere Caddesi’nin Zincirlikuyu–4. Levent aksında arıza yapan bir araç, hem sürücü hem de çevre trafiği için ciddi stres kaynağıdır. Bölgedeki nöbetçi ekiplerimiz 1. Levent, Çarşı ve Emniyet Evleri bağlantılarını kullanarak en kısa yoldan yanınıza ulaşır. Yükleme süresini ortalama beş dakikaya indirerek cadde üzerindeki bekleme riskini ortadan kaldırıyoruz.',
-          'Levent’te çalışan şirket filoları, uzun dönem kiralık araç kullanıcıları ve yönetici makam otomobilleri için kurumsal süreçlere tam uyum sağlıyoruz. Mobil POS cihazımızla yerinde kredi kartı çekimi yapıyor, talep eden firmalara aynı gün resmi fatura düzenliyoruz. Kasko anlaşmalı yol yardımı süreçlerinde gerekli fotoğraf ve teslimat tutanaklarını eksiksiz biçimde iletiyoruz.'
+          'Levent’te çalışan şirket filoları, uzun dönem kiralık araç kullanıcıları ve yönetici makam otomobilleri için kurumsal süreçlere tam uyum sağlıyoruz. Mobil POS cihazımızla yerinde kredi kartı çekimi yapıyor, talep eden firmalara aynı gün resmi fatura düzenliyoruz. sigorta/kurumsal anlaşmalı yol yardımı süreçlerinde gerekli fotoğraf ve teslimat tutanaklarını eksiksiz biçimde iletiyoruz.'
         ]
       },
       {
@@ -131,7 +131,7 @@ module.exports = [
         paragraphs: [
           'Zincirlikuyu’dan Levent’e bağlanan Zorlu Center alt geçidi ile Emniyet Evleri ve Çeliktepe sınırındaki yan yollarda sabah yoğunluğunda sıkışan araçlarda marş dinamosu, enjektör ve soğutma sistemi arızaları öne çıkar. Plaza çalışanları toplantı veya uçuş saatini kaçırmamak için aracın başında uzun süre bekleyemeyebilir. Böyle durumlarda kimlik ve teslimat tutanağı karşılığında anahtarı teslim alıyor, aracınızı belirlediğiniz yetkili bayiye götürüp servis danışmanına imza karşılığı bırakıyoruz.',
           'Kış aylarında 4. Levent ve Sanayi Mahallesi çıkışındaki eğimli yollarda sabah ayazıyla boşalan aküler ve sensör hatası veren dizel partikül sistemleri için mobil destek ekiplerimiz erken saatlerde nöbete başlar. Şasi yüksekliği düşük makam sedanlarında uzatma rampası açılmadan yükleme yapılmaz; jant yanaklarına baskı gelmeyecek biçimde kauçuk kılıflı gerdirme kemerleri kullanılarak sarsıntısız sevkiyat tamamlanır.',
-          'Ayrıca Levent Çarşı çevresindeki dar ara yollarda kaza yapan veya yürür aksamı kilitlenen otomobillerde, çevre esnafının ve yayaların güvenliğini gözeterek alan emniyeti kuruyoruz. Aracın kasko kapsamındaki çekim evrakları, teslimat saatleri ve kilometre kayıtları şeffaf biçimde düzenlenerek hem bireysel sürücülere hem de kurumsal filo yöneticilerine aynı gün ulaştırılır.'
+          'Ayrıca Levent Çarşı çevresindeki dar ara yollarda kaza yapan veya yürür aksamı kilitlenen otomobillerde, çevre esnafının ve yayaların güvenliğini gözeterek alan emniyeti kuruyoruz. Aracın sigorta/kurumsal kapsamındaki çekim evrakları, teslimat saatleri ve kilometre kayıtları şeffaf biçimde düzenlenerek hem bireysel sürücülere hem de kurumsal filo yöneticilerine aynı gün ulaştırılır.'
         ]
       }
     ],
@@ -232,7 +232,7 @@ module.exports = [
         a: 'Yanak yırtılması olan run-flat lastikler tamir edilmez ve sürüşe devam etmek jantı eğebilir. Aracınızı kayar kasayla doğrudan açık lastik merkezine veya bayiye taşıyoruz.'
       },
       {
-        q: 'Lüks araç taşımada ekstra sigorta veya kasko güvencesi bulunuyor mu?',
+        q: 'Lüks araç taşımada ekstra sigorta veya sıfır hasar güvencesi bulunuyor mu?',
         a: 'Tüm yüklemeler taşıma güvencesi altında yapılır; araca temas eden kayışlar yumuşak tekstil malzemeden seçilir ve yükleme öncesi mevcut durum kayıt altına alınır.'
       },
       {
@@ -296,7 +296,7 @@ module.exports = [
         h2: 'Okmeydanı, Kuştepe, Mahmut Şevket Paşa ve Şeffaf Ücretlendirme',
         paragraphs: [
           'Şişli’nin batı ve kuzey çeperindeki Kuştepe, Yayla, İzzetpaşa, Kaptanpaşa ve Mahmut Şevket Paşa mahallelerinde yokuşlu çıkmaz sokaklar ile yoğun apartman önü parklanması günlük yol yardımı operasyonlarını özel kılar. Dar geçitlerde karter veya egzoz sürtmesi yaşanmaması adına aracın alt yüksekliğini ölçüp uygun rampa uzatması kullanıyoruz. Otomatik şanzıman arızası veren araçlarda çekme halatı yerine kaydırma kızaklarıyla sıfır sürükleme prensibini uyguluyoruz.',
-          'Bölgeden gelen çağrılarda araç sahiplerinin en çok çekindiği konu teslimat sonunda değişen fiyatlardır. Biz her operasyonda konum, araç sınıfı, vites kilidi durumu ve gidilecek servis adresini baştan netleştirip tek bir rakam üzerinde mutabık kalıyoruz. Kaza sonrası sigorta ve kasko poliçenizden geri ödeme alabilmeniz için vergi levhalı, plakalı ve tarihli resmi faturanızı olay bitiminde anında teslim ediyoruz.',
+          'Bölgeden gelen çağrılarda araç sahiplerinin en çok çekindiği konu teslimat sonunda değişen fiyatlardır. Biz her operasyonda konum, araç sınıfı, vites kilidi durumu ve gidilecek servis adresini baştan netleştirip tek bir rakam üzerinde mutabık kalıyoruz. Kaza sonrası sigorta ve sigorta/kurumsal poliçenizden geri ödeme alabilmeniz için vergi levhalı, plakalı ve tarihli resmi faturanızı olay bitiminde anında teslim ediyoruz.',
           'Şişli merkezden Esentepe, Mecidiyeköy, Dolapdere ya da Maslak Atatürk Oto Sanayi’ye yapılan günlük arıza transferlerinin yanında şehir dışı ekspertiz ve bayii nakillerinde de aynı disiplinle çalışıyoruz. Yükleme öncesinde araç etrafındaki mevcut çizik ve hasar durumu fotoğraflanır, dört tekerlek takozlarla kilitlenir ve yolculuk boyunca araç sahibine düzenli bilgi verilir. Gece saatlerinde Bomonti ya da Kurtuluş’ta acil bir durum yaşadığınızda saniyeler içinde canlı operatöre ulaşabilirsiniz.'
         ]
       }
@@ -379,7 +379,7 @@ module.exports = [
         h2: 'Zincirlikuyu Aktarma Düğümü ve Kaza Sonrası Emniyetli Yükleme',
         paragraphs: [
           'Mecidiyeköy’ün doğu uzantısında yer alan Zincirlikuyu kavşağı, Beşiktaş, Levent, Barbaros ve 15 Temmuz Şehitler Köprüsü yönlerinin tam birleşim noktasıdır. Burada şerit değiştirme kaynaklı hafif veya ağır hasarlı kazalarda polis tutanağı tamamlandığı anda aracın yoldan kaldırılması gerekir. Ön takımı dağılmış, salıncağı kırılmış ya da tekerleği çamurluğa sürten otomobilleri kayar platforma sürükleyerek çekmek hasarı iki katına çıkarır.',
-          'Bu tür vakalarda ahtapot vinçli veya tekerlek taşıma kızaklı kurtarıcılarımızı sevk ediyoruz. Kırık tekerlek altına ağır hizmet tipi kızak yerleştirilerek araç dengeli biçimde platforma alınır; dökülen yağ ya da soğutma sıvısı varsa çevre güvenliği gözetilerek yükleme alanı temiz tutulur. Kasko eksper incelemesi için aracı anlaşmalı yetkili servise veya sigorta otoparkına eksiksiz evraklarla teslim ederek sürecinizi baştan sona kolaylaştırıyoruz.',
+          'Bu tür vakalarda ahtapot vinçli veya tekerlek taşıma kızaklı kurtarıcılarımızı sevk ediyoruz. Kırık tekerlek altına ağır hizmet tipi kızak yerleştirilerek araç dengeli biçimde platforma alınır; dökülen yağ ya da soğutma sıvısı varsa çevre güvenliği gözetilerek yükleme alanı temiz tutulur. sigorta/kurumsal eksper incelemesi için aracı anlaşmalı yetkili servise veya sigorta otoparkına eksiksiz evraklarla teslim ederek sürecinizi baştan sona kolaylaştırıyoruz.',
           'Ayrıca Büyükdere Caddesi üzerinden Mecidiyeköy’e inerken sık yaşanan akü zayıflaması, start-stop arızası ve bijon sıkışması durumlarında çekici platformunu boşa meşgul etmeden yerinde teknik destek sağlıyoruz. Kredi kartıyla ödeme, şirket faturalandırması ve WhatsApp üzerinden canlı konum takibi sayesinde D-100 gibi stresli bir arterde kaldığınızda bile kontrol tamamen sizde kalır.'
         ]
       }
@@ -394,8 +394,8 @@ module.exports = [
         a: 'Evet. Alçak tavanlı ve kısa dönüş yarıçaplı otopark kurtarıcılarımızla AVM ve rezidans garajlarının alt katlarından aracınızı güvenle çıkarıyoruz.'
       },
       {
-        q: 'Zincirlikuyu – Gayrettepe hattında aracım kaza yaptı, kasko anlaşması nasıl işler?',
-        a: 'Kaza sonrası çekim için resmi fatura ve detaylı teslimat belgesi düzenliyoruz; böylece kasko poliçenizdeki yol yardımı teminatından geri ödeme talebinde bulunabilirsiniz.'
+        q: 'Zincirlikuyu – Gayrettepe hattında aracım kaza yaptı, sigorta/kurumsal anlaşması nasıl işler?',
+        a: 'Kaza sonrası çekim için resmi fatura ve detaylı teslimat belgesi düzenliyoruz; böylece sigorta/kurumsal poliçenizdeki yol yardımı teminatından geri ödeme talebinde bulunabilirsiniz.'
       },
       {
         q: 'Ortaklar ve Gülbahar’ın yokuşlu sokaklarında vites kilitlendi, nasıl çekiyorsunuz?',
@@ -621,7 +621,7 @@ module.exports = [
         h2: 'Büyükdere Aksı ve TEM Çıkışında 10–15 Dakikalık İntikal Hızı',
         paragraphs: [
           'Maslak’ta sabit konuşlu araçlarımız sayesinde Büyükdere Caddesi, Darüşşafaka ve Ayazağa aksındaki çağrılara ortalama 10–15 dakika içinde yanıt verebiliyoruz. Sabah ve akşam pik saatlerde TEM bağlantı trafiği sıkıştığında bile Ahi Evran ve sanayi paralel yollarını kullanarak arızalı araca en kısa yoldan erişiyoruz.',
-          'Maslak’tan yalnızca sanayi içine değil, İstanbul’un tüm ilçelerine ve Türkiye genelindeki illere kaskolu şehirlerarası oto taşıma da yapıyoruz. Otomobilinizi ekspertize götürmek, koleksiyon aracınızı kapalı alanda korumalı biçimde başka bir adrese aktarmak veya kaza sonrası yetkili servise çekmek için 0543 604 45 99 hattından anında sabit fiyat alabilirsiniz.'
+          'Maslak’tan yalnızca sanayi içine değil, İstanbul’un tüm ilçelerine ve Türkiye genelindeki illere Güvenli Şehirlerarası oto taşıma da yapıyoruz. Otomobilinizi ekspertize götürmek, koleksiyon aracınızı kapalı alanda korumalı biçimde başka bir adrese aktarmak veya kaza sonrası yetkili servise çekmek için 0543 604 45 99 hattından anında sabit fiyat alabilirsiniz.'
         ]
       },
       {
@@ -878,7 +878,7 @@ module.exports = [
         paragraphs: [
           'Kağıthane Deresi boyunca yenilenen Merkez Mahallesi, Sadabad çevresi ve yeni kentsel dönüşüm sitelerinde yeraltı otoparkı bulunan konut projelerinin sayısı hızla artmıştır. Bu sitelerin keskin dönüşlü otopark rampalarında direksiyonu kilitlenen veya elektronik şanzıman arızası veren araçları dışarı almak için alçak kabinli ve tekerlek kızaklı özel araçlarımızı gönderiyoruz. Park halindeki diğer site sakinlerinin araçlarını engellemeden dakikalar içinde çıkış tamamlanır.',
           'Ayrıca Kağıthane’de yaygınlaşan hibrit ve tam elektrikli otomobillerde batarya soğutma devresi ve rejeneratif çekiş motorları nedeniyle araç tekerlekleri asla sürüklenmemelidir. Dört tekerleği yerden tamamen kesen hidrolik kayar kasa platformumuz ve jant koruyucu yumuşak kayışlarımız sayesinde aracınız üretici kılavuzlarına tam uygun biçimde yetkili servise ya da hızlı şarj noktasına taşınır.',
-          'Çağlayan, Hürriyet, Şirintepe ve Emniyet Evleri hattındaki oto yıkama, ekspertiz ve özel servis ziyaretlerinde planlı çekici taleplerine de aynı titizlikle yanıt veriyoruz. Kaza sonrasında kasko poliçenizden çekici masrafını tahsil edebilmeniz için tarihli, mesafe detaylı resmi faturanız teslimat sırasında hazırlanır; mobil POS cihazıyla nakit arama derdi olmadan ödemenizi anında tamamlarsınız. Dar ara sokaklarda akü takviyesi veya bijon açma ihtiyacı doğduğunda da aynı hızlı saha ekibiyle gereksiz masraf çıkarmadan aracınızı çalışır hale getiriyoruz.'
+          'Çağlayan, Hürriyet, Şirintepe ve Emniyet Evleri hattındaki oto yıkama, ekspertiz ve özel servis ziyaretlerinde planlı çekici taleplerine de aynı titizlikle yanıt veriyoruz. Kaza sonrasında sigorta/kurumsal poliçenizden çekici masrafını tahsil edebilmeniz için tarihli, mesafe detaylı resmi faturanız teslimat sırasında hazırlanır; mobil POS cihazıyla nakit arama derdi olmadan ödemenizi anında tamamlarsınız. Dar ara sokaklarda akü takviyesi veya bijon açma ihtiyacı doğduğunda da aynı hızlı saha ekibiyle gereksiz masraf çıkarmadan aracınızı çalışır hale getiriyoruz.'
         ]
       }
     ],
@@ -957,10 +957,10 @@ module.exports = [
         ]
       },
       {
-        h2: 'FSM Köprüsü Avrupa Çıkışı, Gece Nöbeti ve Kasko Uyumlu Süreç',
+        h2: 'FSM Köprüsü Avrupa Çıkışı, Gece Nöbeti ve sigorta/kurumsal Uyumlu Süreç',
         paragraphs: [
           'Anadolu Yakası’ndan Fatih Sultan Mehmet Köprüsü’nü geçip Avrupa Yakası’na indiği anda hararet yapan, lastiği yarılan veya şanzıman ikazı yakan sürücüler için ilk güvenli çıkış noktası Seyrantepe’dir. Köprü bağlantı rampalarında duraklamak hem trafik akışını tehlikeye atar hem de arkadan çarpma riskini büyütür. Konum bilginizi paylaştığınızda köprü istikametine uygun şeritten hızla yaklaşıyor, parlak LED ikaz barları ve reflektör dizilimiyle tam emniyet altında aracınızı platforma alıyoruz.',
-          'Gece 01:00 sonrası Seyrantepe ve Gültepe’de yaşanan arızalarda sanayi dükkanları kapalı olsa bile aracınızı evinizin kapısına, güvenli otoparka ya da ertesi sabah doğrudan servis girişine teslim edebiliyoruz. Her çekimde plakalı resmi fatura ve kasko yol yardımı iadesi için gerekli fotoğraflı tutanak eksiksiz hazırlanarak sürücüye iletilir.',
+          'Gece 01:00 sonrası Seyrantepe ve Gültepe’de yaşanan arızalarda sanayi dükkanları kapalı olsa bile aracınızı evinizin kapısına, güvenli otoparka ya da ertesi sabah doğrudan servis girişine teslim edebiliyoruz. Her çekimde plakalı resmi fatura ve sigorta/kurumsal yol yardımı iadesi için gerekli fotoğraflı tutanak eksiksiz hazırlanarak sürücüye iletilir.',
           'İbrahim Karaoğlanoğlu Caddesi, Sanayi Mahallesi metro çıkışı ve Ortabayır sınırında gün içinde karşılaşılan akü boşalması, yakıt pompası kesintisi veya kayış kopması vakalarında da sürpriz bekleme süreleri yaşatmadan harekete geçiyoruz. Kayar kasa açısını aracın şasi yüksekliğine göre ayarlayıp dört noktadan tekerlek takozlarıyla sabitleme yaptıktan sonra hem sürücü hem araç için tam güvenlik sağlanır. İster Seyrantepe’deki ustanıza ister şehrin diğer ucundaki yetkili bayiye tek telefonla güvenle ulaşabilirsiniz.'
         ]
       }
@@ -1043,8 +1043,8 @@ module.exports = [
         h2: 'Göktürk Sınırı, İslambey–Nişanca Sokakları ve Şehirlerarası Çıkışlar',
         paragraphs: [
           'İlçenin tarihi yerleşim alanları olan İslambey, Nişanca, Düğmeciler ve Karadolap mahallelerindeki dar sokaklarda standart çekicilerle manevra yapmak güçtür. Kısa dingil mesafeli kurtarıcılarımız ve kilitli tekerlekler için kullandığımız kaydırma dolileri sayesinde duvar kenarında veya dik yokuşta kalan araçları kaportaya temas etmeden ana caddeye çıkarıyoruz. Özellikle yağışlı günlerde parke taşlı yokuşlarda kayan otomobillerde halatlı kontrollü indirme-yükleme tekniğiyle sıfır riskli işlem yürütüyoruz.',
-          'Eyüpsultan’dan yalnızca İstanbul içi tamirhanelere değil, TEM ve Kuzey Marmara bağlantısı üzerinden Trakya illerine ve Anadolu şehirlerine kaskolu, sözleşmeli şehirlerarası araç taşıma da sağlıyoruz. Aracınızın yüklenme anından teslim noktasına inişine kadar şeffaf bilgilendirme ile yanınızda oluyoruz.',
-          'Alibeyköy baraj yolu, Güzeltepe, Esentepe ve Sakarya mahallelerindeki yokuşlu yerleşim alanlarında özellikle kış sabahlarında yaşanan akü boşalması, kızdırma bujisi arızası ve kaygan zemin kaynaklı kaldırım temaslarında erken saatlerden itibaren aktif görevdeyiz. Kilitli otomatik şanzımanlı araçlarda tekerlek kızakları kullanıp aktarma organlarını koruyor, binek otomobilden yüklü kamyonete kadar her araç tipine uygun platformla kesin ve hızlı çözüm üretiyoruz. Kaza sonrası kasko belgeleri, resmi fatura ve mobil POS ödeme kolaylığı her servisimizde standarttır; WhatsApp konum paylaşımıyla en yakın nöbetçi aracımız vakit kaybetmeden yola çıkar.'
+          'Eyüpsultan’dan yalnızca İstanbul içi tamirhanelere değil, TEM ve Kuzey Marmara bağlantısı üzerinden Trakya illerine ve Anadolu şehirlerine hasarsız, sözleşmeli şehirlerarası araç taşıma da sağlıyoruz. Aracınızın yüklenme anından teslim noktasına inişine kadar şeffaf bilgilendirme ile yanınızda oluyoruz.',
+          'Alibeyköy baraj yolu, Güzeltepe, Esentepe ve Sakarya mahallelerindeki yokuşlu yerleşim alanlarında özellikle kış sabahlarında yaşanan akü boşalması, kızdırma bujisi arızası ve kaygan zemin kaynaklı kaldırım temaslarında erken saatlerden itibaren aktif görevdeyiz. Kilitli otomatik şanzımanlı araçlarda tekerlek kızakları kullanıp aktarma organlarını koruyor, binek otomobilden yüklü kamyonete kadar her araç tipine uygun platformla kesin ve hızlı çözüm üretiyoruz. Kaza sonrası sigorta/kurumsal belgeleri, resmi fatura ve mobil POS ödeme kolaylığı her servisimizde standarttır; WhatsApp konum paylaşımıyla en yakın nöbetçi aracımız vakit kaybetmeden yola çıkar.'
         ]
       }
     ],
