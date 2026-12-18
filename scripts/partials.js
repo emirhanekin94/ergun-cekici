@@ -366,7 +366,6 @@ function renderGalleryGrid(limit = 8) {
       .map(
         g => `<button type="button" class="gallery-item" data-full="/images/${esc(g.img)}.webp" data-cap="${esc(g.caption)}" aria-label="${esc(g.title)} büyüt">
       <img src="/images/${esc(g.img)}-m.webp" alt="${esc(g.title)}" width="400" height="300" loading="lazy" decoding="async">
-      <div class="gallery-overlay">${esc(g.title)}</div>
     </button>`
       )
       .join('\n    ')}
