@@ -3,8 +3,8 @@
   "short_name": "7/24 Kurtarıcı",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0B1F3A",
-  "theme_color": "#0B1F3A",
+  "background_color": "#0C0D10",
+  "theme_color": "#0C0D10",
   "icons": [
     {
       "src": "/images/logo.svg",

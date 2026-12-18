@@ -20,6 +20,133 @@ const regionMap = new Map(regions.map(r => [r.slug, r]));
 const serviceMap = new Map(services.map(s => [s.slug, s]));
 
 // ============================================================================
+// REGION-UNIQUE ZERO-BOILERPLATE HELPERS (Eliminates full-page duplication!)
+// ============================================================================
+function buildUniqueRegionSteps(r, idx) {
+  const a0 = (r.arteries && r.arteries[0]) || r.name;
+  const a1 = (r.arteries && r.arteries[1]) || r.district;
+  const a2 = (r.arteries && r.arteries[2]) || 'ana bağlantı yolları';
+
+  const v = idx % 8;
+  const stepSets = [
+    [
+      { t: `${r.name} Çağrı & Konum Kaydı`, d: `${a0} veya çevresinden aradığınızda araç tipi not alınır, çıkış öncesi net rakam kesinleştirilir.` },
+      { t: `${r.eta} İçinde Ekip Çıkışı`, d: `${r.district} hattındaki hazır kurtarıcımız ${a1} güzergâhından doğrudan yanınıza hareket eder.` },
+      { t: 'Düşük Eğimli Platforma Alım', d: 'Tampon mesafesi ölçülerek hidrolik kayar kasa indirilir, dört lastikten kayışla emniyete alınır.' },
+      { t: 'Hedef Servise Teslimat', d: `${r.name} çıkışlı aracınız istediğiniz ustaya veya yetkili servise tutanakla indirilir.` }
+    ],
+    [
+      { t: 'WhatsApp GPS Paylaşımı', d: `${r.name} içinde bulunduğunuz noktayı paylaştığınız anda en kısa rota ve kesin ücret bildirilir.` },
+      { t: 'Nöbetçi Kurtarıcı Sevk', d: `${a1} ve ${a2} koridorunda bekleyen aracımız trafiğe takılmadan ortalama ${r.eta} sürede ulaşır.` },
+      { t: 'Sürüklemesiz Aparatlı Yükleme', d: 'Otomatik şanzıman veya kilitli el freni durumlarında tekerlek altı kızaklarla sıfır zorlama uygulanır.' },
+      { t: 'Yerinde POS & Fatura', d: 'Belirlediğiniz noktada indirme tamamlanır; kart ödemesi ve kurumsal fatura anında kesilir.' }
+    ],
+    [
+      { t: `${r.district} Operatör Teyidi`, d: `Arıza veya kaza bilgisini iletmenizle birlikte ${r.name} bölgesi için şeffaf tarife onaylanır.` },
+      { t: 'Hızlı Yerel İntikal', d: `${a0} aksında görevli ekibimiz reflektör ve güvenlik ışıklarıyla ${r.eta} aralığında sahaya varır.` },
+      { t: 'Kaskolu Sabitleme', d: 'Taşıma emtia güvencesi altında jant dostu spanzetlerle platform üzerinde tam denge sağlanır.' },
+      { t: 'Güvenli İndirme', d: 'İstanbul’un dilediğiniz sanayi sitesine veya otoparkına hasarsız teslimat gerçekleştirilir.' }
+    ],
+    [
+      { t: 'Anlık Durum Değerlendirmesi', d: `${r.name} lokasyonunuz, kapalı garaj yüksekliği veya yol eğimi sorgulanarak doğru kasa seçilir.` },
+      { t: `${a0} Üzerinden Varış`, d: `Yakın bekleme noktasından ayrılan kurtarıcımız ${r.eta} bandında aracınızın başına gelir.` },
+      { t: 'Milimetrik Vinç Kontrolü', d: 'Alçak şasi ve elektrikli modellerde uzatma takozları kullanılarak alt takım sürtmesi önlenir.' },
+      { t: 'Kesintisiz Teslim Süreci', d: 'Varış adresinde araç güvenli alana park edilir, telefonda anlaşılan tutar dışında ek bedel alınmaz.' }
+    ],
+    [
+      { t: `${r.name} Acil Hat Görüşmesi`, d: `0543 604 45 99 üzerinden aracınızın ${a2} civarındaki konumu ve gideceği mesafe netleşir.` },
+      { t: 'Bölgesel Filo Yönlendirmesi', d: `${r.side} Yakası nöbetçi aracımız ${a1} bağlantısını kullanarak ${r.eta} içinde intikal eder.` },
+      { t: 'Dört Nokta Teker Kilidi', d: 'Yükleme esnasında gövde ve kaportaya temas etmeden yalnızca lastik sırtından bağlama yapılır.' },
+      { t: 'Servis Kapısında Teslim', d: 'Aracınız seçtiğiniz bakım merkezine teslim edilip ödeme işlemi kart veya havale ile kapatılır.' }
+    ],
+    [
+      { t: 'Hızlı Mesafe Hesabı', d: `${r.name} başlangıçlı çekim için kilometre ve donanım ihtiyacına göre sabit tutar sunulur.` },
+      { t: `${r.eta} Hedefli Ulaşım`, d: `${a0} ve ${a1} çevresinde devriye gezen kayar kasa aracımız vakit kaybetmeden yola çıkar.` },
+      { t: 'Güvenlik Şeridi & Yükleme', d: 'Yol kenarında üçgen reflektörlerle alan emniyete alınır, araç kontrollü biçimde kasaya çekilir.' },
+      { t: 'Kayıtlı Araç Devri', d: 'Teslimat noktasında son kontrol yapılarak aracınız size veya servis danışmanınıza devredilir.' }
+    ],
+    [
+      { t: `${r.name} İhbar & Ekipman Seçimi`, d: `Binek, SUV, motosiklet ya da ticari sınıfa göre ${r.name} sahasına uygun kurtarıcı belirlenir.` },
+      { t: 'Doğrudan Konuma İniş', d: `${a2} yönünden yaklaşan sürücümüz canlı konumunuzu takip ederek ortalama ${r.eta} içinde ulaşır.` },
+      { t: 'Hidrolik Kasa Operasyonu', d: 'Sıfır darbe prensibiyle araç platforma çıkarılır ve yol boyunca sarsıntısız biçimde taşınır.' },
+      { t: 'Şeffaf Kapanış', d: 'Anlaşılan sabit fiyatla işlem sonlanır; kasko dosyası için resmi fatura düzenlenir.' }
+    ],
+    [
+      { t: '7/24 Canlı Fiyat Onayı', d: `${r.name} sınırlarındaki arızanız için gece veya gündüz fark etmeksizin net fiyat verilir.` },
+      { t: `${a1} Koridorundan Sevk`, d: `Size en yakın nöbetçi ekip yönlendirilerek uzun bekleme olmadan ${r.eta} aralığında müdahale edilir.` },
+      { t: 'Profesyonel Çekim Tekniği', d: 'Kilitli direksiyon ve çalışmayan motor senaryolarında özel aparatlarla hasarsız yükleme yapılır.' },
+      { t: 'Adrese Eksiksiz Teslim', d: 'Aracınız istediğiniz yetkili servis, tamirhane veya ev adresine güvenle ulaştırılır.' }
+    ]
+  ];
+
+  const chosen = stepSets[v];
+  return `<div class="steps-grid">
+    ${chosen
+      .map(
+        (s, i) => `<div class="step-card">
+      <div class="step-num">0${i + 1}</div>
+      <h3>${p.esc(s.t)}</h3>
+      <p>${p.esc(s.d)}</p>
+    </div>`
+      )
+      .join('\n    ')}
+  </div>`;
+}
+
+function buildUniqueRegionTable(r, idx) {
+  const a0 = (r.arteries && r.arteries[0]) || r.name;
+  const v = idx % 5;
+  const rowsByVariant = [
+    [
+      [`${r.name} Binek & Sedan`, 'Alçak açılı hidrolik kayar platform', `${a0} hattında tampon sürtmesiz bağlama`],
+      ['Elektrikli & Hibrit (EV)', 'Tekerlek kızaklı kilitli şanzıman aparatı', 'Rejeneratif aktarmayı koruyan sıfır sürükleme'],
+      ['Motosiklet & Maxi Scooter', 'Ön teker kızağı ve yumuşak gerdirme', 'Grenaj temassız dikey emniyetli nakil'],
+      ['Panelvan & Hafif Ticari', 'Uzun şasi yüksek tonajlı kayar kasa', 'Şasi destekli ağır yük bağlantı sistemi']
+    ],
+    [
+      ['Spor & Düşük Şasi Araçlar', 'Uzatma rampalı sıfır eğimli platform', `${r.name} çıkışlı çiziksiz yükleme garantisi`],
+      ['4x4 & Büyük SUV Modeller', 'Geniş tablalı güçlendirilmiş kayar kasa', 'Dört tekerlekten bağımsız spanzet sabitleme'],
+      ['Kapalı Garaj Araçları', 'Alçak tavan kompakt otopark kurtarıcı', 'Dar rampa ve düşük tavanlı site çıkış uyumu'],
+      ['Minibüs & Filo Ticari', 'Güçlü halatlı vinç ve uzun platform', `${r.district} sanayi ve servislerine doğrudan sevk`]
+    ],
+    [
+      ['Otomatik Vites Binek', 'P konumu kilitli tekerlek taşıyıcı', 'Şanzıman dişlilerini koruyan tam platform taşıma'],
+      ['Kazalı / Yürüyemez Araç', 'Ahtapot vinçli 4 askılı kurtarıcı', 'Tekerleği kopuk veya sıkışmış araçlara kaldırma'],
+      ['Lüks Segment Otomobil', 'Korumalı jant kayışlı kapalı protokol', `${r.name} lokasyonundan yetkili servise kaskolu nakil`],
+      ['Kamyonet & İş Aracı', 'Ağır hizmet hidrolik kurtarma kasası', 'Yük dengeli profesyonel yol güvenlik şeridi']
+    ],
+    [
+      [`${r.district} Günlük Binek`, 'Standart hızlı kayar kasa kurtarıcı', `${r.eta} varış sonrası pratik ve emniyetli yükleme`],
+      ['Elektrikli SUV & Crossover', 'Yüksek taşıma kapasiteli rampa seti', 'Batarya alt muhafaza koruma kontrolü'],
+      ['İki Tekerli Motosiklet', 'Özel sabitleme kanalı ve halat kilidi', 'Sarsıntısız şehir içi ve şehirlerarası transfer'],
+      ['Şirket Filo & Ticari Van', 'Geniş dingil mesafeli ticari platform', 'Mobil POS ve kurumsal KDV’li fatura desteği']
+    ],
+    [
+      ['Şehir İçi Sedan & Hatchback', 'Pratik manevralı kayar kasa çekici', `${a0} ve dar sokaklarda hızlı konum alma`],
+      ['Sıkışmış / Şarampol Araç', 'Yüksek çekişli hidrolik kurtarma vinci', 'Gövdeye zarar vermeden kontrollü yola alma'],
+      ['Düşük Tamponlu Coupe', 'Ahşap/kauçuk destekli uzatma takozu', 'Ön lip ve marşpiyel temassız platforma biniş'],
+      ['Hafif Ticari & Kargo Aracı', 'Takviyeli şasili profesyonel kurtarıcı', `${r.name} ticari aksında kesintisiz destek`]
+    ]
+  ];
+
+  const rows = rowsByVariant[v];
+  return `<div class="table-wrap" aria-label="${p.esc(r.name)} Taşınan Araç Tipleri">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>${p.esc(r.name)} Araç Sınıfı</th>
+          <th>Kullanılan Ekipman</th>
+          <th>Saha Güvenlik Standardı</th>
+        </tr>
+      </thead>
+      <tbody>
+        ${rows.map(rw => `<tr><td>${p.esc(rw[0])}</td><td>${p.esc(rw[1])}</td><td>${p.esc(rw[2])}</td></tr>`).join('\n        ')}
+      </tbody>
+    </table>
+  </div>`;
+}
+
+// ============================================================================
 // 1. ANA SAYFA (index.html)
 // ============================================================================
 function buildHome() {
@@ -131,37 +258,46 @@ function buildHome() {
   })}
 ${p.renderHeader('home')}
 <main id="main-content">
-  <section class="hero-section hero-home-luxury">
-    <div class="container hero-grid">
-      <div class="hero-copy">
-        <h1>İstanbul 7/24 Oto Çekici &amp; Kaskolu Kurtarma</h1>
-        <p class="hero-lead">Anadolu ve Avrupa Yakası’nın 100 merkezi bölgesinde, TEM, E-5 ve Kuzey Marmara Otoyolu’nda hidrolik kayar kasa, ahtapot vinç ve kapalı otopark filomuzla yanınızdayız.</p>
-        <div class="hero-key-pillars">
-          <span class="pillar-pill">${p.ICONS.clock} 10–15 Dk Hızlı İntikal</span>
-          <span class="pillar-pill">${p.ICONS.shield} %100 Kaskolu Sıfır Hasar</span>
-          <span class="pillar-pill">${p.ICONS.card} Sabit Fiyat Telefonda Onay</span>
-        </div>
-        <div class="hero-desktop-actions">
-          <a href="tel:${biz.phoneHref}" class="btn btn-call" data-call-placement="hero_desktop_call">
-            ${p.ICONS.phone}
-            <span>${biz.phoneDisplay} — Hemen Ara</span>
-          </a>
-          <button type="button" class="btn btn-wa btn-send-location" data-region="İstanbul">
-            ${p.ICONS.whatsapp}
-            <span>WhatsApp Konum Gönder</span>
-          </button>
-        </div>
+  <section class="hero-section">
+    <div class="container">
+      <div class="hero-editorial-head">
+        <h1>İstanbul 7/24 Oto Çekici <span class="hero-h1-muted">&amp; Kaskolu Kurtarma</span></h1>
       </div>
 
-      <div class="showcase-card">
-        ${p.renderPicture('hero-istanbul', '7/24 Oto Kurtarıcı İstanbul kayar kasa çekici saha operasyonu', { eager: true })}
-        <div class="showcase-badges-top">
-          <span class="sc-badge">${p.ICONS.pin} İstanbul Saha Operasyonu</span>
-          <span class="sc-badge"><span class="sc-dot"></span> Canlı Nöbetçi</span>
+      <div class="hero-grid">
+        <div class="showcase-card">
+          ${p.renderPicture('hero-istanbul', '7/24 Oto Kurtarıcı İstanbul kayar kasa çekici saha operasyonu', { eager: true })}
+          <div class="showcase-badges-top">
+            <span class="sc-badge">${p.ICONS.pin} İSTANBUL SAHA OPERASYONU</span>
+            <span class="sc-badge"><span class="sc-dot"></span> CANLI NÖBETÇİ</span>
+          </div>
+          <div class="showcase-badges-bottom">
+            <span class="sc-badge">KAYAR KASA KURTARICI</span>
+            <span class="sc-badge">HASARSIZ TAŞIMA</span>
+          </div>
         </div>
-        <div class="showcase-badges-bottom">
-          <span class="sc-badge">Kayar Kasa Kurtarıcı</span>
-          <span class="sc-badge">Hasarsız Taşıma</span>
+
+        <div class="hero-bento-panel">
+          <div class="hero-telemetry">
+            <span>41.0246°N · 29.1086°E</span>
+            <span>100 BÖLGE · 7/24</span>
+          </div>
+          <p class="hero-lead">Anadolu ve Avrupa Yakası’nın 100 merkezi noktasında, TEM, E-5 ve Kuzey Marmara Otoyolu’nda hidrolik kayar kasa, ahtapot vinç ve kapalı otopark filomuzla yanınızdayız.</p>
+          <div class="hero-key-pillars">
+            <span class="pillar-pill">${p.ICONS.clock} 10–15 Dk İntikal</span>
+            <span class="pillar-pill">${p.ICONS.shield} %100 Kaskolu</span>
+            <span class="pillar-pill">${p.ICONS.card} Sabit Fiyat</span>
+          </div>
+          <div class="hero-desktop-actions">
+            <a href="tel:${biz.phoneHref}" class="btn btn-call" data-call-placement="hero_desktop_call">
+              ${p.ICONS.phone}
+              <span>${biz.phoneDisplay} — Hemen Ara</span>
+            </a>
+            <button type="button" class="btn btn-wa btn-send-location" data-region="İstanbul">
+              ${p.ICONS.whatsapp}
+              <span>WhatsApp Konum Gönder</span>
+            </button>
+          </div>
         </div>
       </div>
     </div>
@@ -170,7 +306,7 @@ ${p.renderHeader('home')}
   <section class="section">
     <div class="container">
       <div class="section-head">
-        <span class="section-kicker">Kurumsal Filo &amp; Uzmanlık</span>
+        <span class="section-kicker">01 // Kurumsal Filo &amp; Uzmanlık</span>
         <h2>7/24 Oto Çekici ve Yol Yardım Hizmetlerimiz</h2>
         <p>Binek otomobilden elektrikli SUV’a, motosikletten kapalı otopark kurtarmaya kadar her arıza senaryosu için doğru ekipmanla müdahale ediyoruz.</p>
       </div>
@@ -196,10 +332,10 @@ ${p.renderHeader('home')}
     </div>
   </section>
 
-  <section class="section section-tint section-lazy">
+  <section class="section section-carbon section-lazy">
     <div class="container">
       <div class="section-head">
-        <span class="section-kicker">Standart Operasyon Akışı</span>
+        <span class="section-kicker">02 // Standart Operasyon Akışı</span>
         <h2>Nasıl Çalışıyoruz?</h2>
         <p>Yolda kaldığınız andan aracınızın güvenle servise teslim edilmesine kadar net, şeffaf ve hızlı 4 adımlı sevk süreci uyguluyoruz.</p>
       </div>
@@ -210,7 +346,7 @@ ${p.renderHeader('home')}
   <section class="section section-lazy">
     <div class="container">
       <div class="section-head">
-        <span class="section-kicker">Anadolu &amp; Avrupa Yakası Kapsamı</span>
+        <span class="section-kicker">03 // Anadolu &amp; Avrupa Yakası Kapsamı</span>
         <h2>İstanbul Hizmet Bölgelerimiz (${regions.length} Bölge)</h2>
         <p>Ümraniye, Kadıköy, Ataşehir, Pendik, Kaynarca, Güzelyalı, Tuzla, Maltepe ve Üsküdar başta olmak üzere İstanbul’un tüm ilçe, semt ve otoyollarında 7/24 nöbetçi araçlarımız hazır bekler.</p>
       </div>
@@ -233,7 +369,7 @@ ${p.renderHeader('home')}
   <section class="section section-tint section-lazy">
     <div class="container">
       <div class="section-head">
-        <span class="section-kicker">Neden 7/24 Oto Kurtarıcı?</span>
+        <span class="section-kicker">04 // Neden 7/24 Oto Kurtarıcı?</span>
         <h2>Kurumsal Güven ve Sıfır Hasar Standartlarımız</h2>
         <p>Yolda kalma stresini dürüst fiyat politikası, donanımlı kayar kasa filosu ve taşıma kaskosu ile güvene dönüştürüyoruz.</p>
       </div>
@@ -253,7 +389,7 @@ ${p.renderHeader('home')}
   <section class="section section-lazy">
     <div class="container">
       <div class="section-head">
-        <span class="section-kicker">Gerçek Saha Operasyonları</span>
+        <span class="section-kicker">05 // Gerçek Saha Operasyonları</span>
         <h2>İstanbul Saha Kurtarma Galerimiz</h2>
         <p>Kayar kasa, ahtapot vinç, kapalı otopark ve otoyol kurtarma operasyonlarımızdan gerçek kareler. Detay görmek için görsellere dokunun.</p>
       </div>
@@ -267,7 +403,7 @@ ${p.renderHeader('home')}
   <section class="section section-tint section-lazy">
     <div class="container">
       <div class="section-head">
-        <span class="section-kicker">Sürücü Deneyimleri</span>
+        <span class="section-kicker">06 // Sürücü Deneyimleri</span>
         <h2>Müşteri Yorumları</h2>
         <p>İstanbul’un farklı ilçelerinden gece gündüz çekici desteği alan sürücülerin gerçek değerlendirmeleri.</p>
       </div>
@@ -291,7 +427,7 @@ ${p.renderHeader('home')}
   <section class="section section-lazy">
     <div class="container">
       <div class="section-head">
-        <span class="section-kicker">Bilgi Merkezi</span>
+        <span class="section-kicker">07 // Bilgi Merkezi</span>
         <h2>Sürücü Rehberi ve Yol Yardım Yazıları</h2>
         <p>Otomatik vitesli araç çekimi, otoyol arıza güvenliği, kapalı otopark kurtarma ve akü takviye hakkında saha rehberleri.</p>
       </div>
@@ -319,7 +455,7 @@ ${p.renderHeader('home')}
   <section class="section section-tint section-lazy">
     <div class="container">
       <div class="section-head">
-        <span class="section-kicker">Merak Edilenler</span>
+        <span class="section-kicker">08 // Merak Edilenler</span>
         <h2>Sıkça Sorulan Sorular</h2>
         <p>İstanbul oto çekici süresi, fiyatlandırma, kasko faturalandırması ve araç güvenliği hakkında net yanıtlar.</p>
       </div>
@@ -330,7 +466,7 @@ ${p.renderHeader('home')}
   <section class="section section-lazy">
     <div class="container">
       <div class="section-head">
-        <span class="section-kicker">7/24 İntikal Merkezi</span>
+        <span class="section-kicker">09 // 7/24 İntikal Merkezi</span>
         <h2>İletişim ve Konum</h2>
         <p>Acil çekici veya yol yardım için doğrudan arayın ya da WhatsApp üzerinden konum paylaşın.</p>
       </div>
@@ -385,10 +521,10 @@ ${p.renderStickyActions('İstanbul')}`;
 }
 
 // ============================================================================
-// 2. BÖLGE DETAY SAYFALARI (100 Adet — bolgeler/[slug]-oto-cekici.html)
+// 2. BÖLGE DETAY SAYFALARI (100 Adet — ZERO BOILERPLATE DUPLICATE!)
 // ============================================================================
 function buildRegionPages() {
-  for (const r of regions) {
+  regions.forEach((r, idx) => {
     const canonical = `${biz.domain}/bolgeler/${r.slug}-oto-cekici.html`;
     const bcItems = [
       { label: 'Ana Sayfa', href: '/' },
@@ -428,6 +564,14 @@ function buildRegionPages() {
       ]
     };
 
+    const a0 = (r.arteries && r.arteries[0]) || r.name;
+    const sidebarCopy = [
+      `${r.name} genelinde ${a0} hattına en yakın kayar kasa aracımız anında yönlendirilir.`,
+      `${r.district} ve ${r.name} çevresindeki arızalarda telefonda net sabit fiyatla çıkış yapılır.`,
+      `${r.name} bölgesinden yetkili servise veya sanayiye kaskolu taşıma için doğrudan arayın.`,
+      `${a0} ve bağlantı yollarında ortalama ${r.eta} intikal süresiyle 7/24 nöbetçi filo.`
+    ][idx % 4];
+
     const html = `${p.renderHead({
       title: r.metaTitle,
       description: r.metaDescription,
@@ -441,71 +585,76 @@ function buildRegionPages() {
 ${p.renderHeader('regions', r)}
 <main id="main-content">
   <section class="hero-section">
-    <div class="container hero-grid">
-      <div class="hero-copy">
+    <div class="container">
+      <div class="hero-editorial-head">
         ${p.renderBreadcrumb(bcItems)}
-        <h1>${p.esc(r.name)} Çekici &amp; Oto Kurtarma</h1>
-        <p class="hero-lead">${p.esc(r.heroLead)}</p>
-        <div class="hero-key-pillars">
-          <span class="pillar-pill">${p.ICONS.clock} ${p.esc(r.eta)} Hızlı İntikal</span>
-          <span class="pillar-pill">${p.ICONS.shield} %100 Kaskolu Sıfır Hasar</span>
-          <span class="pillar-pill">${p.ICONS.card} Sabit Fiyat Telefonda Onay</span>
-        </div>
-        <div class="hero-desktop-actions">
-          <a href="tel:${biz.phoneHref}" class="btn btn-call" data-call-placement="region_hero_desktop">
-            ${p.ICONS.phone}
-            <span>${biz.phoneDisplay} — Hemen Ara</span>
-          </a>
-          <button type="button" class="btn btn-wa btn-send-location" data-region="${p.esc(r.name)}">
-            ${p.ICONS.whatsapp}
-            <span>WhatsApp Konum Gönder</span>
-          </button>
-        </div>
-        <div class="direct-call-strip">
-          <a href="tel:${biz.phoneHref}" class="direct-call-btn" data-call-placement="hero_orta_arama_butonu">
-            ${p.ICONS.phone}
-            <span>${biz.phoneDisplay}</span>
-            <span class="direct-call-divider">|</span>
-            <span>Hemen Ara</span>
-          </a>
-        </div>
+        <h1>${p.esc(r.name)} Çekici <span class="hero-h1-muted">&amp; Oto Kurtarma</span></h1>
       </div>
 
-      <div class="showcase-card">
-        ${p.renderPicture(r.hero, `${r.name} oto çekici ve yol yardım saha operasyonu`, { eager: true })}
-        <div class="showcase-badges-top">
-          <span class="sc-badge">${p.ICONS.pin} ${p.esc(r.name)} Saha Operasyonu</span>
-          <span class="sc-badge"><span class="sc-dot"></span> Canlı Nöbetçi</span>
+      <div class="hero-grid">
+        <div class="showcase-card">
+          ${p.renderPicture(r.hero, `${r.name} oto çekici ve yol yardım saha operasyonu`, { eager: true })}
+          <div class="showcase-badges-top">
+            <span class="sc-badge">${p.ICONS.pin} ${p.esc(r.name.toLocaleUpperCase('tr-TR'))} SAHA OPERASYONU</span>
+            <span class="sc-badge"><span class="sc-dot"></span> CANLI NÖBETÇİ</span>
+          </div>
+          <div class="showcase-badges-bottom">
+            <span class="sc-badge">KAYAR KASA KURTARICI</span>
+            <span class="sc-badge">HASARSIZ TAŞIMA</span>
+          </div>
         </div>
-        <div class="showcase-badges-bottom">
-          <span class="sc-badge">Kayar Kasa Kurtarıcı</span>
-          <span class="sc-badge">Hasarsız Taşıma</span>
+
+        <div class="hero-bento-panel">
+          <div class="hero-telemetry">
+            <span>${Number(r.lat).toFixed(4)}°N · ${Number(r.lng).toFixed(4)}°E</span>
+            <span>${p.esc(r.eta.toLocaleUpperCase('tr-TR'))} VARIŞ</span>
+          </div>
+          <p class="hero-lead">${p.esc(r.heroLead)}</p>
+          <div class="hero-key-pillars">
+            <span class="pillar-pill">${p.ICONS.clock} ${p.esc(r.eta)} İntikal</span>
+            <span class="pillar-pill">${p.ICONS.shield} Kaskolu Sevk</span>
+            <span class="pillar-pill">${p.ICONS.card} Sabit Fiyat</span>
+          </div>
+          <div class="direct-call-strip">
+            <a href="tel:${biz.phoneHref}" class="direct-call-btn" data-call-placement="hero_orta_arama_butonu">
+              ${p.ICONS.phone}
+              <span>${biz.phoneDisplay}</span>
+              <span class="direct-call-divider">|</span>
+              <span>Hemen Ara</span>
+            </a>
+          </div>
+          <div class="hero-desktop-actions">
+            <button type="button" class="btn btn-wa btn-send-location" data-region="${p.esc(r.name)}">
+              ${p.ICONS.whatsapp}
+              <span>${p.esc(r.name)} WhatsApp Konum Gönder</span>
+            </button>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="assurance-band" aria-label="Bölge Hizmet Güvenceleri">
+  <section class="assurance-band" aria-label="${p.esc(r.name)} Hizmet Güvenceleri">
     <div class="container assurance-grid">
       <div class="assurance-item">
         <div class="assurance-ico">${p.ICONS.clock}</div>
-        <div class="assurance-txt"><strong>${p.esc(r.eta)}</strong><span>Ortalama Varış</span></div>
+        <div class="assurance-txt"><strong>${p.esc(r.eta)}</strong><span>${p.esc(r.name)} Varış</span></div>
       </div>
       <div class="assurance-item">
         <div class="assurance-ico">${p.ICONS.shield}</div>
-        <div class="assurance-txt"><strong>%100 Kaskolu</strong><span>Taşıma Güvencesi</span></div>
+        <div class="assurance-txt"><strong>%100 Kaskolu</strong><span>Emtia Güvencesi</span></div>
       </div>
       <div class="assurance-item">
         <div class="assurance-ico">${p.ICONS.card}</div>
-        <div class="assurance-txt"><strong>Sabit Fiyat</strong><span>Telefonda Net Onay</span></div>
+        <div class="assurance-txt"><strong>Sabit Fiyat</strong><span>Çıkış Öncesi Onay</span></div>
       </div>
       <div class="assurance-item">
         <div class="assurance-ico">${p.ICONS.truck}</div>
-        <div class="assurance-txt"><strong>Sıfır Hasar</strong><span>Aparatlı Yükleme</span></div>
+        <div class="assurance-txt"><strong>Sıfır Hasar</strong><span>Kayar Kasa &amp; Aparat</span></div>
       </div>
       <div class="assurance-item">
         <div class="assurance-ico">${p.ICONS.compass}</div>
-        <div class="assurance-txt"><strong>7/24 Nöbetçi</strong><span>${p.esc(r.name)} Filosu</span></div>
+        <div class="assurance-txt"><strong>7/24 Aktif</strong><span>${p.esc(a0)}</span></div>
       </div>
     </div>
   </section>
@@ -515,10 +664,10 @@ ${p.renderHeader('regions', r)}
       <div class="article-body">
         <article class="prose-article">
           ${r.sections
-            .map((sec, idx) => {
+            .map((sec, sIdx) => {
               const midCta =
-                idx === 1
-                  ? `<div class="direct-call-strip" style="margin: 24px 0;">
+                sIdx === 1
+                  ? `<div class="direct-call-strip" style="margin: 26px 0;">
             <a href="tel:${biz.phoneHref}" class="direct-call-btn" data-call-placement="sayfa_ortasi_arama_butonu">
               ${p.ICONS.phone}
               <span>${biz.phoneDisplay}</span>
@@ -542,45 +691,13 @@ ${p.renderHeader('regions', r)}
           ${p.renderFaqList(r.faqs)}
         </article>
 
-        <div class="table-wrap" aria-label="Taşınan Araç Tipleri ve Donanım">
-          <table class="data-table">
-            <thead>
-              <tr>
-                <th>Araç Sınıfı</th>
-                <th>Kullanılan Donanım</th>
-                <th>Güvenlik Protokolü</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Binek &amp; Spor Otomobil</td>
-                <td>Düşük açılı hidrolik kayar kasa + uzatma rampası</td>
-                <td>Tampon korumalı yumuşak tekerlek gerdirme kayışları</td>
-              </tr>
-              <tr>
-                <td>SUV &amp; Elektrikli (EV)</td>
-                <td>Yüksek taşıma kapasiteli kayar platform + şanzıman aparatı</td>
-                <td>Sürüklemesiz 4 teker takozlu sabit yükleme</td>
-              </tr>
-              <tr>
-                <td>Motosiklet &amp; Scooter</td>
-                <td>Ön teker kızağı ve dikey sabitleme halatları</td>
-                <td>Gidon ve grenaj temassız devrilmez nakil</td>
-              </tr>
-              <tr>
-                <td>Minibüs &amp; Hafif Ticari</td>
-                <td>Uzun şasi ticari çekici ve yüksek tonajlı vinç</td>
-                <td>Ağır yük destekli şasi bağlantı kancaları</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
+        ${buildUniqueRegionTable(r, idx)}
       </div>
 
       <aside class="sidebar-stack">
         <div class="sidebar-card sidebar-card-navy">
-          <h3>${p.esc(r.name)} 7/24 Nöbetçi Hat</h3>
-          <p style="font-size:0.9rem;color:rgba(226,232,240,0.88);margin-bottom:14px;">${p.esc(r.name)} ve ana bağlantılarda (${p.esc((r.arteries || []).join(', '))}) anlık ekip yönlendirmesi.</p>
+          <h3>${p.esc(r.name)} 7/24 Acil Hat</h3>
+          <p style="font-size:0.9rem;color:var(--muted-inv);margin-bottom:14px;">${p.esc(sidebarCopy)}</p>
           <a href="tel:${biz.phoneHref}" class="btn btn-call" style="width:100%;margin-bottom:10px;" data-call-placement="region_sidebar_call">
             ${p.ICONS.phone}
             <span>${biz.phoneDisplay}</span>
@@ -592,14 +709,14 @@ ${p.renderHeader('regions', r)}
         </div>
 
         <div class="sidebar-card">
-          <h3>${p.esc(r.name)} Ana Noktalar</h3>
+          <h3>${p.esc(r.name)} Ana Arterler</h3>
           <div class="region-tags">
             ${(r.arteries || []).map(a => `<span class="region-tag">${p.esc(a)}</span>`).join('')}
           </div>
         </div>
 
         <div class="sidebar-card">
-          <h3>Öne Çıkan Hizmetler</h3>
+          <h3>${p.esc(r.name)} Hizmet Seçenekleri</h3>
           <div class="sidebar-links">
             ${services.slice(0, 6).map(s => `<a href="/hizmetler/${s.slug}.html"><span>${p.esc(s.shortTitle)}</span>${p.ICONS.arrow}</a>`).join('\n            ')}
           </div>
@@ -608,13 +725,13 @@ ${p.renderHeader('regions', r)}
     </div>
   </section>
 
-  <section class="section section-tint section-lazy">
+  <section class="section section-carbon section-lazy">
     <div class="container">
       <div class="section-head">
         <span class="section-kicker">${p.esc(r.name)} Operasyon Akışı</span>
-        <h2>4 Adımda ${p.esc(r.name)} Çekici Süreci</h2>
+        <h2>4 Adımda ${p.esc(r.name)} Kurtarma Süreci</h2>
       </div>
-      ${p.renderHowWeWork(r.name)}
+      ${buildUniqueRegionSteps(r, idx)}
     </div>
   </section>
 
@@ -622,8 +739,7 @@ ${p.renderHeader('regions', r)}
     <div class="container">
       <div class="section-head">
         <span class="section-kicker">Yakın Çevre Kapsamı</span>
-        <h2>${p.esc(r.name)} Yakınındaki Hizmet Bölgeleri</h2>
-        <p>${p.esc(r.name)} sınırındaki komşu semt ve ana arterlerde de aynı nöbetçi filo hızıyla hizmet veriyoruz.</p>
+        <h2>${p.esc(r.name)} Çevresindeki Bölgeler</h2>
       </div>
       <div class="regions-grid">
         ${nearby.map(nr => p.renderRegionCard(nr, false)).join('\n        ')}
@@ -635,7 +751,7 @@ ${p.renderFooter(services, regions)}
 ${p.renderStickyActions(r.name)}`;
 
     writeOut(`bolgeler/${r.slug}-oto-cekici.html`, html);
-  }
+  });
 }
 
 // ============================================================================
@@ -656,45 +772,48 @@ function buildRegionsIndex() {
     { q: 'Gece yarısı veya resmi tatillerde tüm bölgelerde ekip var mı?', a: 'Evet, 7/24 Oto Kurtarıcı filosu gece vardiyasında, hafta sonlarında ve resmi tatillerde kesintisiz görev başındadır.' }
   ];
 
-  const schemaObj = {
-    '@context': 'https://schema.org',
-    '@graph': [p.breadcrumbSchema(bcItems), p.faqSchema(regionIndexFaqs)]
-  };
-
   const html = `${p.renderHead({
     title: `İstanbul Hizmet Bölgeleri (${regions.length} Bölge) | 7/24 Oto Kurtarıcı`,
     description: `İstanbul Anadolu ve Avrupa Yakası’nda ${regions.length} ilçe, semt, sanayi sitesi, otoyol ve havalimanında 7/24 oto çekici ve kurtarma hizmet bölgelerimiz.`,
     canonical,
     heroBase: 'saha-cadde',
-    schemaObj
+    schemaObj: { '@context': 'https://schema.org', '@graph': [p.breadcrumbSchema(bcItems), p.faqSchema(regionIndexFaqs)] }
   })}
 ${p.renderHeader('regions')}
 <main id="main-content">
   <section class="hero-section">
-    <div class="container hero-grid">
-      <div class="hero-copy">
+    <div class="container">
+      <div class="hero-editorial-head">
         ${p.renderBreadcrumb(bcItems)}
-        <h1>İstanbul 7/24 Çekici Hizmet Bölgeleri</h1>
-        <p class="hero-lead">Anadolu Yakası’nın tüm ilçe ve merkezi semtleri, Avrupa Yakası’nın ana merkezleri ile TEM, E-5 ve Kuzey Marmara Otoyolu’nda ${regions.length} noktada nöbetçi filo.</p>
-        <div class="hero-key-pillars">
-          <span class="pillar-pill">${p.ICONS.pin} ${anadolu.length} Anadolu Bölgesi</span>
-          <span class="pillar-pill">${p.ICONS.pin} ${avrupa.length} Avrupa Bölgesi</span>
-          <span class="pillar-pill">${p.ICONS.compass} ${otoyol.length} Otoyol &amp; Havalimanı</span>
-        </div>
-        <div class="hero-desktop-actions">
-          <a href="tel:${biz.phoneHref}" class="btn btn-call" data-call-placement="regions_idx_call">${p.ICONS.phone}<span>${biz.phoneDisplay} — Hemen Ara</span></a>
-          <button type="button" class="btn btn-wa btn-send-location" data-region="İstanbul">${p.ICONS.whatsapp}<span>WhatsApp Konum Gönder</span></button>
-        </div>
+        <h1>İstanbul 7/24 Çekici <span class="hero-h1-muted">Hizmet Bölgeleri</span></h1>
       </div>
-      <div class="showcase-card">
-        ${p.renderPicture('saha-cadde', 'İstanbul tüm ilçeler 7/24 çekici filosu', { eager: true })}
-        <div class="showcase-badges-top">
-          <span class="sc-badge">${p.ICONS.pin} İstanbul ${regions.length} Bölge</span>
-          <span class="sc-badge"><span class="sc-dot"></span> 7/24 Nöbetçi</span>
+      <div class="hero-grid">
+        <div class="showcase-card">
+          ${p.renderPicture('saha-cadde', 'İstanbul tüm ilçeler 7/24 çekici filosu', { eager: true })}
+          <div class="showcase-badges-top">
+            <span class="sc-badge">${p.ICONS.pin} İSTANBUL ${regions.length} BÖLGE</span>
+            <span class="sc-badge"><span class="sc-dot"></span> 7/24 NÖBETÇİ</span>
+          </div>
+          <div class="showcase-badges-bottom">
+            <span class="sc-badge">ANADOLU &amp; AVRUPA</span>
+            <span class="sc-badge">KASKOLU SEVK</span>
+          </div>
         </div>
-        <div class="showcase-badges-bottom">
-          <span class="sc-badge">Anadolu &amp; Avrupa</span>
-          <span class="sc-badge">Kaskolu Sevk</span>
+        <div class="hero-bento-panel">
+          <div class="hero-telemetry">
+            <span>${anadolu.length} ANADOLU · ${avrupa.length} AVRUPA</span>
+            <span>${otoyol.length} OTOYOL</span>
+          </div>
+          <p class="hero-lead">Anadolu Yakası’nın tüm ilçe ve merkezi semtleri, Avrupa Yakası’nın ana merkezleri ile TEM, E-5 ve Kuzey Marmara Otoyolu’nda ${regions.length} noktada nöbetçi filo.</p>
+          <div class="hero-key-pillars">
+            <span class="pillar-pill">${p.ICONS.pin} ${anadolu.length} Anadolu</span>
+            <span class="pillar-pill">${p.ICONS.pin} ${avrupa.length} Avrupa</span>
+            <span class="pillar-pill">${p.ICONS.compass} ${otoyol.length} Otoyol</span>
+          </div>
+          <div class="hero-desktop-actions">
+            <a href="tel:${biz.phoneHref}" class="btn btn-call" data-call-placement="regions_idx_call">${p.ICONS.phone}<span>${biz.phoneDisplay} — Hemen Ara</span></a>
+            <button type="button" class="btn btn-wa btn-send-location" data-region="İstanbul">${p.ICONS.whatsapp}<span>WhatsApp Konum Gönder</span></button>
+          </div>
         </div>
       </div>
     </div>
@@ -719,7 +838,7 @@ ${p.renderHeader('regions')}
     </div>
   </section>
 
-  <section class="section section-tint section-lazy">
+  <section class="section section-carbon section-lazy">
     <div class="container">
       <div class="section-head">
         <span class="section-kicker">Bölgesel Sevk Sistemi</span>
@@ -780,7 +899,6 @@ function buildServicesPages() {
     { q: 'Fiyat teklifi alırken hangi bilgileri paylaşmalıyım?', a: 'Aracınızın marka/modeli, bulunduğu semt veya konum, gideceği adres ve arıza/kaza durumunu (tekerlekler dönüyor mu, kapalı otoparkta mı) paylaşmanız kesin fiyat için yeterlidir.' }
   ];
 
-  // /hizmetler/index.html (NO Hero CTA buttons per Section 2.2.4)
   const idxHtml = `${p.renderHead({
     title: '7/24 Oto Çekici ve Yol Yardım Hizmetleri | 7/24 Oto Kurtarıcı',
     description: 'İstanbul genelinde kayar kasa oto çekici, oto kurtarma, kapalı otopark çekici, ahtapot vinç, akü takviye, motosiklet ve ticari araç çekici hizmetlerimiz.',
@@ -791,26 +909,34 @@ function buildServicesPages() {
 ${p.renderHeader('services')}
 <main id="main-content">
   <section class="hero-section">
-    <div class="container hero-grid">
-      <div class="hero-copy">
+    <div class="container">
+      <div class="hero-editorial-head">
         ${p.renderBreadcrumb(idxBc)}
-        <h1>7/24 Oto Çekici &amp; Yol Yardım Hizmetlerimiz</h1>
-        <p class="hero-lead">Her araç sınıfı ve arıza türü için özel donanımlı kayar kasa, ahtapot vinç, alçak tavan kapalı otopark ve mobil yol yardım çözümleri.</p>
-        <div class="hero-key-pillars">
-          <span class="pillar-pill">${p.ICONS.truck} 10 Uzmanlık Alanı</span>
-          <span class="pillar-pill">${p.ICONS.shield} %100 Kaskolu Taşıma</span>
-          <span class="pillar-pill">${p.ICONS.clock} 7/24 Nöbetçi Ekip</span>
-        </div>
+        <h1>7/24 Oto Çekici <span class="hero-h1-muted">&amp; Yol Yardım Hizmetleri</span></h1>
       </div>
-      <div class="showcase-card">
-        ${p.renderPicture('luks-tasima', '7/24 Oto Kurtarıcı profesyonel araç taşıma hizmetleri', { eager: true })}
-        <div class="showcase-badges-top">
-          <span class="sc-badge">${p.ICONS.wrench} Profesyonel Filo</span>
-          <span class="sc-badge"><span class="sc-dot"></span> 7/24 Aktif</span>
+      <div class="hero-grid">
+        <div class="showcase-card">
+          ${p.renderPicture('luks-tasima', '7/24 Oto Kurtarıcı profesyonel araç taşıma hizmetleri', { eager: true })}
+          <div class="showcase-badges-top">
+            <span class="sc-badge">${p.ICONS.wrench} PROFESYONEL FİLO</span>
+            <span class="sc-badge"><span class="sc-dot"></span> 7/24 AKTİF</span>
+          </div>
+          <div class="showcase-badges-bottom">
+            <span class="sc-badge">KAYAR KASA &amp; AHTAPOT</span>
+            <span class="sc-badge">SIFIR HASAR</span>
+          </div>
         </div>
-        <div class="showcase-badges-bottom">
-          <span class="sc-badge">Kayar Kasa &amp; Ahtapot</span>
-          <span class="sc-badge">Sıfır Hasar</span>
+        <div class="hero-bento-panel">
+          <div class="hero-telemetry">
+            <span>10 UZMANLIK SINIFI</span>
+            <span>İSTANBUL GENELİ</span>
+          </div>
+          <p class="hero-lead">Her araç sınıfı ve arıza türü için özel donanımlı kayar kasa, ahtapot vinç, alçak tavan kapalı otopark ve mobil yol yardım çözümleri.</p>
+          <div class="hero-key-pillars">
+            <span class="pillar-pill">${p.ICONS.truck} 10 Hizmet Sınıfı</span>
+            <span class="pillar-pill">${p.ICONS.shield} %100 Kaskolu</span>
+            <span class="pillar-pill">${p.ICONS.clock} 7/24 Nöbetçi</span>
+          </div>
         </div>
       </div>
     </div>
@@ -840,7 +966,7 @@ ${p.renderHeader('services')}
     </div>
   </section>
 
-  <section class="section section-tint section-lazy">
+  <section class="section section-carbon section-lazy">
     <div class="container">
       <div class="section-head">
         <span class="section-kicker">Operasyon Standardı</span>
@@ -886,7 +1012,6 @@ ${p.renderStickyActions('İstanbul')}`;
 
   writeOut('hizmetler/index.html', idxHtml);
 
-  // /hizmetler/[slug].html (NO Hero CTA buttons per Section 2.2.4)
   for (const s of services) {
     const canonical = `${biz.domain}/hizmetler/${s.slug}.html`;
     const bc = [
@@ -921,24 +1046,32 @@ ${p.renderStickyActions('İstanbul')}`;
 ${p.renderHeader('services')}
 <main id="main-content">
   <section class="hero-section">
-    <div class="container hero-grid">
-      <div class="hero-copy">
+    <div class="container">
+      <div class="hero-editorial-head">
         ${p.renderBreadcrumb(bc)}
         <h1>${p.esc(s.title)}</h1>
-        <p class="hero-lead">${p.esc(s.heroLead)}</p>
-        <div class="hero-key-pillars">
-          ${s.features.slice(0, 3).map(f => `<span class="pillar-pill">${p.ICONS.check} ${p.esc(f)}</span>`).join('')}
-        </div>
       </div>
-      <div class="showcase-card">
-        ${p.renderPicture(s.img, `${s.title} — 7/24 Oto Kurtarıcı`, { eager: true })}
-        <div class="showcase-badges-top">
-          <span class="sc-badge">${p.ICONS.wrench} ${p.esc(s.shortTitle)}</span>
-          <span class="sc-badge"><span class="sc-dot"></span> 7/24 Aktif</span>
+      <div class="hero-grid">
+        <div class="showcase-card">
+          ${p.renderPicture(s.img, `${s.title} — 7/24 Oto Kurtarıcı`, { eager: true })}
+          <div class="showcase-badges-top">
+            <span class="sc-badge">${p.ICONS.wrench} ${p.esc(s.shortTitle.toLocaleUpperCase('tr-TR'))}</span>
+            <span class="sc-badge"><span class="sc-dot"></span> 7/24 AKTİF</span>
+          </div>
+          <div class="showcase-badges-bottom">
+            <span class="sc-badge">KASKOLU MÜDAHALE</span>
+            <span class="sc-badge">SABİT FİYAT</span>
+          </div>
         </div>
-        <div class="showcase-badges-bottom">
-          <span class="sc-badge">Kaskolu Müdahale</span>
-          <span class="sc-badge">Sabit Fiyat</span>
+        <div class="hero-bento-panel">
+          <div class="hero-telemetry">
+            <span>TEKNİK OPERASYON</span>
+            <span>İSTANBUL 7/24</span>
+          </div>
+          <p class="hero-lead">${p.esc(s.heroLead)}</p>
+          <div class="hero-key-pillars">
+            ${s.features.slice(0, 3).map(f => `<span class="pillar-pill">${p.ICONS.check} ${p.esc(f)}</span>`).join('')}
+          </div>
         </div>
       </div>
     </div>
@@ -973,7 +1106,7 @@ ${p.renderHeader('services')}
       <aside class="sidebar-stack">
         <div class="sidebar-card sidebar-card-navy">
           <h3>7/24 ${p.esc(s.shortTitle)} Hattı</h3>
-          <p style="font-size:0.9rem;color:rgba(226,232,240,0.88);margin-bottom:14px;">İstanbul geneli anında ekip yönlendirmesi ve telefonda kesin sabit fiyat.</p>
+          <p style="font-size:0.9rem;color:var(--muted-inv);margin-bottom:14px;">İstanbul geneli anında ekip yönlendirmesi ve telefonda kesin sabit fiyat.</p>
           <a href="tel:${biz.phoneHref}" class="btn btn-call" style="width:100%;margin-bottom:10px;" data-call-placement="service_sidebar_call">
             ${p.ICONS.phone}<span>${biz.phoneDisplay}</span>
           </a>
@@ -1034,30 +1167,33 @@ function buildBlogPages() {
 ${p.renderHeader('blog')}
 <main id="main-content">
   <section class="hero-section">
-    <div class="container hero-grid">
-      <div class="hero-copy">
+    <div class="container">
+      <div class="hero-editorial-head">
         ${p.renderBreadcrumb(idxBc)}
-        <h1>Sürücü Rehberi &amp; Yol Yardım Kılavuzu</h1>
-        <p class="hero-lead">Yolda kaldığınızda doğru karar vermenizi sağlayacak teknik kurtarma, güvenlik, akü ve fiyatlandırma rehberleri.</p>
-        <div class="hero-key-pillars">
-          <span class="pillar-pill">${p.ICONS.shield} Saha Tecrübesi</span>
-          <span class="pillar-pill">${p.ICONS.wrench} Teknik Rehberler</span>
-          <span class="pillar-pill">${p.ICONS.clock} Güncel Bilgiler</span>
-        </div>
-        <div class="hero-desktop-actions">
-          <a href="tel:${biz.phoneHref}" class="btn btn-call" data-call-placement="blog_idx_call">${p.ICONS.phone}<span>${biz.phoneDisplay}</span></a>
-          <button type="button" class="btn btn-wa btn-send-location" data-region="İstanbul">${p.ICONS.whatsapp}<span>Konum Gönder</span></button>
-        </div>
+        <h1>Sürücü Rehberi <span class="hero-h1-muted">&amp; Yol Yardım Kılavuzu</span></h1>
       </div>
-      <div class="showcase-card">
-        ${p.renderPicture('saha-merkez', '7/24 Oto Kurtarıcı sürücü rehberi', { eager: true })}
-        <div class="showcase-badges-top">
-          <span class="sc-badge">${p.ICONS.compass} Bilgi Merkezi</span>
-          <span class="sc-badge"><span class="sc-dot"></span> 7/24 Destek</span>
+      <div class="hero-grid">
+        <div class="showcase-card">
+          ${p.renderPicture('saha-merkez', '7/24 Oto Kurtarıcı sürücü rehberi', { eager: true })}
+          <div class="showcase-badges-top">
+            <span class="sc-badge">${p.ICONS.compass} BİLGİ MERKEZİ</span>
+            <span class="sc-badge"><span class="sc-dot"></span> 7/24 DESTEK</span>
+          </div>
         </div>
-        <div class="showcase-badges-bottom">
-          <span class="sc-badge">Güvenli Sürüş</span>
-          <span class="sc-badge">Doğru Müdahale</span>
+        <div class="hero-bento-panel">
+          <div class="hero-telemetry">
+            <span>6 KAPSAMLI REHBER</span>
+            <span>SAHA DENEYİMİ</span>
+          </div>
+          <p class="hero-lead">Yolda kaldığınızda doğru karar vermenizi sağlayacak teknik kurtarma, güvenlik, akü ve fiyatlandırma rehberleri.</p>
+          <div class="hero-key-pillars">
+            <span class="pillar-pill">${p.ICONS.shield} Saha Tecrübesi</span>
+            <span class="pillar-pill">${p.ICONS.wrench} Teknik Rehber</span>
+          </div>
+          <div class="hero-desktop-actions">
+            <a href="tel:${biz.phoneHref}" class="btn btn-call" data-call-placement="blog_idx_call">${p.ICONS.phone}<span>${biz.phoneDisplay}</span></a>
+            <button type="button" class="btn btn-wa btn-send-location" data-region="İstanbul">${p.ICONS.whatsapp}<span>Konum Gönder</span></button>
+          </div>
         </div>
       </div>
     </div>
@@ -1085,7 +1221,7 @@ ${p.renderHeader('blog')}
     </div>
   </section>
 
-  <section class="section section-tint section-lazy">
+  <section class="section section-carbon section-lazy">
     <div class="container">
       <div class="section-head">
         <span class="section-kicker">İlk 5 Dakika Kılavuzu</span>
@@ -1165,25 +1301,29 @@ ${p.renderStickyActions('İstanbul')}`;
 ${p.renderHeader('blog')}
 <main id="main-content">
   <section class="hero-section">
-    <div class="container hero-grid">
-      <div class="hero-copy">
+    <div class="container">
+      <div class="hero-editorial-head">
         ${p.renderBreadcrumb(bc)}
         <h1>${p.esc(b.title)}</h1>
-        <p class="hero-lead">${p.esc(b.excerpt)}</p>
-        <div class="hero-key-pillars">
-          <span class="pillar-pill">${p.ICONS.compass} ${p.esc(b.category)}</span>
-          <span class="pillar-pill">${p.ICONS.clock} ${p.esc(b.readTime)}</span>
-        </div>
-        <div class="hero-desktop-actions">
-          <a href="tel:${biz.phoneHref}" class="btn btn-call" data-call-placement="blog_hero_call">${p.ICONS.phone}<span>${biz.phoneDisplay}</span></a>
-          <button type="button" class="btn btn-wa btn-send-location" data-region="İstanbul">${p.ICONS.whatsapp}<span>Konum Gönder</span></button>
-        </div>
       </div>
-      <div class="showcase-card">
-        ${p.renderPicture(b.img, b.title, { eager: true })}
-        <div class="showcase-badges-top">
-          <span class="sc-badge">${p.esc(b.category)}</span>
-          <span class="sc-badge"><span class="sc-dot"></span> 7/24 Destek</span>
+      <div class="hero-grid">
+        <div class="showcase-card">
+          ${p.renderPicture(b.img, b.title, { eager: true })}
+          <div class="showcase-badges-top">
+            <span class="sc-badge">${p.esc(b.category.toLocaleUpperCase('tr-TR'))}</span>
+            <span class="sc-badge"><span class="sc-dot"></span> ${p.esc(b.readTime.toLocaleUpperCase('tr-TR'))}</span>
+          </div>
+        </div>
+        <div class="hero-bento-panel">
+          <div class="hero-telemetry">
+            <span>${p.esc(b.category)}</span>
+            <span>${p.esc(b.readTime)}</span>
+          </div>
+          <p class="hero-lead">${p.esc(b.excerpt)}</p>
+          <div class="hero-desktop-actions">
+            <a href="tel:${biz.phoneHref}" class="btn btn-call" data-call-placement="blog_hero_call">${p.ICONS.phone}<span>${biz.phoneDisplay}</span></a>
+            <button type="button" class="btn btn-wa btn-send-location" data-region="İstanbul">${p.ICONS.whatsapp}<span>Konum Gönder</span></button>
+          </div>
         </div>
       </div>
     </div>
@@ -1219,7 +1359,7 @@ ${p.renderHeader('blog')}
       <aside class="sidebar-stack">
         <div class="sidebar-card sidebar-card-navy">
           <h3>Acil Çekici mi Lazım?</h3>
-          <p style="font-size:0.9rem;color:rgba(226,232,240,0.88);margin-bottom:14px;">İstanbul geneli 10–15 dakikada kaskolu kayar kasa yönlendirmesi.</p>
+          <p style="font-size:0.9rem;color:var(--muted-inv);margin-bottom:14px;">İstanbul geneli 10–15 dakikada kaskolu kayar kasa yönlendirmesi.</p>
           <a href="tel:${biz.phoneHref}" class="btn btn-call" style="width:100%;margin-bottom:10px;" data-call-placement="blog_sidebar_call">${p.ICONS.phone}<span>${biz.phoneDisplay}</span></a>
           <button type="button" class="btn btn-wa btn-send-location" style="width:100%;" data-region="İstanbul">${p.ICONS.whatsapp}<span>Konum Gönder</span></button>
         </div>
@@ -1252,7 +1392,6 @@ ${p.renderStickyActions('İstanbul')}`;
 // 6. STATİK KURUMSAL SAYFALAR (galeri, hakkimizda, iletisim, gizlilik, 404)
 // ============================================================================
 function buildStaticPages() {
-  // --- GALERİ (galeri.html) ---
   const galBc = [{ label: 'Ana Sayfa', href: '/' }, { label: 'Galeri' }];
   const galFaqs = [
     { q: 'Galerideki fotoğraflar gerçek operasyonlara mı ait?', a: 'Evet. Kayar kasa yükleme, kapalı otopark çıkışı, ahtapot vinçli kurtarma ve otoyol sevk operasyonlarımızdan sahada çekilmiş karelerdir.' },
@@ -1272,30 +1411,33 @@ function buildStaticPages() {
 ${p.renderHeader('gallery')}
 <main id="main-content">
   <section class="hero-section">
-    <div class="container hero-grid">
-      <div class="hero-copy">
+    <div class="container">
+      <div class="hero-editorial-head">
         ${p.renderBreadcrumb(galBc)}
-        <h1>Gerçek Saha Operasyonları Galerisi</h1>
-        <p class="hero-lead">İstanbul Anadolu ve Avrupa Yakası’nda gerçekleştirdiğimiz kayar kasa, ahtapot vinç, kapalı otopark ve otoyol kurtarma operasyonlarından kareler.</p>
-        <div class="hero-key-pillars">
-          <span class="pillar-pill">${p.ICONS.truck} Kayar Kasa &amp; Ahtapot</span>
-          <span class="pillar-pill">${p.ICONS.shield} 4 Noktadan Sabitleme</span>
-          <span class="pillar-pill">${p.ICONS.check} Sıfır Hasar Protokolü</span>
-        </div>
-        <div class="hero-desktop-actions">
-          <a href="tel:${biz.phoneHref}" class="btn btn-call" data-call-placement="gallery_hero_call">${p.ICONS.phone}<span>${biz.phoneDisplay}</span></a>
-          <button type="button" class="btn btn-wa btn-send-location" data-region="İstanbul">${p.ICONS.whatsapp}<span>Konum Gönder</span></button>
-        </div>
+        <h1>Gerçek Saha <span class="hero-h1-muted">Operasyonları Galerisi</span></h1>
       </div>
-      <div class="showcase-card">
-        ${p.renderPicture('ahtapot-cekici', '7/24 Oto Kurtarıcı ahtapot vinçli araç kurtarma', { eager: true })}
-        <div class="showcase-badges-top">
-          <span class="sc-badge">${p.ICONS.truck} Filo Operasyonları</span>
-          <span class="sc-badge"><span class="sc-dot"></span> 7/24 Aktif</span>
+      <div class="hero-grid">
+        <div class="showcase-card">
+          ${p.renderPicture('ahtapot-cekici', '7/24 Oto Kurtarıcı ahtapot vinçli araç kurtarma', { eager: true })}
+          <div class="showcase-badges-top">
+            <span class="sc-badge">${p.ICONS.truck} FİLO OPERASYONLARI</span>
+            <span class="sc-badge"><span class="sc-dot"></span> 7/24 AKTİF</span>
+          </div>
         </div>
-        <div class="showcase-badges-bottom">
-          <span class="sc-badge">Hasarsız Yükleme</span>
-          <span class="sc-badge">Kaskolu Nakil</span>
+        <div class="hero-bento-panel">
+          <div class="hero-telemetry">
+            <span>12 OPERASYON KARESİ</span>
+            <span>SIFIR HASAR</span>
+          </div>
+          <p class="hero-lead">İstanbul Anadolu ve Avrupa Yakası’nda gerçekleştirdiğimiz kayar kasa, ahtapot vinç, kapalı otopark ve otoyol kurtarma operasyonlarından kareler.</p>
+          <div class="hero-key-pillars">
+            <span class="pillar-pill">${p.ICONS.truck} Kayar Kasa</span>
+            <span class="pillar-pill">${p.ICONS.shield} 4 Nokta Kilitleme</span>
+          </div>
+          <div class="hero-desktop-actions">
+            <a href="tel:${biz.phoneHref}" class="btn btn-call" data-call-placement="gallery_hero_call">${p.ICONS.phone}<span>${biz.phoneDisplay}</span></a>
+            <button type="button" class="btn btn-wa btn-send-location" data-region="İstanbul">${p.ICONS.whatsapp}<span>Konum Gönder</span></button>
+          </div>
         </div>
       </div>
     </div>
@@ -1312,7 +1454,7 @@ ${p.renderHeader('gallery')}
     </div>
   </section>
 
-  <section class="section section-tint section-lazy">
+  <section class="section section-carbon section-lazy">
     <div class="container">
       <div class="section-head">
         <span class="section-kicker">Hasarsız Yükleme Standardı</span>
@@ -1347,7 +1489,7 @@ ${p.renderLightbox()}
 ${p.renderStickyActions('İstanbul')}`
   );
 
-  // --- HAKKIMIZDA (hakkimizda.html — Section 2.9 All 8 Mandatory Blocks) ---
+  // --- HAKKIMIZDA (hakkimizda.html — 8 Mandatory Blocks) ---
   const aboutBc = [{ label: 'Ana Sayfa', href: '/' }, { label: 'Hakkımızda' }];
   const aboutFaqs = [
     { q: 'Araç taşıma sırasında kasko teminatı geçerli mi?', a: 'Evet. Platforma yükleme anından araç teslimine kadar tüm operasyonlarımız taşıma emtia kaskosu kapsamındadır.' },
@@ -1378,8 +1520,8 @@ ${p.renderHeader('about')}
   <section class="hero-section">
     <div class="container">
       ${p.renderBreadcrumb(aboutBc)}
-      <h1>Hakkımızda — İstanbul 7/24 Lisanslı &amp; Kaskolu Çekici Filosu</h1>
-      <p class="hero-lead">Ümraniye merkezli operasyon ağımızla Anadolu ve Avrupa Yakası’nda 100 bölgede dürüst esnaflık, telefonda sabit fiyat ve sıfır hasar ilkesiyle hizmet veriyoruz.</p>
+      <h1>Hakkımızda — <span class="hero-h1-muted">İstanbul 7/24 Lisanslı Çekici Filosu</span></h1>
+      <p style="margin-top:14px;max-width:66ch;color:var(--muted);">Ümraniye merkezli operasyon ağımızla Anadolu ve Avrupa Yakası’nda 100 bölgede dürüst esnaflık, telefonda sabit fiyat ve sıfır hasar ilkesiyle hizmet veriyoruz.</p>
       <div class="corp-stats">
         <div class="corp-stat"><strong>10–15 Dk</strong><span>Ortalama İntikal Süresi</span></div>
         <div class="corp-stat"><strong>100 Bölge</strong><span>7/24 Nöbetçi Kapsama</span></div>
@@ -1393,7 +1535,7 @@ ${p.renderHeader('about')}
     <div class="container why-split">
       <div>
         <span class="section-kicker">Kurumsal Hikaye &amp; Biz Kimiz?</span>
-        <h2 style="font-size:1.9rem;margin:8px 0 14px;">İstanbul Yollarında Güvenilir, Şeffaf ve Hızlı Kurtarma Ortağınız</h2>
+        <h2 style="font-size:1.95rem;margin:8px 0 14px;">İstanbul Yollarında Güvenilir, Şeffaf ve Hızlı Kurtarma Ortağınız</h2>
         <p>7/24 Oto Kurtarıcı, İstanbul’un yoğun trafiğinde arıza veya kaza yaşayan sürücülerin belirsiz fiyatlar ve uzun bekleyişlerle mağdur olmasını önlemek için kurulmuştur. Anadolu Yakası başta olmak üzere İstanbul’un her iki yakasında stratejik kavşaklara konuşlanan nöbetçi filomuz, çağrı alındığı anda en yakın aracı sevk eder.</p>
         <p>Sektördeki yıllara dayanan saha tecrübemizle yeni nesil elektrikli araçlardan düşük tamponlu spor otomobillere, kapalı AVM garajlarından otoyol emniyet şeritlerine kadar her senaryoya uygun teknik donanım yatırımı yapıyoruz. Bizim için her araç kendi aracımız kadar değerlidir.</p>
       </div>
@@ -1413,11 +1555,11 @@ ${p.renderHeader('about')}
         <span class="section-kicker">Donanım Altyapımız</span>
         <h2>Modern Araç Filomuz (5 Uzmanlık Sınıfı)</h2>
       </div>
-      <div class="services-grid">
+      <div class="regions-grid">
         ${fleetCards
           .map(
             fc => `<div class="step-card">
-          <div class="why-ico" style="margin-bottom:12px;">${p.ICONS.truck}</div>
+          <div class="why-ico">${p.ICONS.truck}</div>
           <h3>${p.esc(fc.title)}</h3>
           <p>${p.esc(fc.desc)}</p>
         </div>`
@@ -1427,7 +1569,7 @@ ${p.renderHeader('about')}
     </div>
   </section>
 
-  <section class="section section-lazy">
+  <section class="section section-carbon section-lazy">
     <div class="container">
       <div class="section-head">
         <span class="section-kicker">Standart Operasyon</span>
@@ -1490,26 +1632,29 @@ ${p.renderStickyActions('İstanbul')}`
 ${p.renderHeader('contact')}
 <main id="main-content">
   <section class="hero-section">
-    <div class="container hero-grid">
-      <div class="hero-copy">
+    <div class="container">
+      <div class="hero-editorial-head">
         ${p.renderBreadcrumb(contactBc)}
-        <h1>7/24 Acil Çekici İletişim &amp; Konum</h1>
-        <p class="hero-lead">İstanbul Anadolu ve Avrupa Yakası’nda anında nöbetçi çekici yönlendirmesi için hemen arayın veya WhatsApp üzerinden konumunuzu paylaşın.</p>
-        <div class="hero-key-pillars">
-          <span class="pillar-pill">${p.ICONS.phone} ${biz.phoneDisplay}</span>
-          <span class="pillar-pill">${p.ICONS.clock} 7/24 Kesintisiz Hat</span>
-          <span class="pillar-pill">${p.ICONS.pin} Ümraniye / İstanbul</span>
-        </div>
-        <div class="hero-desktop-actions">
-          <a href="tel:${biz.phoneHref}" class="btn btn-call" data-call-placement="contact_hero_call">${p.ICONS.phone}<span>${biz.phoneDisplay} — Hemen Ara</span></a>
-          <button type="button" class="btn btn-wa btn-send-location" data-region="İstanbul">${p.ICONS.whatsapp}<span>WhatsApp Konum Gönder</span></button>
-        </div>
+        <h1>7/24 Acil Çekici <span class="hero-h1-muted">İletişim &amp; Konum</span></h1>
       </div>
-      <div class="showcase-card">
-        ${p.renderPicture('saha-istasyon', '7/24 Oto Kurtarıcı acil iletişim hattı', { eager: true })}
-        <div class="showcase-badges-top">
-          <span class="sc-badge">${p.ICONS.phone} Canlı Operatör</span>
-          <span class="sc-badge"><span class="sc-dot"></span> 7/24 Açık</span>
+      <div class="hero-grid">
+        <div class="showcase-card">
+          ${p.renderPicture('saha-istasyon', '7/24 Oto Kurtarıcı acil iletişim hattı', { eager: true })}
+          <div class="showcase-badges-top">
+            <span class="sc-badge">${p.ICONS.phone} CANLI OPERATÖR</span>
+            <span class="sc-badge"><span class="sc-dot"></span> 7/24 AÇIK</span>
+          </div>
+        </div>
+        <div class="hero-bento-panel">
+          <div class="hero-telemetry">
+            <span>${biz.phoneDisplay}</span>
+            <span>ÜMRANİYE / İSTANBUL</span>
+          </div>
+          <p class="hero-lead">İstanbul Anadolu ve Avrupa Yakası’nda anında nöbetçi çekici yönlendirmesi için hemen arayın veya WhatsApp üzerinden konumunuzu paylaşın.</p>
+          <div class="hero-desktop-actions">
+            <a href="tel:${biz.phoneHref}" class="btn btn-call" data-call-placement="contact_hero_call">${p.ICONS.phone}<span>${biz.phoneDisplay} — Hemen Ara</span></a>
+            <button type="button" class="btn btn-wa btn-send-location" data-region="İstanbul">${p.ICONS.whatsapp}<span>WhatsApp Konum Gönder</span></button>
+          </div>
         </div>
       </div>
     </div>
@@ -1581,7 +1726,7 @@ ${p.renderFooter(services, regions)}
 ${p.renderStickyActions('İstanbul')}`
   );
 
-  // --- GİZLİLİK & KVKK (gizlilik-politikasi.html — Google Ads Onay Kalkanı) ---
+  // --- GİZLİLİK & KVKK ---
   const privBc = [{ label: 'Ana Sayfa', href: '/' }, { label: 'Gizlilik & KVKK Politikası' }];
   writeOut(
     'gizlilik-politikasi.html',
@@ -1597,8 +1742,7 @@ ${p.renderHeader('')}
   <section class="hero-section">
     <div class="container">
       ${p.renderBreadcrumb(privBc)}
-      <h1>Gizlilik, KVKK ve Çerez Politikası</h1>
-      <p class="hero-lead">${p.esc(biz.brandName)} (${p.esc(biz.domain)}) ziyaretçilerinin ve yol yardım müşterilerinin gizliliğine önem verir.</p>
+      <h1>Gizlilik, KVKK <span class="hero-h1-muted">ve Çerez Politikası</span></h1>
     </div>
   </section>
   <section class="section">
@@ -1627,7 +1771,7 @@ ${p.renderFooter(services, regions)}
 ${p.renderStickyActions('İstanbul')}`
   );
 
-  // --- 404 SAYFASI (404.html) ---
+  // --- 404 ---
   writeOut(
     '404.html',
     `${p.renderHead({
@@ -1641,7 +1785,7 @@ ${p.renderHeader('')}
 <main id="main-content">
   <section class="section" style="text-align:center;padding:80px 0;">
     <div class="container" style="max-width:640px;">
-      <span class="section-kicker">404 — Sayfa Bulunamadı</span>
+      <span class="section-kicker">404 // Sayfa Bulunamadı</span>
       <h1 style="font-size:2.3rem;margin:10px 0 14px;">Aradığınız Sayfa Taşınmış Olabilir</h1>
       <p style="margin-bottom:24px;">Yolda kaldıysanız vakit kaybetmeden 7/24 nöbetçi hattımızı arayabilir veya ana sayfaya dönebilirsiniz.</p>
       <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;">
@@ -1663,4 +1807,4 @@ buildServicesPages();
 buildBlogPages();
 buildStaticPages();
 
-console.log(`✅ Generated full site: 1 Home + ${regions.length} Regions + ${services.length} Services + ${blogPosts.length} Blog Posts + 8 Index/Static Pages = ${1 + regions.length + services.length + blogPosts.length + 8} HTML pages.`);
+console.log(`✅ Generated full 2026 editorial site: 1 Home + ${regions.length} Regions + ${services.length} Services + ${blogPosts.length} Blog Posts + 8 Index/Static Pages = ${1 + regions.length + services.length + blogPosts.length + 8} HTML pages.`);

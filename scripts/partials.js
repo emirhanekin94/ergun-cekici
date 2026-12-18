@@ -111,7 +111,7 @@ function renderHead({
     adsWhatsappConversion: biz.analytics.adsWhatsappConversion
   });
 
-  const fontsUrl = 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap';
+  const fontsUrl = 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@600;700&display=swap';
   const robots = noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
   const heroDesktop = heroBase ? `/images/${heroBase}.webp` : null;
   const heroMobile = heroBase ? `/images/${heroBase}-m.webp` : null;
@@ -149,7 +149,7 @@ function renderHead({
   <meta name="description" content="${esc(description)}">
   <meta name="robots" content="${robots}">${gscMeta}
   ${canonical ? `<link rel="canonical" href="${esc(canonical)}">\n  <link rel="alternate" hreflang="tr" href="${esc(canonical)}">\n  <link rel="alternate" hreflang="x-default" href="${esc(canonical)}">` : ''}
-  <meta name="theme-color" content="#0B1F3A">
+  <meta name="theme-color" content="#0C0D10">
   <meta name="geo.region" content="TR-34">
   <meta name="geo.placename" content="${esc(geoPlace)}, İstanbul">
   <meta name="geo.position" content="${geoLat};${geoLng}">
@@ -179,7 +179,7 @@ function renderHead({
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="${fontsUrl}" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="${fontsUrl}"></noscript>
-  <link rel="stylesheet" href="/css/style.css?v=1">
+  <link rel="stylesheet" href="/css/style.css?v=2">
   <script>window.__SITE_ADS__=${adsConfig};</script>
   ${finalSchema ? `<script type="application/ld+json">${JSON.stringify(finalSchema)}</script>` : ''}
 </head>

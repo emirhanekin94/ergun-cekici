@@ -10,7 +10,7 @@ module.exports = {
   phoneHref: '+905436044599',
   whatsappNumber: '905436044599',
   email: 'info@724otokurtarici.com',
-  themeId: 'kurumsal-guven',
+  themeId: 'editorial-2026',
   address: {
     street: 'Alemdağ Caddesi, Ümraniye Merkez',
     postalCode: '34768',
