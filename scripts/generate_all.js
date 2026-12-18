@@ -267,14 +267,6 @@ ${p.renderHeader('home')}
       <div class="hero-grid">
         <div class="showcase-card">
           ${p.renderPicture('hero-istanbul', '7/24 Oto Kurtarıcı İstanbul kayar kasa çekici saha operasyonu', { eager: true })}
-          <div class="showcase-badges-top">
-            <span class="sc-badge">${p.ICONS.pin} İSTANBUL SAHA OPERASYONU</span>
-            <span class="sc-badge"><span class="sc-dot"></span> CANLI NÖBETÇİ</span>
-          </div>
-          <div class="showcase-badges-bottom">
-            <span class="sc-badge">KAYAR KASA KURTARICI</span>
-            <span class="sc-badge">HASARSIZ TAŞIMA</span>
-          </div>
         </div>
 
         <div class="hero-bento-panel">
@@ -376,10 +368,6 @@ ${p.renderHeader('home')}
       <div class="why-split">
         <div class="why-visual">
           <img src="/images/luks-tasima.webp" alt="7/24 Oto Kurtarıcı kaskolu araç taşıma filosu" width="800" height="600" loading="lazy" decoding="async">
-          <div class="why-stat-box">
-            <strong>100 Bölge · 7/24</strong>
-            <span>Anadolu &amp; Avrupa Yakası Aktif Nöbetçi Filo</span>
-          </div>
         </div>
         ${p.renderWhyUsGrid()}
       </div>
@@ -594,14 +582,6 @@ ${p.renderHeader('regions', r)}
       <div class="hero-grid">
         <div class="showcase-card">
           ${p.renderPicture(r.hero, `${r.name} oto çekici ve yol yardım saha operasyonu`, { eager: true })}
-          <div class="showcase-badges-top">
-            <span class="sc-badge">${p.ICONS.pin} ${p.esc(r.name.toLocaleUpperCase('tr-TR'))} SAHA OPERASYONU</span>
-            <span class="sc-badge"><span class="sc-dot"></span> CANLI NÖBETÇİ</span>
-          </div>
-          <div class="showcase-badges-bottom">
-            <span class="sc-badge">KAYAR KASA KURTARICI</span>
-            <span class="sc-badge">HASARSIZ TAŞIMA</span>
-          </div>
         </div>
 
         <div class="hero-bento-panel">
@@ -790,14 +770,6 @@ ${p.renderHeader('regions')}
       <div class="hero-grid">
         <div class="showcase-card">
           ${p.renderPicture('saha-cadde', 'İstanbul tüm ilçeler 7/24 çekici filosu', { eager: true })}
-          <div class="showcase-badges-top">
-            <span class="sc-badge">${p.ICONS.pin} İSTANBUL ${regions.length} BÖLGE</span>
-            <span class="sc-badge"><span class="sc-dot"></span> 7/24 NÖBETÇİ</span>
-          </div>
-          <div class="showcase-badges-bottom">
-            <span class="sc-badge">ANADOLU &amp; AVRUPA</span>
-            <span class="sc-badge">KASKOLU SEVK</span>
-          </div>
         </div>
         <div class="hero-bento-panel">
           <div class="hero-telemetry">
@@ -917,14 +889,6 @@ ${p.renderHeader('services')}
       <div class="hero-grid">
         <div class="showcase-card">
           ${p.renderPicture('luks-tasima', '7/24 Oto Kurtarıcı profesyonel araç taşıma hizmetleri', { eager: true })}
-          <div class="showcase-badges-top">
-            <span class="sc-badge">${p.ICONS.wrench} PROFESYONEL FİLO</span>
-            <span class="sc-badge"><span class="sc-dot"></span> 7/24 AKTİF</span>
-          </div>
-          <div class="showcase-badges-bottom">
-            <span class="sc-badge">KAYAR KASA &amp; AHTAPOT</span>
-            <span class="sc-badge">SIFIR HASAR</span>
-          </div>
         </div>
         <div class="hero-bento-panel">
           <div class="hero-telemetry">
@@ -1054,14 +1018,6 @@ ${p.renderHeader('services')}
       <div class="hero-grid">
         <div class="showcase-card">
           ${p.renderPicture(s.img, `${s.title} — 7/24 Oto Kurtarıcı`, { eager: true })}
-          <div class="showcase-badges-top">
-            <span class="sc-badge">${p.ICONS.wrench} ${p.esc(s.shortTitle.toLocaleUpperCase('tr-TR'))}</span>
-            <span class="sc-badge"><span class="sc-dot"></span> 7/24 AKTİF</span>
-          </div>
-          <div class="showcase-badges-bottom">
-            <span class="sc-badge">KASKOLU MÜDAHALE</span>
-            <span class="sc-badge">SABİT FİYAT</span>
-          </div>
         </div>
         <div class="hero-bento-panel">
           <div class="hero-telemetry">
@@ -1175,10 +1131,6 @@ ${p.renderHeader('blog')}
       <div class="hero-grid">
         <div class="showcase-card">
           ${p.renderPicture('saha-merkez', '7/24 Oto Kurtarıcı sürücü rehberi', { eager: true })}
-          <div class="showcase-badges-top">
-            <span class="sc-badge">${p.ICONS.compass} BİLGİ MERKEZİ</span>
-            <span class="sc-badge"><span class="sc-dot"></span> 7/24 DESTEK</span>
-          </div>
         </div>
         <div class="hero-bento-panel">
           <div class="hero-telemetry">
@@ -1309,10 +1261,6 @@ ${p.renderHeader('blog')}
       <div class="hero-grid">
         <div class="showcase-card">
           ${p.renderPicture(b.img, b.title, { eager: true })}
-          <div class="showcase-badges-top">
-            <span class="sc-badge">${p.esc(b.category.toLocaleUpperCase('tr-TR'))}</span>
-            <span class="sc-badge"><span class="sc-dot"></span> ${p.esc(b.readTime.toLocaleUpperCase('tr-TR'))}</span>
-          </div>
         </div>
         <div class="hero-bento-panel">
           <div class="hero-telemetry">
@@ -1419,10 +1367,6 @@ ${p.renderHeader('gallery')}
       <div class="hero-grid">
         <div class="showcase-card">
           ${p.renderPicture('ahtapot-cekici', '7/24 Oto Kurtarıcı ahtapot vinçli araç kurtarma', { eager: true })}
-          <div class="showcase-badges-top">
-            <span class="sc-badge">${p.ICONS.truck} FİLO OPERASYONLARI</span>
-            <span class="sc-badge"><span class="sc-dot"></span> 7/24 AKTİF</span>
-          </div>
         </div>
         <div class="hero-bento-panel">
           <div class="hero-telemetry">
@@ -1541,10 +1485,6 @@ ${p.renderHeader('about')}
       </div>
       <div class="why-visual">
         <img src="/images/luks-tasima.webp" alt="7/24 Oto Kurtarıcı profesyonel filo ve ekip" width="800" height="600" loading="lazy" decoding="async">
-        <div class="why-stat-box">
-          <strong>12+ Yıllık Saha Tecrübesi</strong>
-          <span>İstanbul Anadolu &amp; Avrupa Yakası Uzmanlığı</span>
-        </div>
       </div>
     </div>
   </section>
@@ -1640,10 +1580,6 @@ ${p.renderHeader('contact')}
       <div class="hero-grid">
         <div class="showcase-card">
           ${p.renderPicture('saha-istasyon', '7/24 Oto Kurtarıcı acil iletişim hattı', { eager: true })}
-          <div class="showcase-badges-top">
-            <span class="sc-badge">${p.ICONS.phone} CANLI OPERATÖR</span>
-            <span class="sc-badge"><span class="sc-dot"></span> 7/24 AÇIK</span>
-          </div>
         </div>
         <div class="hero-bento-panel">
           <div class="hero-telemetry">
