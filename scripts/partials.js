@@ -179,7 +179,7 @@ function renderHead({
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="${fontsUrl}" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="${fontsUrl}"></noscript>
-  <link rel="stylesheet" href="/css/style.css?v=4">
+  <link rel="stylesheet" href="/css/style.css?v=5">
   <script>window.__SITE_ADS__=${adsConfig};</script>
   ${finalSchema ? `<script type="application/ld+json">${JSON.stringify(finalSchema)}</script>` : ''}
 </head>
@@ -334,12 +334,12 @@ function renderStickyActions(regionName = 'İstanbul') {
   return `
 <div id="sticky-actions" class="sticky-actions mobile-sticky-dock" role="region" aria-label="Acil İletişim">
   <a href="tel:${biz.phoneHref}" class="sticky-btn sticky-btn-call" data-call-placement="mobil_sabit_alt_bar">
-    ${ICONS.phone}
-    <span>HEMEN ARA</span>
+    <span class="sticky-ico sticky-ico-call">${ICONS.phone}</span>
+    <span>Hemen Ara</span>
   </a>
   <button type="button" class="sticky-btn sticky-btn-wa btn-send-location" data-region="${esc(regionName)}">
-    ${ICONS.whatsapp}
-    <span>KONUM AT</span>
+    <span class="sticky-ico sticky-ico-wa">${ICONS.whatsapp}</span>
+    <span>Konum At</span>
   </button>
 </div>
 <script src="/js/main.js?v=1" defer></script>
