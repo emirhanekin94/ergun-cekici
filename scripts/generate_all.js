@@ -250,7 +250,7 @@ function buildHome() {
   };
 
   const html = `${p.renderHead({
-    title: 'İstanbul Oto Çekici & 7/24 Yol Yardım | 7/24 Oto Kurtarıcı',
+    title: 'İstanbul Oto Çekici & Yol Yardım | 7/24 Oto Kurtarıcı',
     description: 'İstanbul Anadolu ve Avrupa Yakası’nda 100 bölge ve tüm otoyollarda 7/24 profesyonel kayar kasa çekici. 10-15 dakikada intikal, telefonda sabit fiyat: 0543 604 45 99.',
     canonical: `${biz.domain}/`,
     heroBase: 'vitrin-mclaren-taycan',
@@ -569,8 +569,13 @@ function buildRegionPages() {
       `${a0} ve bağlantı yollarında ortalama ${r.eta} intikal süresiyle 7/24 nöbetçi filo.`
     ][idx % 4];
 
+    const shortRegionTitle = `${r.name} Çekici & Oto Kurtarma | 7/24 Oto Kurtarıcı`;
+    const cleanRegionTitle = shortRegionTitle.length <= 60
+      ? shortRegionTitle
+      : `${r.name} Oto Çekici | 7/24 Oto Kurtarıcı`;
+
     const html = `${p.renderHead({
-      title: r.metaTitle,
+      title: cleanRegionTitle,
       description: r.metaDescription,
       canonical,
       heroBase: r.hero,
@@ -866,7 +871,7 @@ function buildServicesPages() {
   ];
 
   const idxHtml = `${p.renderHead({
-    title: '7/24 Oto Çekici ve Yol Yardım Hizmetleri | 7/24 Oto Kurtarıcı',
+    title: 'Oto Çekici ve Yol Yardım Hizmetleri | 7/24 Oto Kurtarıcı',
     description: 'İstanbul genelinde kayar kasa oto çekici, oto kurtarma, kapalı otopark çekici, ahtapot vinç, akü takviye, motosiklet ve ticari araç çekici hizmetlerimiz.',
     canonical: idxCanonical,
     heroBase: 'vitrin-bmw-7',
@@ -1108,7 +1113,7 @@ function buildBlogPages() {
   ];
 
   const idxHtml = `${p.renderHead({
-    title: 'Sürücü Rehberi & Oto Çekici Bilgi Merkezi | 7/24 Oto Kurtarıcı',
+    title: 'Sürücü Rehberi & Bilgi Merkezi | 7/24 Oto Kurtarıcı',
     description: 'İstanbul’da araç arızası, otomatik vites çekimi, kapalı otopark kurtarma, otoyol güvenliği, akü takviye ve oto çekici fiyatları hakkında kapsamlı sürücü rehberleri.',
     canonical: idxCanonical,
     heroBase: 'saha-bmw-gunbatimi',
@@ -1557,7 +1562,7 @@ ${p.renderStickyActions('İstanbul')}`
   writeOut(
     'iletisim.html',
     `${p.renderHead({
-      title: 'İletişim & 7/24 Acil Çekici Hattı | 7/24 Oto Kurtarıcı',
+      title: 'İletişim & Acil Çekici Hattı | 7/24 Oto Kurtarıcı',
       description: '7/24 Oto Kurtarıcı telefon (0543 604 45 99), WhatsApp canlı konum hattı, e-posta (info@724otokurtarici.com) ve İstanbul Ümraniye merkez konumu.',
       canonical: `${biz.domain}/iletisim.html`,
       heroBase: 'saha-optimum-gece',

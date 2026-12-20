@@ -134,7 +134,11 @@ function renderHead({
           description,
           inLanguage: 'tr-TR',
           isPartOf: { '@id': `${biz.domain}/#website` },
-          about: { '@id': `${biz.domain}/#business` }
+          about: { '@id': `${biz.domain}/#business` },
+          speakable: {
+            '@type': 'SpeakableSpecification',
+            cssSelector: ['h1', '.hero-lead', '.prose-article h2', '.faq-ans']
+          }
         }
       ]
     };

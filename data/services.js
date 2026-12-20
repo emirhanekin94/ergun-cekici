@@ -292,7 +292,7 @@ module.exports = [
     title: 'Ahtapot Çekici & Vinçli Kurtarma',
     shortTitle: 'Ahtapot Çekici',
     img: 'ahtapot-cekici',
-    metaTitle: 'Ahtapot Çekici & 4 Nokta Vinçli Kurtarma | 7/24 Oto Kurtarıcı',
+    metaTitle: 'Ahtapot Çekici & Vinçli Kurtarma | 7/24 Oto Kurtarıcı',
     metaDescription: 'Tekerleği kilitli, direksiyonu dönmeyen veya iki araç arasında sıkışan otomobiller için 4 tekerden dikey kaldırmalı ahtapot çekici hizmeti.',
     summary: 'Çekme ve sürüklemeye izin vermeyen sıkışık park pozisyonlarında, aracı dört tekerleğinden dikey kaldırarak platforma alan hidrolik ahtapot kurtarıcı.',
     features: [

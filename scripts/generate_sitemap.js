@@ -81,8 +81,38 @@ ${regions.map(r => `- [${r.name} Oto Çekici](${biz.domain}/bolgeler/${r.slug}-o
 ${blogPosts.map(b => `- [${b.title}](${biz.domain}/blog/${b.slug}.html)`).join('\n')}
 `;
 
+const llmsFullTxt = `# ${biz.brandName} — Kapsamlı Bilgi Kaynağı (Full)
+
+> İstanbul Anadolu ve Avrupa Yakası’nda ${regions.length} bölge, TEM, E-5 (D-100), Kuzey Marmara Otoyolu, Şile Otoyolu, Boğaz Köprüleri ve havalimanlarında 7/24 profesyonel kayar kasa oto çekici, oto kurtarma, kapalı otopark çekici ve yol yardım hizmeti.
+
+## Kurumsal İletişim & Kimlik
+- Marka Adı: ${biz.brandName}
+- Web Sitesi: ${biz.domain}
+- 7/24 Telefon & WhatsApp: ${biz.phoneDisplay} (${biz.phoneHref})
+- Kurumsal E-posta: ${biz.email}
+- Merkez Adres: ${biz.address.full}
+- Koordinatlar: ${biz.address.lat}, ${biz.address.lng}
+- Çalışma Saatleri: Haftanın 7 günü, 24 saat kesintisiz
+
+## Hizmetlerimiz (${services.length})
+${services.map(s => `### ${s.title}
+- URL: ${biz.domain}/hizmetler/${s.slug}.html
+- Özet: ${s.summary}
+- Teknik Özellikler: ${s.features.join(' | ')}`).join('\n\n')}
+
+## İstanbul Hizmet Bölgelerimiz (${regions.length})
+${regions.map(r => `- **${r.name}** (${r.side} / ${r.district}, ort. ${r.eta}) — Arterler: ${(r.arteries || []).join(', ')} — ${biz.domain}/bolgeler/${r.slug}-oto-cekici.html`).join('\n')}
+
+## Sürücü Rehberleri (${blogPosts.length})
+${blogPosts.map(b => `### ${b.title}
+- Kategori: ${b.category} (${b.readTime})
+- URL: ${biz.domain}/blog/${b.slug}.html
+- Özet: ${b.excerpt}`).join('\n\n')}
+`;
+
 fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), sitemapXml, 'utf8');
 fs.writeFileSync(path.join(ROOT, 'robots.txt'), robotsTxt, 'utf8');
 fs.writeFileSync(path.join(ROOT, 'llms.txt'), llmsTxt, 'utf8');
+fs.writeFileSync(path.join(ROOT, 'llms-full.txt'), llmsFullTxt, 'utf8');
 
-console.log(`✅ Generated sitemap.xml (${urls.length} URLs), robots.txt, and llms.txt.`);
+console.log(`✅ Generated sitemap.xml (${urls.length} URLs), robots.txt, llms.txt, and llms-full.txt.`);
