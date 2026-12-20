@@ -1385,10 +1385,10 @@ ${p.renderHeader('gallery')}
     <div class="container">
       <div class="section-head">
         <span class="section-kicker">Fotoğraf Arşivi</span>
-        <h2>12 Farklı Operasyon Kategorisi</h2>
+        <h2>16 Farklı Operasyon Kategorisi</h2>
         <p>Tam ekran incelemek için herhangi bir operasyon karesine tıklayın.</p>
       </div>
-      ${p.renderGalleryGrid(12)}
+      ${p.renderGalleryGrid(16)}
     </div>
   </section>
 

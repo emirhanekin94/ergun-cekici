@@ -691,7 +691,7 @@ module.exports = [
     lat: 40.9356,
     lng: 29.1312,
     eta: '10–15 Dk',
-    hero: 'vitrin-gwagon-sclass',
+    hero: 'ek-range-siyah-2',
     fieldPhoto: 'saha-passat-gece',
     fieldCaption: 'Maltepe D-100 köprü bağlantısında arızalanan araç, güvenli reflektör hattı arkasında kayar kasaya alınırken.',
     metaTitle: 'Maltepe Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',

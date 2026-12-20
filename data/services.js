@@ -99,7 +99,7 @@ module.exports = [
     slug: 'oto-kurtarma',
     title: 'Acil Oto Kurtarma & Kaza Çekici',
     shortTitle: 'Acil Oto Kurtarma',
-    img: 'saha-tunel-gece',
+    img: 'ek-kazali-vito',
     metaTitle: 'Acil Oto Kurtarma & Kaza Çekici | 7/24 Oto Kurtarıcı',
     metaDescription: 'Trafik kazası, şarampole çıkma ve aks kırılması durumlarında vinçli acil oto kurtarma. Hasarlı aracınızı ikincil darbe olmadan kurumsal uyumlu taşıyoruz.',
     summary: 'Kaza sonrası yürüyemez hale gelen, bariyere saplanan veya yoldan çıkan araçlar için yüksek tonajlı tamburlu vinç ve kontrollü kurtarma operasyonu.',

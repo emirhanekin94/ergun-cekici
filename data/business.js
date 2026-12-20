@@ -105,6 +105,31 @@ module.exports = {
       caption: 'Karlı ve kaygan zeminlerde yolda kalan binek araçların güvenle platforma alınması.',
       category: 'Kış Operasyonu'
     }
+  ,
+    {
+      img: 'ek-kazali-vito',
+      title: 'Hasarlı & Kazalı Ticari Araç Kurtarma',
+      caption: 'Kaza sonrası yürüyemez durumdaki minibüs ve VIP araçların kontrollü platform yüklemesi.',
+      category: 'Kaza Kurtarma'
+    },
+    {
+      img: 'ek-ferrari-istasyon',
+      title: 'Süper Spor Araç İstasyon Kurtarma',
+      caption: 'Alçak şasili süper spor araçların kayar platforma sürtme olmadan alınması.',
+      category: 'Süper Spor'
+    },
+    {
+      img: 'ek-range-turuncu-2',
+      title: 'Lüks SUV Şehir Dışı & Otoyol Taşıma',
+      caption: 'Yüksek ağırlıklı SUV modellerin dengeli sabitleme sistemiyle güvenli transferi.',
+      category: 'SUV'
+    },
+    {
+      img: 'ek-range-siyah-2',
+      title: 'Yeni Nesil SUV Açık Yol Çekimi',
+      caption: 'Otoyol ve çevre yolu hatlarında lüks SUV araçların özenle servise sevki.',
+      category: 'Lüks SUV'
+    }
   ],
   testimonials: [
     {
