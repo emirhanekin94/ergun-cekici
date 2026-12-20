@@ -299,8 +299,8 @@ ${p.renderHeader('home')}
       </div>
       <div class="services-grid">
         ${services
-          .map(
-            s => `<a href="/hizmetler/${s.slug}.html" class="service-card">
+      .map(
+        s => `<a href="/hizmetler/${s.slug}.html" class="service-card">
           <div class="service-card-media">
             <img src="/images/${p.esc(s.img)}-m.webp" alt="${p.esc(s.title)}" width="400" height="250" loading="lazy" decoding="async">
           </div>
@@ -313,8 +313,8 @@ ${p.renderHeader('home')}
             <span class="card-link"><span>Hizmet Detayları</span>${p.ICONS.arrow}</span>
           </div>
         </a>`
-          )
-          .join('\n        ')}
+      )
+      .join('\n        ')}
       </div>
     </div>
   </section>
@@ -406,8 +406,8 @@ ${p.renderHeader('home')}
       </div>
       <div class="reviews-grid">
         ${biz.testimonials
-          .map(
-            t => `<div class="review-card">
+      .map(
+        t => `<div class="review-card">
           <div class="review-stars" role="img" aria-label="5 üzerinden 5 yıldız">${p.ICONS.star}${p.ICONS.star}${p.ICONS.star}${p.ICONS.star}${p.ICONS.star}</div>
           <p class="review-text">${p.esc(t.text)}</p>
           <div class="review-author">
@@ -415,8 +415,8 @@ ${p.renderHeader('home')}
             <span>${p.esc(t.region)}</span>
           </div>
         </div>`
-          )
-          .join('\n        ')}
+      )
+      .join('\n        ')}
       </div>
     </div>
   </section>
@@ -430,9 +430,9 @@ ${p.renderHeader('home')}
       </div>
       <div class="blog-grid">
         ${blogPosts
-          .slice(0, 3)
-          .map(
-            b => `<a href="/blog/${b.slug}.html" class="blog-card">
+      .slice(0, 3)
+      .map(
+        b => `<a href="/blog/${b.slug}.html" class="blog-card">
           <div class="blog-card-media">
             <img src="/images/${p.esc(b.img)}-m.webp" alt="${p.esc(b.title)}" width="400" height="250" loading="lazy" decoding="async">
           </div>
@@ -443,8 +443,8 @@ ${p.renderHeader('home')}
             <span class="card-link"><span>Rehberi Oku</span>${p.ICONS.arrow}</span>
           </div>
         </a>`
-          )
-          .join('\n        ')}
+      )
+      .join('\n        ')}
       </div>
     </div>
   </section>
@@ -649,10 +649,10 @@ ${p.renderHeader('regions', r)}
       <div class="article-body">
         <article class="prose-article">
           ${r.sections
-            .map((sec, sIdx) => {
-              const midCta =
-                sIdx === 1
-                  ? `<div class="direct-call-box" style="margin: 28px auto;">
+        .map((sec, sIdx) => {
+          const midCta =
+            sIdx === 1
+              ? `<div class="direct-call-box" style="margin: 28px auto;">
             <span class="direct-call-kicker">${p.esc(r.name)} 7/24 Acil Çekici Hattı</span>
             <a href="tel:${biz.phoneHref}" class="direct-call-btn" data-call-placement="sayfa_ortasi_arama_butonu">
               ${p.ICONS.phone}
@@ -661,12 +661,12 @@ ${p.renderHeader('regions', r)}
               <span>Hemen Ara</span>
             </a>
           </div>`
-                  : '';
-              return `<h2>${p.esc(sec.h2)}</h2>
+              : '';
+          return `<h2>${p.esc(sec.h2)}</h2>
           ${sec.paragraphs.map(para => `<p>${p.esc(para)}</p>`).join('\n          ')}
           ${midCta}`;
-            })
-            .join('\n          ')}
+        })
+        .join('\n          ')}
 
           <figure class="field-photo-box">
             <img src="/images/${p.esc(r.fieldPhoto)}.webp" alt="${p.esc(r.fieldCaption)}" width="800" height="500" loading="lazy" decoding="async">
@@ -909,8 +909,8 @@ ${p.renderHeader('services')}
     <div class="container">
       <div class="services-grid">
         ${services
-          .map(
-            s => `<a href="/hizmetler/${s.slug}.html" class="service-card">
+      .map(
+        s => `<a href="/hizmetler/${s.slug}.html" class="service-card">
           <div class="service-card-media">
             <img src="/images/${p.esc(s.img)}-m.webp" alt="${p.esc(s.title)}" width="400" height="250" loading="lazy" decoding="async">
           </div>
@@ -923,8 +923,8 @@ ${p.renderHeader('services')}
             <span class="card-link"><span>Detayları İncele</span>${p.ICONS.arrow}</span>
           </div>
         </a>`
-          )
-          .join('\n        ')}
+      )
+      .join('\n        ')}
       </div>
     </div>
   </section>
@@ -1037,20 +1037,20 @@ ${p.renderHeader('services')}
       <div class="article-body">
         <article class="prose-article">
           ${s.sections
-            .map(sec => `<h2>${p.esc(sec.h2)}</h2>\n          ${sec.paragraphs.map(para => `<p>${p.esc(para)}</p>`).join('\n          ')}`)
-            .join('\n          ')}
+        .map(sec => `<h2>${p.esc(sec.h2)}</h2>\n          ${sec.paragraphs.map(para => `<p>${p.esc(para)}</p>`).join('\n          ')}`)
+        .join('\n          ')}
 
           <h2>Adım Adım ${p.esc(s.shortTitle)} Sürecimiz</h2>
           <div class="steps-grid" style="margin: 18px 0 28px;">
             ${s.steps
-              .map(
-                (st, idx) => `<div class="step-card">
+        .map(
+          (st, idx) => `<div class="step-card">
               <div class="step-num">0${idx + 1}</div>
               <h3>${p.esc(st.title)}</h3>
               <p>${p.esc(st.desc)}</p>
             </div>`
-              )
-              .join('\n            ')}
+        )
+        .join('\n            ')}
           </div>
 
           <h2>${p.esc(s.shortTitle)} Sıkça Sorulan Sorular</h2>
@@ -1154,8 +1154,8 @@ ${p.renderHeader('blog')}
     <div class="container">
       <div class="blog-grid">
         ${blogPosts
-          .map(
-            b => `<a href="/blog/${b.slug}.html" class="blog-card">
+      .map(
+        b => `<a href="/blog/${b.slug}.html" class="blog-card">
           <div class="blog-card-media">
             <img src="/images/${p.esc(b.img)}-m.webp" alt="${p.esc(b.title)}" width="400" height="250" loading="lazy" decoding="async">
           </div>
@@ -1166,8 +1166,8 @@ ${p.renderHeader('blog')}
             <span class="card-link"><span>Yazının Devamını Oku</span>${p.ICONS.arrow}</span>
           </div>
         </a>`
-          )
-          .join('\n        ')}
+      )
+      .join('\n        ')}
       </div>
     </div>
   </section>
@@ -1290,11 +1290,11 @@ ${p.renderHeader('blog')}
           ${b.callout ? `<div class="callout-box"><strong>${p.esc(b.callout.title)}</strong><p>${p.esc(b.callout.text)}</p></div>` : ''}
 
           ${b.sections
-            .map(
-              s => `<h2 id="${p.esc(s.id)}">${p.esc(s.h2)}</h2>
+        .map(
+          s => `<h2 id="${p.esc(s.id)}">${p.esc(s.h2)}</h2>
           ${s.paragraphs.map(para => `<p>${p.esc(para)}</p>`).join('\n          ')}`
-            )
-            .join('\n          ')}
+        )
+        .join('\n          ')}
 
           ${b.table ? `<div class="table-wrap"><table class="data-table"><thead><tr>${b.table.headers.map(h => `<th>${p.esc(h)}</th>`).join('')}</tr></thead><tbody>${b.table.rows.map(row => `<tr>${row.map(c => `<td>${p.esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : ''}
 
@@ -1496,14 +1496,14 @@ ${p.renderHeader('about')}
       </div>
       <div class="regions-grid">
         ${fleetCards
-          .map(
-            fc => `<div class="step-card">
+      .map(
+        fc => `<div class="step-card">
           <div class="why-ico">${p.ICONS.truck}</div>
           <h3>${p.esc(fc.title)}</h3>
           <p>${p.esc(fc.desc)}</p>
         </div>`
-          )
-          .join('\n        ')}
+      )
+      .join('\n        ')}
       </div>
     </div>
   </section>

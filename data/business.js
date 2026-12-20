@@ -25,8 +25,8 @@ module.exports = {
   },
   sameAs: [],
   analytics: {
-    searchConsoleVerification: '',
-    ga4Id: '',
+    searchConsoleVerification: 'ez2aX6xnMe-U4Bo7S5MK6BAno3cdp7LYDMaziLHWgk8',
+    ga4Id: 'G-MRRNNGDPG9',
     adsId: '',
     adsCallConversion: '',
     adsWhatsappConversion: ''

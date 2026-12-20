@@ -185,7 +185,31 @@ function renderHead({
   <noscript><link rel="stylesheet" href="${fontsUrl}"></noscript>
   <link rel="stylesheet" href="/css/style.css?v=8">
   <script data-gp-prelock="1">(function(){try{var q=location.search||'';if(!q)return;if(/adsbot|googlebot|google-adwords|lighthouse|pagespeed|google-safety|googleother|googleproducer|google-inspectiontool|bingbot|applebot/i.test(navigator.userAgent||''))return;var pv=/(?:[?&])gp_red_preview=1(?:&|$)/.test(q),pd=/(?:[?&])(?:gclid|wbraid|gbraid|gad_source)=|(?:[?&])utm_medium=cpc(?:&|$)/i.test(q),lk=pv;if(!lk&&pd){var st=JSON.parse(localStorage.getItem('gp_guard_st90_${biz.adsGuardSiteId}')||'null');if(st){var n=Date.now(),s90=(st.stamps||[]).filter(function(t){return n-t<7776e6}),s30=s90.filter(function(t){return n-t<=2592e6}),pS='';try{pS=sessionStorage.getItem('gp_guard_last_gclid_${biz.adsGuardSiteId}')||''}catch(e){}var m=q.match(/[?&](?:gclid|wbraid|gbraid)=([^&]+)/),cS=m?decodeURIComponent(m[1]):(location.pathname+':'+q),rld=Boolean(pS&&pS===cS),ht=Boolean(st.telAt&&n-st.telAt<=864e5&&(s90.length+(rld?0:1))<3);if(!ht&&(st.redLocked||(!rld&&(s30.length>=2||(s30.length>=1&&st.lastFastBounce)))))lk=true}}if(lk){var s=document.createElement('style');s.id='gp-prelock';s.textContent='html,body{background:#09090b!important;overflow:hidden!important}body>*{visibility:hidden!important}';document.head.appendChild(s);setTimeout(function(){var x=document.getElementById('gp-prelock');if(x&&!document.getElementById('gp-forensic-root'))x.remove()},2500)}}catch(e){}})();</script>
-  <script>window.__SITE_ADS__=${adsConfig};</script>
+  <script>window.__SITE_ADS__=${adsConfig};</script>${biz.analytics.adsId || biz.analytics.ga4Id ? `
+  <script async src="https://www.googletagmanager.com/gtag/js?id=${esc(biz.analytics.adsId || biz.analytics.ga4Id)}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied',
+      region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB'],
+      wait_for_update: 500
+    });
+    gtag('consent', 'default', {
+      ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted',
+      wait_for_update: 500
+    });
+    window.updateConsent = function (granted) {
+      var st = granted ? 'granted' : 'denied';
+      gtag('consent', 'update', { ad_storage: st, ad_user_data: st, ad_personalization: st, analytics_storage: st });
+      try { localStorage.setItem('gp_cookie_consent', st); } catch (e) {}
+    };
+    try {
+      var savedC = localStorage.getItem('gp_cookie_consent');
+      if (savedC === 'granted' || savedC === 'denied') window.updateConsent(savedC === 'granted');
+    } catch (e) {}
+    gtag('js', new Date());${biz.analytics.ga4Id ? `\n    gtag('config', '${esc(biz.analytics.ga4Id)}', { anonymize_ip: true });` : ''}${biz.analytics.adsId ? `\n    gtag('config', '${esc(biz.analytics.adsId)}');` : ''}
+  </script>` : ''}
   ${finalSchema ? `<script type="application/ld+json">${JSON.stringify(finalSchema)}</script>` : ''}
 </head>
 <body data-theme="${esc(biz.themeId)}">`;
