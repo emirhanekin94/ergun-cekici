@@ -27,9 +27,9 @@ module.exports = {
   analytics: {
     searchConsoleVerification: 'ez2aX6xnMe-U4Bo7S5MK6BAno3cdp7LYDMaziLHWgk8',
     ga4Id: 'G-MRRNNGDPG9',
-    adsId: '',
-    adsCallConversion: '',
-    adsWhatsappConversion: ''
+    adsId: 'AW-18646503028',
+    adsCallConversion: 'AW-18646503028/mI-YCIP819AdEPScrLtF',
+    adsWhatsappConversion: 'AW-18646503028/p6fHCJGc1tAdEPScrLtF'
   },
   adsGuardSiteId: '724otokurtarici',
   gallery: [

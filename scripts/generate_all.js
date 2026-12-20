@@ -168,7 +168,7 @@ function buildHome() {
       a: 'Filomuzda tavan yüksekliği 1.95 metreye kadar inebilen özel alçak kabinli kapalı otopark kurtarıcıları mevcuttur. Dar rampalı rezidans ve AVM garajlarından aracı dışarı alıp kayar kasaya aktarıyoruz.'
     },
     {
-      q: 'kurumsal fatura için fatura ve kredi kartı ile ödeme seçeneğiniz var mı?',
+      q: 'Kurumsal fatura ve kredi kartı ile ödeme seçeneğiniz var mı?',
       a: 'Tüm çekici araçlarımızda mobil POS cihazı bulunur. Talep ettiğinizde kurumsal muhasebe veya bireysel gider kayıtlarınızda kullanabileceğiniz resmi KDV’li fatura düzenlenir.'
     }
   ];
