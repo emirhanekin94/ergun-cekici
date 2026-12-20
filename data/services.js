@@ -6,7 +6,7 @@ module.exports = [
     title: '7/24 Oto Çekici (Kayar Kasa)',
     shortTitle: 'Kayar Kasa Oto Çekici',
     img: 'vitrin-porsche-cayenne',
-    metaTitle: 'İstanbul 7/24 Oto Çekici (Kayar Kasa) | 7/24 Oto Kurtarıcı',
+    metaTitle: 'İstanbul Oto Çekici (Kayar Kasa) | 7/24 Oto Kurtarıcı',
     metaDescription: 'İstanbul genelinde düşük açılı hidrolik kayar kasa oto çekici hizmeti. Arızalı aracınızı hasarsız yükleyip sabit fiyatla dilediğiniz servise indiriyoruz.',
     summary: 'Yolda kalan binek otomobiller için sıfır sürtme garantili hidrolik kayar kasa platformlarla İstanbul’un iki yakasında hızlı oto çekici desteği.',
     features: [
@@ -388,7 +388,7 @@ module.exports = [
     title: 'Yerinde Akü Takviye & Yol Yardım',
     shortTitle: 'Yerinde Akü Takviye',
     img: 'aku-takviye',
-    metaTitle: '7/24 Yerinde Akü Takviye & Yol Yardım | 7/24 Oto Kurtarıcı',
+    metaTitle: 'Yerinde Akü Takviye & Yol Yardım | 7/24 Oto Kurtarıcı',
     metaDescription: 'Start-Stop ve yeni nesil beyinli araçlara özel akım korumalı 12V/24V yerinde akü takviye hizmeti. Voltaj ölçümüyle güvenli çalıştırma desteği.',
     summary: 'Start-Stop, AGM ve EFB akülü yeni nesil araçların elektronik kontrol ünitesini koruyan dijital booster cihazlarıyla İstanbul genelinde 7/24 yerinde akü takviyesi.',
     features: [
@@ -483,7 +483,7 @@ module.exports = [
     title: '7/24 Mobil Lastik Yol Yardım',
     shortTitle: 'Lastik Yol Yardım',
     img: 'lastik-yol-yardim',
-    metaTitle: '7/24 Mobil Lastik Yol Yardım & Stepne | 7/24 Oto Kurtarıcı',
+    metaTitle: 'Mobil Lastik Yol Yardım & Stepne | 7/24 Oto Kurtarıcı',
     metaDescription: 'Otoyolda patlak lastik, kaynamış bijon ve stepne değişimi için 7/24 mobil lastik yol yardım. Güvenli emniyet şeridi müdahalesi ve lastikçi sevki.',
     summary: 'Yolda lastik yarılması, stepne değişimi, kaynamış veya şifreli bijon sökümü ve tamir edilemeyen lastiklerde güvenli servis nakli için 7/24 mobil lastik desteği.',
     features: [
