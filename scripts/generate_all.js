@@ -187,7 +187,7 @@ function buildHome() {
     legalName: biz.legalEntity,
     url: `${biz.domain}/`,
     logo: `${biz.domain}/images/logo.svg`,
-    image: `${biz.domain}/images/hero-istanbul.webp`,
+    image: `${biz.domain}/images/vitrin-mclaren-taycan.webp`,
     telephone: biz.phoneHref,
     email: biz.email,
     priceRange: '₺₺',
@@ -253,7 +253,7 @@ function buildHome() {
     title: 'İstanbul Oto Çekici & 7/24 Yol Yardım | 7/24 Oto Kurtarıcı',
     description: 'İstanbul Anadolu ve Avrupa Yakası’nda 100 bölge ve tüm otoyollarda 7/24 profesyonel kayar kasa çekici. 10-15 dakikada intikal, telefonda sabit fiyat: 0543 604 45 99.',
     canonical: `${biz.domain}/`,
-    heroBase: 'hero-istanbul',
+    heroBase: 'vitrin-mclaren-taycan',
     schemaObj
   })}
 ${p.renderHeader('home')}
@@ -266,7 +266,7 @@ ${p.renderHeader('home')}
 
       <div class="hero-grid">
         <div class="showcase-card">
-          ${p.renderPicture('hero-istanbul', '7/24 Oto Kurtarıcı İstanbul kayar kasa çekici saha operasyonu', { eager: true })}
+          ${p.renderPicture('vitrin-mclaren-taycan', '7/24 Oto Kurtarıcı İstanbul lüks spor ve elektrikli araç taşıma operasyonu', { eager: true })}
         </div>
 
         <div class="hero-bento-panel">
@@ -376,7 +376,7 @@ ${p.renderHeader('home')}
       </div>
       <div class="why-split">
         <div class="why-visual">
-          <img src="/images/luks-tasima.webp" alt="7/24 Oto Kurtarıcı Hasarsız Araç Taşıma filosu" width="800" height="600" loading="lazy" decoding="async">
+          <img src="/images/vitrin-lamborghini-gwagon.webp" alt="7/24 Oto Kurtarıcı İstanbul profesyonel araç taşıma filosu" width="800" height="600" loading="lazy" decoding="async">
         </div>
         ${p.renderWhyUsGrid()}
       </div>
@@ -750,7 +750,7 @@ function buildRegionsIndex() {
     title: `İstanbul Hizmet Bölgeleri (${regions.length} Bölge) | 7/24 Oto Kurtarıcı`,
     description: `İstanbul Anadolu ve Avrupa Yakası’nda ${regions.length} ilçe, semt, sanayi sitesi, otoyol ve havalimanında 7/24 oto çekici ve kurtarma hizmet bölgelerimiz.`,
     canonical,
-    heroBase: 'saha-cadde',
+    heroBase: 'vitrin-porsche-cayenne',
     schemaObj: { '@context': 'https://schema.org', '@graph': [p.breadcrumbSchema(bcItems), p.faqSchema(regionIndexFaqs)] }
   })}
 ${p.renderHeader('regions')}
@@ -763,7 +763,7 @@ ${p.renderHeader('regions')}
       </div>
       <div class="hero-grid">
         <div class="showcase-card">
-          ${p.renderPicture('saha-cadde', 'İstanbul tüm ilçeler 7/24 çekici filosu', { eager: true })}
+          ${p.renderPicture('vitrin-porsche-cayenne', 'İstanbul tüm ilçeler 7/24 çekici filosu', { eager: true })}
         </div>
         <div class="hero-bento-panel">
           <div class="hero-telemetry">
@@ -869,7 +869,7 @@ function buildServicesPages() {
     title: '7/24 Oto Çekici ve Yol Yardım Hizmetleri | 7/24 Oto Kurtarıcı',
     description: 'İstanbul genelinde kayar kasa oto çekici, oto kurtarma, kapalı otopark çekici, ahtapot vinç, akü takviye, motosiklet ve ticari araç çekici hizmetlerimiz.',
     canonical: idxCanonical,
-    heroBase: 'luks-tasima',
+    heroBase: 'vitrin-bmw-7',
     schemaObj: { '@context': 'https://schema.org', '@graph': [p.breadcrumbSchema(idxBc), p.faqSchema(svcIndexFaqs)] }
   })}
 ${p.renderHeader('services')}
@@ -882,7 +882,7 @@ ${p.renderHeader('services')}
       </div>
       <div class="hero-grid">
         <div class="showcase-card">
-          ${p.renderPicture('luks-tasima', '7/24 Oto Kurtarıcı profesyonel araç taşıma hizmetleri', { eager: true })}
+          ${p.renderPicture('vitrin-bmw-7', '7/24 Oto Kurtarıcı profesyonel araç taşıma hizmetleri', { eager: true })}
         </div>
         <div class="hero-bento-panel">
           <div class="hero-telemetry">
@@ -1111,7 +1111,7 @@ function buildBlogPages() {
     title: 'Sürücü Rehberi & Oto Çekici Bilgi Merkezi | 7/24 Oto Kurtarıcı',
     description: 'İstanbul’da araç arızası, otomatik vites çekimi, kapalı otopark kurtarma, otoyol güvenliği, akü takviye ve oto çekici fiyatları hakkında kapsamlı sürücü rehberleri.',
     canonical: idxCanonical,
-    heroBase: 'saha-merkez',
+    heroBase: 'saha-bmw-gunbatimi',
     schemaObj: { '@context': 'https://schema.org', '@graph': [p.breadcrumbSchema(idxBc), p.faqSchema(blogIdxFaqs)] }
   })}
 ${p.renderHeader('blog')}
@@ -1124,7 +1124,7 @@ ${p.renderHeader('blog')}
       </div>
       <div class="hero-grid">
         <div class="showcase-card">
-          ${p.renderPicture('saha-merkez', '7/24 Oto Kurtarıcı sürücü rehberi', { eager: true })}
+          ${p.renderPicture('saha-bmw-gunbatimi', '7/24 Oto Kurtarıcı sürücü rehberi', { eager: true })}
         </div>
         <div class="hero-bento-panel">
           <div class="hero-telemetry">
@@ -1347,7 +1347,7 @@ function buildStaticPages() {
       title: 'Saha Operasyon Galerisi | 7/24 Oto Kurtarıcı İstanbul',
       description: '7/24 Oto Kurtarıcı kayar kasa, ahtapot vinç, kapalı otopark, motosiklet ve otoyol araç kurtarma operasyonlarından gerçek saha fotoğrafları.',
       canonical: `${biz.domain}/galeri.html`,
-      heroBase: 'ahtapot-cekici',
+      heroBase: 'saha-challenger-jeep',
       schemaObj: { '@context': 'https://schema.org', '@graph': [p.breadcrumbSchema(galBc), p.faqSchema(galFaqs)] }
     })}
 ${p.renderHeader('gallery')}
@@ -1360,7 +1360,7 @@ ${p.renderHeader('gallery')}
       </div>
       <div class="hero-grid">
         <div class="showcase-card">
-          ${p.renderPicture('ahtapot-cekici', '7/24 Oto Kurtarıcı ahtapot vinçli araç kurtarma', { eager: true })}
+          ${p.renderPicture('saha-challenger-jeep', '7/24 Oto Kurtarıcı ahtapot vinçli araç kurtarma', { eager: true })}
         </div>
         <div class="hero-bento-panel">
           <div class="hero-telemetry">
@@ -1450,7 +1450,7 @@ ${p.renderStickyActions('İstanbul')}`
       title: 'Hakkımızda & Kurumsal Filomuz | 7/24 Oto Kurtarıcı İstanbul',
       description: '7/24 Oto Kurtarıcı kurumsal geçmişi, İstanbul 100 bölge nöbetçi çekici filosu, Hasarsız Taşıma, sabit fiyat ilkesi ve modern kurtarıcı ekipman standartları.',
       canonical: `${biz.domain}/hakkimizda.html`,
-      heroBase: 'hero-istanbul',
+      heroBase: 'vitrin-mclaren-taycan',
       schemaObj: { '@context': 'https://schema.org', '@graph': [p.breadcrumbSchema(aboutBc), p.faqSchema(aboutFaqs)] }
     })}
 ${p.renderHeader('about')}
@@ -1478,7 +1478,7 @@ ${p.renderHeader('about')}
         <p>Sektördeki yıllara dayanan saha tecrübemizle yeni nesil elektrikli araçlardan düşük tamponlu spor otomobillere, kapalı AVM garajlarından otoyol emniyet şeritlerine kadar her senaryoya uygun teknik donanım yatırımı yapıyoruz. Bizim için her araç kendi aracımız kadar değerlidir.</p>
       </div>
       <div class="why-visual">
-        <img src="/images/luks-tasima.webp" alt="7/24 Oto Kurtarıcı profesyonel filo ve ekip" width="800" height="600" loading="lazy" decoding="async">
+        <img src="/images/vitrin-lamborghini-gwagon.webp" alt="7/24 Oto Kurtarıcı İstanbul profesyonel araç taşıma filosu" width="800" height="600" loading="lazy" decoding="async">
       </div>
     </div>
   </section>
@@ -1560,7 +1560,7 @@ ${p.renderStickyActions('İstanbul')}`
       title: 'İletişim & 7/24 Acil Çekici Hattı | 7/24 Oto Kurtarıcı',
       description: '7/24 Oto Kurtarıcı telefon (0543 604 45 99), WhatsApp canlı konum hattı, e-posta (info@724otokurtarici.com) ve İstanbul Ümraniye merkez konumu.',
       canonical: `${biz.domain}/iletisim.html`,
-      heroBase: 'saha-istasyon',
+      heroBase: 'saha-optimum-gece',
       schemaObj: { '@context': 'https://schema.org', '@graph': [p.breadcrumbSchema(contactBc), p.faqSchema(contactFaqs)] }
     })}
 ${p.renderHeader('contact')}
@@ -1573,7 +1573,7 @@ ${p.renderHeader('contact')}
       </div>
       <div class="hero-grid">
         <div class="showcase-card">
-          ${p.renderPicture('saha-istasyon', '7/24 Oto Kurtarıcı acil iletişim hattı', { eager: true })}
+          ${p.renderPicture('saha-optimum-gece', '7/24 Oto Kurtarıcı acil iletişim hattı', { eager: true })}
         </div>
         <div class="hero-bento-panel">
           <div class="hero-telemetry">
@@ -1664,7 +1664,7 @@ ${p.renderStickyActions('İstanbul')}`
       title: 'Gizlilik, Çerez ve KVKK Politikası | 7/24 Oto Kurtarıcı',
       description: '7/24 Oto Kurtarıcı (724otokurtarici.com) kişisel verilerin korunması (KVKK), gizlilik ve çerez politikası aydınlatma metni.',
       canonical: `${biz.domain}/gizlilik-politikasi.html`,
-      heroBase: 'hero-istanbul',
+      heroBase: 'vitrin-mclaren-taycan',
       schemaObj: { '@context': 'https://schema.org', '@graph': [p.breadcrumbSchema(privBc)] }
     })}
 ${p.renderHeader('')}

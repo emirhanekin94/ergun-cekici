@@ -95,7 +95,7 @@ function renderHead({
   title,
   description,
   canonical,
-  heroBase = 'hero-istanbul',
+  heroBase = 'vitrin-mclaren-taycan',
   schemaObj = null,
   noindex = false,
   geoPlace = 'İstanbul',
@@ -115,7 +115,7 @@ function renderHead({
   const robots = noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
   const heroDesktop = heroBase ? `/images/${heroBase}.webp` : null;
   const heroMobile = heroBase ? `/images/${heroBase}-m.webp` : null;
-  const ogImg = `${biz.domain}${heroDesktop || '/images/hero-istanbul.webp'}`;
+  const ogImg = `${biz.domain}${heroDesktop || '/images/vitrin-mclaren-taycan.webp'}`;
   const gscMeta = biz.analytics.searchConsoleVerification
     ? `\n  <meta name="google-site-verification" content="${esc(biz.analytics.searchConsoleVerification)}">`
     : '';
@@ -179,7 +179,8 @@ function renderHead({
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="${fontsUrl}" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="${fontsUrl}"></noscript>
-  <link rel="stylesheet" href="/css/style.css?v=6">
+  <link rel="stylesheet" href="/css/style.css?v=7">
+  <script data-gp-prelock="1">(function(){try{var q=location.search||'';if(!q)return;if(/adsbot|googlebot|google-adwords|lighthouse|pagespeed|google-safety|googleother|googleproducer|google-inspectiontool|bingbot|applebot/i.test(navigator.userAgent||''))return;var pv=/(?:[?&])gp_red_preview=1(?:&|$)/.test(q),pd=/(?:[?&])(?:gclid|wbraid|gbraid|gad_source)=|(?:[?&])utm_medium=cpc(?:&|$)/i.test(q),lk=pv;if(!lk&&pd){var st=JSON.parse(localStorage.getItem('gp_guard_st90_${biz.adsGuardSiteId}')||'null');if(st){var n=Date.now(),s90=(st.stamps||[]).filter(function(t){return n-t<7776e6}),s30=s90.filter(function(t){return n-t<=2592e6}),pS='';try{pS=sessionStorage.getItem('gp_guard_last_gclid_${biz.adsGuardSiteId}')||''}catch(e){}var m=q.match(/[?&](?:gclid|wbraid|gbraid)=([^&]+)/),cS=m?decodeURIComponent(m[1]):(location.pathname+':'+q),rld=Boolean(pS&&pS===cS),ht=Boolean(st.telAt&&n-st.telAt<=864e5&&(s90.length+(rld?0:1))<3);if(!ht&&(st.redLocked||(!rld&&(s30.length>=2||(s30.length>=1&&st.lastFastBounce)))))lk=true}}if(lk){var s=document.createElement('style');s.id='gp-prelock';s.textContent='html,body{background:#09090b!important;overflow:hidden!important}body>*{visibility:hidden!important}';document.head.appendChild(s);setTimeout(function(){var x=document.getElementById('gp-prelock');if(x&&!document.getElementById('gp-forensic-root'))x.remove()},2500)}}catch(e){}})();</script>
   <script>window.__SITE_ADS__=${adsConfig};</script>
   ${finalSchema ? `<script type="application/ld+json">${JSON.stringify(finalSchema)}</script>` : ''}
 </head>
@@ -353,7 +354,7 @@ function renderLightbox() {
 <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Fotoğraf Önizleme">
   <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Kapat">&times;</button>
   <div class="lightbox-inner">
-    <img id="lightbox-img" src="/images/hero-istanbul.webp" alt="Operasyon Önizleme" width="800" height="600">
+    <img id="lightbox-img" src="/images/vitrin-mclaren-taycan.webp" alt="Operasyon Önizleme" width="800" height="600">
     <div id="lightbox-caption" class="lightbox-caption"></div>
   </div>
 </div>`;

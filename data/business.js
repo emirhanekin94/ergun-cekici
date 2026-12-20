@@ -34,76 +34,76 @@ module.exports = {
   adsGuardSiteId: '724otokurtarici',
   gallery: [
     {
-      img: 'hero-istanbul',
-      title: 'Anadolu Yakası Kayar Kasa Operasyonu',
-      caption: 'Ümraniye ve Ataşehir hattında sıfır eğimli hidrolik kayar kasa ile hasarsız araç yükleme.',
-      category: 'Kayar Kasa'
+      img: 'vitrin-mclaren-taycan',
+      title: 'Süper Spor & Elektrikli Çiftli Taşıma',
+      caption: 'Düşük şasili spor ve elektrikli araçların sıfır eğimli özel platformla güvenli çiftli nakli.',
+      category: 'Lüks & Spor'
     },
     {
-      img: 'otoyol-cekici',
-      title: 'TEM Otoyolu Acil Müdahale',
-      caption: 'TEM ve bağlantı yollarında reflektör güvenlik şeridiyle hızlı otoyol çekici intikali.',
-      category: 'Otoyol'
-    },
-    {
-      img: 'luks-tasima',
-      title: 'Lüks & Düşük Şasi Araç Taşıma',
-      caption: 'Düşük tamponlu sedan ve spor otomobiller için uzatma rampalı güvenli yükleme.',
+      img: 'vitrin-lamborghini-gwagon',
+      title: 'Egzotik Spor & SUV Kurtarma',
+      caption: 'İstanbul genelinde yüksek değerli spor otomobil ve büyük SUV araçlar için özenli yükleme.',
       category: 'Lüks Araç'
     },
     {
-      img: 'kapali-otopark',
-      title: 'Alçak Tavan Kapalı Otopark Çekimi',
-      caption: 'AVM ve rezidans garajlarının 2.00 metre altındaki katlarından özel alçak kabinli çekim.',
-      category: 'Kapalı Otopark'
+      img: 'saha-ferrari-bulut',
+      title: 'Düşük Tamponlu Spor Araç Çekimi',
+      caption: 'Uzatma rampaları ve tekerlekten bağlama kayışlarıyla tampon sürtmesi olmadan platforma alım.',
+      category: 'Spor Araç'
     },
     {
-      img: 'ahtapot-cekici',
-      title: 'Ahtapot Vinçli Araç Kurtarma',
-      caption: 'Tekerleği kilitli veya direksiyonu dönmeyen araçların 4 noktadan askılı ahtapot kurtarması.',
-      category: 'Ahtapot Vinç'
+      img: 'vitrin-porsche-cayenne',
+      title: 'İstanbul Plaza SUV Operasyonu',
+      caption: 'İş merkezleri ve cadde bağlantılarında modern SUV modellerin hızlı kayar kasa sevki.',
+      category: 'SUV'
     },
     {
-      img: 'kazali-kurtarma',
-      title: 'Kaza Sonrası Güvenli Kurtarma',
-      caption: 'Hasarlı ve yürüyemez durumdaki araçların sıfır hasar protokolüyle yetkili servise nakli.',
-      category: 'Oto Kurtarma'
+      img: 'saha-challenger-jeep',
+      title: 'Gece Çiftli Özel Araç Taşıma',
+      caption: 'Gece vardiyasında spor coupe ve arazi araçları için 7/24 kesintisiz kurtarma operasyonu.',
+      category: 'Gece Sevk'
     },
     {
-      img: 'ticari-cekici',
-      title: 'Panelvan & Hafif Ticari Çekici',
-      caption: 'Uzun şasi platformumuzla minibüs, kamyonet ve filo ticari araçların emniyetli nakli.',
+      img: 'vitrin-karavan-gece',
+      title: 'Gece Karavan & Kamp Aracı Nakli',
+      caption: 'Uzun şasi ve yüksek gövdeli karavan modellerinin güvenli platformla taşınması.',
+      category: 'Karavan'
+    },
+    {
+      img: 'vitrin-sprinter-siyah',
+      title: 'Uzun Şasi Ticari Panelvan Taşıma',
+      caption: 'Yüksek tavanlı minibüs ve ticari panelvanların takviyeli kayar kasa ile nakli.',
       category: 'Ticari Araç'
     },
     {
-      img: 'motosiklet-cekici',
-      title: 'Aparatlı Motosiklet Taşıma',
-      caption: 'Ön teker kızağı ve yumuşak gerdirme kayışlarıyla devrilme riski sıfır motosiklet nakli.',
-      category: 'Motosiklet'
+      img: 'saha-tekne-orman',
+      title: 'Tekne & Özel Yük Taşıma',
+      caption: 'Sahil ve orman yolu güzergâhlarından tekne ve özel ekipmanların platformla transferi.',
+      category: 'Özel Yük'
     },
     {
-      img: 'aku-takviye',
-      title: 'Dijital Korumalı Akü Takviye',
-      caption: 'Start-stop ve yeni nesil beyinli araçlarda akım korumalı 12V/24V yerinde akü desteği.',
-      category: 'Akü Takviye'
+      img: 'saha-range-sis',
+      title: 'Sisli Otoyol Acil Kurtarma',
+      caption: 'Zorlu hava ve düşük görüş koşullarında yüksek görünürlüklü uyarı ışıklarıyla otoyol müdahalesi.',
+      category: 'Otoyol'
     },
     {
-      img: 'lastik-yol-yardim',
-      title: 'Yerinde Mobil Lastik Değişimi',
-      caption: 'Patlak lastik ve bijon sıkışması durumlarında stepne montajı veya lastikçiye sevk.',
-      category: 'Lastik Yardım'
+      img: 'vitrin-ram-pickup',
+      title: '4x4 Büyük Pickup Gece Taşıma',
+      caption: 'Geniş lastikli ve yüksek gövdeli arazi araçlarının dengeli sabitleme ile çekilmesi.',
+      category: '4x4 Pickup'
     },
     {
-      img: 'saha-suv',
-      title: '4x4 & Elektrikli SUV Taşıma',
-      caption: 'Ağır bataryalı elektrikli ve 4 çeker SUV modellerin çekiş sistemine zarar vermeden yüklenmesi.',
-      category: 'SUV / EV'
+      img: 'saha-tunel-gece',
+      title: 'Gece Tünel & Alt Geçit Kurtarma',
+      caption: 'Gece arızalarında güçlü ikaz aydınlatmalarıyla çevre güvenliği alınarak hızlı yükleme.',
+      category: 'Gece Kurtarma'
     },
     {
-      img: 'sehirlerarasi',
-      title: 'İstanbul Çıkışlı Şehirlerarası Taşıma',
-      caption: 'İstanbul genelinden Türkiye’nin tüm illerine taşıma güvenli ve sözleşmeli oto nakliye.',
-      category: 'Şehirlerarası'
+      img: 'saha-kar-kis',
+      title: 'Kış & Karlı Hava Çekici Desteği',
+      caption: 'Karlı ve kaygan zeminlerde yolda kalan binek araçların güvenle platforma alınması.',
+      category: 'Kış Operasyonu'
     }
   ],
   testimonials: [

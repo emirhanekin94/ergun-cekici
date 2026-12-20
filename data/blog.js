@@ -4,7 +4,7 @@ module.exports = [
   {
     slug: 'istanbul-anadolu-yakasi-en-yakin-oto-cekici-rehberi',
     title: 'İstanbul Anadolu Yakası En Yakın Oto Çekici Nasıl Çağrılır?',
-    img: 'saha-cadde',
+    img: 'saha-optimum-gece',
     date: '2026-12-18',
     readTime: '6 dk okuma',
     category: 'Sürücü Rehberi',
@@ -102,7 +102,7 @@ module.exports = [
   {
     slug: 'otomatik-vitesli-ve-elektrikli-araclar-nasil-cekilir',
     title: 'Otomatik Vitesli ve Elektrikli Araçlar Hasarsız Nasıl Çekilir?',
-    img: 'luks-tasima',
+    img: 'vitrin-bmw-7',
     date: '2026-12-18',
     readTime: '7 dk okuma',
     category: 'Teknik Bilgi',
@@ -200,7 +200,7 @@ module.exports = [
   {
     slug: 'kapali-otoparkta-ariza-yapan-arac-nasil-cikarilir',
     title: 'Kapalı Otoparkta Arıza Yapan Araç Nasıl Çıkarılır?',
-    img: 'kapali-otopark',
+    img: 'vitrin-panelvan-garaj',
     date: '2026-12-18',
     readTime: '6 dk okuma',
     category: 'Sürücü Rehberi',
@@ -298,7 +298,7 @@ module.exports = [
   {
     slug: 'istanbul-oto-cekici-fiyatlari-nasil-hesaplanir',
     title: 'İstanbul Oto Çekici Fiyatları Nasıl Hesaplanır? Şeffaf Ücret Rehberi',
-    img: 'saha-merkez',
+    img: 'vitrin-bentley',
     date: '2026-12-18',
     readTime: '7 dk okuma',
     category: 'Fiyatlandırma',
@@ -396,7 +396,7 @@ module.exports = [
   {
     slug: 'otoyolda-arac-arizalandiginda-guvenlik-adimlari',
     title: 'TEM, E-5 ve Kuzey Marmara Otoyolunda Araç Arızalandığında Ne Yapılmalı?',
-    img: 'otoyol-cekici',
+    img: 'saha-bmw-gunbatimi',
     date: '2026-12-18',
     readTime: '8 dk okuma',
     category: 'Otoyol Güvenliği',
