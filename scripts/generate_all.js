@@ -130,7 +130,7 @@ function buildUniqueRegionTable(r, idx) {
   ];
 
   const rows = rowsByVariant[v];
-  return `<div class="table-wrap" aria-label="${p.esc(r.name)} Taşınan Araç Tipleri">
+  return `<div class="table-wrap" role="region" aria-label="${p.esc(r.name)} Taşınan Araç Tipleri">
     <table class="data-table">
       <thead>
         <tr>
@@ -408,7 +408,7 @@ ${p.renderHeader('home')}
         ${biz.testimonials
           .map(
             t => `<div class="review-card">
-          <div class="review-stars" aria-label="5 üzerinden 5 yıldız">${p.ICONS.star}${p.ICONS.star}${p.ICONS.star}${p.ICONS.star}${p.ICONS.star}</div>
+          <div class="review-stars" role="img" aria-label="5 üzerinden 5 yıldız">${p.ICONS.star}${p.ICONS.star}${p.ICONS.star}${p.ICONS.star}${p.ICONS.star}</div>
           <p class="review-text">${p.esc(t.text)}</p>
           <div class="review-author">
             <strong>${p.esc(t.name)}</strong>

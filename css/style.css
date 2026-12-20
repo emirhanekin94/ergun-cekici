@@ -18,8 +18,8 @@
   --muted: #666A73;
   --ink-inv: #FFFFFF;
   --muted-inv: #9CA1AD;
-  --accent: #E53E1B;
-  --accent-hover: #C93112;
+  --accent: #C93112;
+  --accent-hover: #A6250B;
   --accent-soft: #FEF2EF;
   --green: #16A34A;
   --green-hover: #15803D;
@@ -909,7 +909,7 @@ p:last-child {
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: var(--accent);
+  color: #B82D11;
 }
 
 .section-carbon .section-kicker {
@@ -1598,7 +1598,7 @@ p:last-child {
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: var(--accent);
+  color: #B82D11;
   margin-bottom: 8px;
 }
 
@@ -2258,9 +2258,9 @@ p:last-child {
 
 /* Primary CTA: High-Contrast Vibrant Vermilion Pill with Specular Sheen */
 .sticky-btn-call {
-  background: linear-gradient(135deg, #FF512F 0%, #E53E1B 55%, #C92A0D 100%);
+  background: linear-gradient(135deg, #D93818 0%, #C22F10 55%, #A6250B 100%);
   color: #FFFFFF;
-  box-shadow: 0 8px 24px rgba(229, 62, 27, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.38);
+  box-shadow: 0 8px 24px rgba(194, 47, 16, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.38);
 }
 
 .sticky-ico-call {
@@ -2268,11 +2268,11 @@ p:last-child {
   color: #FFFFFF;
 }
 
-/* Secondary CTA: High-Contrast Emerald Pill */
+/* Secondary CTA: High-Contrast Emerald Pill (WCAG AA >= 5.0:1) */
 .sticky-btn-wa {
-  background: linear-gradient(135deg, #25D366 0%, #16A34A 100%);
+  background: linear-gradient(135deg, #15803D 0%, #166534 100%);
   color: #FFFFFF;
-  box-shadow: 0 8px 20px rgba(22, 163, 74, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.32);
+  box-shadow: 0 8px 20px rgba(21, 128, 61, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.32);
 }
 
 .sticky-ico-wa {
