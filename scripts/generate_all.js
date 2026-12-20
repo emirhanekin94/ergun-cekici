@@ -54,7 +54,7 @@ function buildUniqueRegionSteps(r, idx) {
       { t: 'Kesintisiz Teslim Süreci', d: 'Varış adresinde araç güvenli alana park edilir, telefonda anlaşılan tutar dışında ek bedel alınmaz.' }
     ],
     [
-      { t: `${r.name} Acil Hat Görüşmesi`, d: `0543 604 45 99 üzerinden aracınızın ${a2} civarındaki konumu ve gideceği mesafe netleşir.` },
+      { t: `${r.name} Acil Hat Görüşmesi`, d: `0507 486 78 95 üzerinden aracınızın ${a2} civarındaki konumu ve gideceği mesafe netleşir.` },
       { t: 'Bölgesel Filo Yönlendirmesi', d: `${r.side} Yakası nöbetçi aracımız ${a1} bağlantısını kullanarak ${r.eta} içinde intikal eder.` },
       { t: 'Dört Nokta Teker Kilidi', d: 'Yükleme esnasında gövde ve kaportaya temas etmeden yalnızca lastik sırtından bağlama yapılır.' },
       { t: 'Servis Kapısında Teslim', d: 'Aracınız seçtiğiniz bakım merkezine teslim edilip ödeme işlemi kart veya havale ile kapatılır.' }
@@ -251,7 +251,7 @@ function buildHome() {
 
   const html = `${p.renderHead({
     title: 'İstanbul Oto Çekici & Yol Yardım | 7/24 Oto Kurtarıcı',
-    description: 'İstanbul Anadolu ve Avrupa Yakası’nda 100 bölge ve tüm otoyollarda 7/24 profesyonel kayar kasa çekici. 10-15 dakikada intikal, telefonda sabit fiyat: 0543 604 45 99.',
+    description: 'İstanbul Anadolu ve Avrupa Yakası’nda 100 bölge ve tüm otoyollarda 7/24 profesyonel kayar kasa çekici. 10-15 dakikada intikal, telefonda sabit fiyat: 0507 486 78 95.',
     canonical: `${biz.domain}/`,
     heroBase: 'vitrin-mclaren-taycan',
     schemaObj
@@ -1556,14 +1556,14 @@ ${p.renderStickyActions('İstanbul')}`
   // --- İLETİŞİM (iletisim.html) ---
   const contactBc = [{ label: 'Ana Sayfa', href: '/' }, { label: 'İletişim' }];
   const contactFaqs = [
-    { q: 'Telefon hattınız gece de aktif mi?', a: 'Evet, 0543 604 45 99 numaralı acil hattımız haftanın 7 günü, 24 saat canlı operatör tarafından yanıtlanır.' },
+    { q: 'Telefon hattınız gece de aktif mi?', a: 'Evet, 0507 486 78 95 numaralı acil hattımız haftanın 7 günü, 24 saat canlı operatör tarafından yanıtlanır.' },
     { q: 'WhatsApp üzerinden konum gönderdiğimde ne kadar sürede dönüş yapılır?', a: 'Konumunuz düştüğü anda en yakın nöbetçi çekicinin varış dakikası ve sabit fiyat bilgisi dakikalar içinde size iletilir.' }
   ];
   writeOut(
     'iletisim.html',
     `${p.renderHead({
       title: 'İletişim & Acil Çekici Hattı | 7/24 Oto Kurtarıcı',
-      description: '7/24 Oto Kurtarıcı telefon (0543 604 45 99), WhatsApp canlı konum hattı, e-posta (info@724otokurtarici.com) ve İstanbul Ümraniye merkez konumu.',
+      description: '7/24 Oto Kurtarıcı telefon (0507 486 78 95), WhatsApp canlı konum hattı, e-posta (info@724otokurtarici.com) ve İstanbul Ümraniye merkez konumu.',
       canonical: `${biz.domain}/iletisim.html`,
       heroBase: 'saha-optimum-gece',
       schemaObj: { '@context': 'https://schema.org', '@graph': [p.breadcrumbSchema(contactBc), p.faqSchema(contactFaqs)] }
@@ -1711,7 +1711,7 @@ ${p.renderStickyActions('İstanbul')}`
     '404.html',
     `${p.renderHead({
       title: 'Sayfa Bulunamadı | 7/24 Oto Kurtarıcı',
-      description: 'Aradığınız sayfa bulunamadı. İstanbul 7/24 acil oto çekici için 0543 604 45 99 numarasından hemen ulaşabilirsiniz.',
+      description: 'Aradığınız sayfa bulunamadı. İstanbul 7/24 acil oto çekici için 0507 486 78 95 numarasından hemen ulaşabilirsiniz.',
       canonical: null,
       heroBase: null,
       noindex: true

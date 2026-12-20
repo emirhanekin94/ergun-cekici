@@ -6,9 +6,9 @@ module.exports = {
   legalEntity: '7/24 Oto Kurtarıcı',
   tagline: 'İstanbul 7/24 Profesyonel Oto Çekici & Kurtarma',
   domain: 'https://724otokurtarici.com',
-  phoneDisplay: '0543 604 45 99',
-  phoneHref: '+905436044599',
-  whatsappNumber: '905436044599',
+  phoneDisplay: '0507 486 78 95',
+  phoneHref: '+905074867895',
+  whatsappNumber: '905074867895',
   email: 'info@724otokurtarici.com',
   themeId: 'editorial-2026',
   address: {

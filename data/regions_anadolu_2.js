@@ -13,7 +13,7 @@ module.exports = [
     fieldPhoto: 'vitrin-panelvan-mavi',
     fieldCaption: 'Pendik sahil şeridi ve çarşı hattında kayar kasa platform üzerine hasarsız binek araç yüklemesi.',
     metaTitle: 'Pendik Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Pendik merkez, sahil yolu, İDO iskelesi ve E-5 hattında 10-15 dakikada Profesyonel Oto Çekici. Sabit fiyat teyidi için 0543 604 45 99 numarasını arayın.',
+    metaDescription: 'Pendik merkez, sahil yolu, İDO iskelesi ve E-5 hattında 10-15 dakikada Profesyonel Oto Çekici. Sabit fiyat teyidi için 0507 486 78 95 numarasını arayın.',
     shortDesc: 'Pendik sahil, YHT garı ve merkez sokaklarında 7/24 kayar kasa ve aparatlı oto kurtarma.',
     arteries: [
       'Pendik Sahil Yolu (Ankara Caddesi)',
@@ -47,7 +47,7 @@ module.exports = [
       {
         h2: 'Pendik’te Şeffaf Fiyatlandırma ve 7/24 Ulaşılabilirlik',
         paragraphs: [
-          'Gece yarısı Pendik Devlet Hastanesi çevresinde ya da sabahın ilk ışıklarında Pendik Köprüsü altında yolda kaldığınızda en büyük kaygı sürpriz ek ücretlerle karşılaşmaktır. 0543 604 45 99 hattımızı aradığınızda bulunduğunuz konumu, aracınızın modelini ve arıza türünü sorarak mesafe bazlı kesin rakamı yola çıkmadan bildiriyoruz. Kilitli direksiyon, patlak tekerlek veya yeraltı otoparkı gibi özel ekipman gerektiren koşulları telefonda baştan konuşup onayınızı aldıktan sonra harekete geçiyoruz.',
+          'Gece yarısı Pendik Devlet Hastanesi çevresinde ya da sabahın ilk ışıklarında Pendik Köprüsü altında yolda kaldığınızda en büyük kaygı sürpriz ek ücretlerle karşılaşmaktır. 0507 486 78 95 hattımızı aradığınızda bulunduğunuz konumu, aracınızın modelini ve arıza türünü sorarak mesafe bazlı kesin rakamı yola çıkmadan bildiriyoruz. Kilitli direksiyon, patlak tekerlek veya yeraltı otoparkı gibi özel ekipman gerektiren koşulları telefonda baştan konuşup onayınızı aldıktan sonra harekete geçiyoruz.',
           'Kredi kartı için mobil POS cihazımız ve kurumsal filo araçlarına yönelik e-fatura düzenleme olanağımız tüm vardiyalarda hazırdır. Taşıma sürecinin tamamı poliçe güvencesiyle ilerler; böylece ister şehir içi kısa mesafede ister Kocaeli veya çevre illere uzanan nakillerde aracınız ilk andan son ana kadar güvence altında taşınır.'
         ]
       }
@@ -67,7 +67,7 @@ module.exports = [
       },
       {
         q: 'Pendik’ten Bostancı veya Kartal Oto Sanayi’ye sabit fiyat alabilir miyim?',
-        a: '0543 604 45 99 üzerinden konum ve teslim noktasını ilettiğinizde yükleme öncesi net ücreti teyit ediyoruz; yol yoğunluğu nedeniyle sonradan fiyat artışı yapılmaz.'
+        a: '0507 486 78 95 üzerinden konum ve teslim noktasını ilettiğinizde yükleme öncesi net ücreti teyit ediyoruz; yol yoğunluğu nedeniyle sonradan fiyat artışı yapılmaz.'
       },
       {
         q: 'Gece saatlerinde Pendik sahil yolunda sadece akü takviye hizmeti veriyor musunuz?',
@@ -88,7 +88,7 @@ module.exports = [
     fieldPhoto: 'saha-passat-gece',
     fieldCaption: 'Kaynarca E-5 yanyol geçişinde arıza yapan sedan otomobilin güvenlik şeridi alınarak çekiciye yüklenmesi.',
     metaTitle: 'Kaynarca Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Kaynarca E-5 yanyol, Pendorya ve Neomarin AVM ile Marmara Hastanesi çevresinde 7/24 oto çekici. Hızlı destek ve net fiyat için 0543 604 45 99.',
+    metaDescription: 'Kaynarca E-5 yanyol, Pendorya ve Neomarin AVM ile Marmara Hastanesi çevresinde 7/24 oto çekici. Hızlı destek ve net fiyat için 0507 486 78 95.',
     shortDesc: 'Kaynarca E-5 kavşağı, AVM otoparkları ve Marmara Hastanesi çevresinde hızlı oto çekici.',
     arteries: [
       'E-5 Kaynarca Kavşağı & Yanyol',
@@ -123,7 +123,7 @@ module.exports = [
         h2: 'Kaynarca’dan Tüm Anadolu Yakası Servislerine Kesintisiz Nakil',
         paragraphs: [
           'Kaynarca bölgesinden gelen taleplerin önemli bir bölümü E-5 hattındaki yetkili markaların plazalarına veya Tuzla, Pendik ve Kartal sanayi sitelerine yöneliktir. Yalnızca arıza anında değil, muayene öncesi çalışmayan araçların taşınmasında ya da ikinci el alım-satım sonrası ekspertiz merkezine araç ulaştırılmasında da planlı randevuyla hizmet veriyoruz. Garanti Teknoloji Kampüsü çevresindeki kurumsal şirket araçları için faturalı ve Hasarsız Taşıma belgelerini aynı gün düzenliyoruz.',
-          'Ücretlendirme politikamızda gizli kalem yoktur; 0543 604 45 99 numarasını arayıp WhatsApp üzerinden konum paylaştığınızda kilometre ve kullanılacak donanıma göre tek seferde net fiyat verilir. Ödemenizi işlem sonunda nakit, havale veya araç içi POS cihazıyla kolayca yapabilirsiniz.'
+          'Ücretlendirme politikamızda gizli kalem yoktur; 0507 486 78 95 numarasını arayıp WhatsApp üzerinden konum paylaştığınızda kilometre ve kullanılacak donanıma göre tek seferde net fiyat verilir. Ödemenizi işlem sonunda nakit, havale veya araç içi POS cihazıyla kolayca yapabilirsiniz.'
         ]
       }
     ],
@@ -163,7 +163,7 @@ module.exports = [
     fieldPhoto: 'saha-bmw-gunbatimi',
     fieldCaption: 'Güzelyalı sahil aksında gün batımı saatlerinde alçak şasili sedan aracın platforma emniyetli alınışı.',
     metaTitle: 'Güzelyalı Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Güzelyalı sahil, Marmaray istasyonu, Alparslan Caddesi ve E-5 köprüsünde 7/24 oto çekici. güvenli ve sabit fiyatlı nakil için 0543 604 45 99.',
+    metaDescription: 'Güzelyalı sahil, Marmaray istasyonu, Alparslan Caddesi ve E-5 köprüsünde 7/24 oto çekici. güvenli ve sabit fiyatlı nakil için 0507 486 78 95.',
     shortDesc: 'Güzelyalı sahil yolu, Marmaray çevresi ve E-5 köprüsünde Profesyonel Oto Çekici desteği.',
     arteries: [
       'Güzelyalı Köprüsü & E-5 Bağlantısı',
@@ -198,7 +198,7 @@ module.exports = [
         h2: 'Güzelyalı’dan Sanayi Sitelerine ve Çevre İlçelere Hızlı Sevk',
         paragraphs: [
           'Güzelyalı Köprüsü üzerinden D-100 Karayolu’na çıkmak yalnızca birkaç dakika sürdüğü için aracınızı Tuzla Oto Sanayi, İçmeler tersane servisleri, Pendik sanayi veya Kartal yetkili plazalarına seri biçimde nakledebiliyoruz. Gece saatlerinde açık tamirci bulunmayan durumlarda aracınızı güvenli adresinize bırakıp ertesi sabah randevulu şekilde servise taşıma seçeneğimiz de mevcuttur.',
-          'Tüm süreç boyunca şeffaf iletişim kuruyoruz: 0543 604 45 99 telefonumuzdan bize ulaştığınızda aracın konumuna göre net taşıma bedelini söylüyor, işlem esnasında sürpriz ek kalem çıkarmıyoruz. Yükleme öncesi ve teslim sonrası görsel bilgilendirme yaparak aracınızın güvende olduğundan emin olmanızı sağlıyoruz.'
+          'Tüm süreç boyunca şeffaf iletişim kuruyoruz: 0507 486 78 95 telefonumuzdan bize ulaştığınızda aracın konumuna göre net taşıma bedelini söylüyor, işlem esnasında sürpriz ek kalem çıkarmıyoruz. Yükleme öncesi ve teslim sonrası görsel bilgilendirme yaparak aracınızın güvende olduğundan emin olmanızı sağlıyoruz.'
         ]
       }
     ],
@@ -217,7 +217,7 @@ module.exports = [
       },
       {
         q: 'Güzelyalı’dan Tuzla veya Pendik Oto Sanayi’ye çekim ücretini nasıl öğrenebilirim?',
-        a: '0543 604 45 99 numarasını arayıp alınacak ve bırakılacak noktayı paylaşmanız yeterlidir; ekip yola çıkmadan kesin fiyatı onayınıza sunuyoruz.'
+        a: '0507 486 78 95 numarasını arayıp alınacak ve bırakılacak noktayı paylaşmanız yeterlidir; ekip yola çıkmadan kesin fiyatı onayınıza sunuyoruz.'
       },
       {
         q: 'Hafta sonu geç saatlerde Güzelyalı sahil şeridinde hizmet veriyor musunuz?',
@@ -238,7 +238,7 @@ module.exports = [
     fieldPhoto: 'vitrin-panelvan-mavi',
     fieldCaption: 'Esenyalı mahalle içi dar sokakta park halindeki araca dijital korumalı yerinde akü desteği ve kurtarma hazırlığı.',
     metaTitle: 'Esenyalı Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Esenyalı Dörtyol, Ahmet Yesevi, Fatih ve Orhangazi mahallelerinde 7/24 ahtapot vinçli ve kayar kasalı oto çekici. Anında ulaşım: 0543 604 45 99.',
+    metaDescription: 'Esenyalı Dörtyol, Ahmet Yesevi, Fatih ve Orhangazi mahallelerinde 7/24 ahtapot vinçli ve kayar kasalı oto çekici. Anında ulaşım: 0507 486 78 95.',
     shortDesc: 'Esenyalı, Ahmet Yesevi ve Fatih mahallelerinde dar sokaklara uyumlu 7/24 oto kurtarıcı.',
     arteries: [
       'Esenyalı Dörtyol Kavşağı',
@@ -274,7 +274,7 @@ module.exports = [
         h2: 'E-5, Tuzla ve Kurtköy Sanayi Hatlarına Hızlı Yönlendirme',
         paragraphs: [
           'Esenyalı’nın stratejik konumu sayesinde hem güneyde E-5 Güzelyalı-İçmeler bağlantısına hem de kuzeyde Kurtköy ve Orhanlı sanayi bölgelerine kısa sürede çıkış yapılabilir. Aracınızı Tuzla Oto Sanayi, Pendik tamir atölyeleri veya marka yetkili servislerine taşırken tüm yol boyunca Hasarsız Taşıma kapsamı geçerlidir.',
-          '7/24 Oto Kurtarıcı olarak mahalle içi kısa mesafe çekimlerde de uzun yol nakillerinde de standart kalite ve net fiyat kuralından taviz vermiyoruz. 0543 604 45 99 hattımızdan aradığınız anda sabit fiyatınızı öğrenip çekicinin canlı varış dakikasını takip edebilirsiniz.'
+          '7/24 Oto Kurtarıcı olarak mahalle içi kısa mesafe çekimlerde de uzun yol nakillerinde de standart kalite ve net fiyat kuralından taviz vermiyoruz. 0507 486 78 95 hattımızdan aradığınız anda sabit fiyatınızı öğrenip çekicinin canlı varış dakikasını takip edebilirsiniz.'
         ]
       }
     ],
@@ -314,7 +314,7 @@ module.exports = [
     fieldPhoto: 'vitrin-karavan-gece',
     fieldCaption: 'Kurtköy ve Sabiha Gökçen bağlantı aksında 4x4 SUV modelinin profesyonel kayar kasaya dengeli yüklenmesi.',
     metaTitle: 'Kurtköy Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Kurtköy, Yenişehir, Viaport, Teknopark ve Sabiha Gökçen bağlantı yolunda 7/24 oto çekici. SUV, filo ve otopark kurtarma için 0543 604 45 99.',
+    metaDescription: 'Kurtköy, Yenişehir, Viaport, Teknopark ve Sabiha Gökçen bağlantı yolunda 7/24 oto çekici. SUV, filo ve otopark kurtarma için 0507 486 78 95.',
     shortDesc: 'Kurtköy, Yenişehir, Viaport ve Sabiha Gökçen hattında 7/24 hızlı oto çekici ve yol yardım.',
     arteries: [
       'Sabiha Gökçen Havalimanı Bağlantı Yolu',
@@ -349,7 +349,7 @@ module.exports = [
       {
         h2: 'Kurtköy’den Sanayi ve Yetkili Servislere Sabit Ücretli Taşıma',
         paragraphs: [
-          'Kurtköy’den Şeyhli, Pendik, Tuzla Orhanlı OSB veya Kartal-Maltepe yetkili servislerine uzanan rotalarda mesafe şeffaflığı temel ilkemizdir. 0543 604 45 99 hattımızı aradığınızda ister gece uçuşundan dönmüş olun ister sabah mesai yolunda yolda kalmış olun, telefonunuz doğrudan saha koordinasyonuna bağlanır.',
+          'Kurtköy’den Şeyhli, Pendik, Tuzla Orhanlı OSB veya Kartal-Maltepe yetkili servislerine uzanan rotalarda mesafe şeffaflığı temel ilkemizdir. 0507 486 78 95 hattımızı aradığınızda ister gece uçuşundan dönmüş olun ister sabah mesai yolunda yolda kalmış olun, telefonunuz doğrudan saha koordinasyonuna bağlanır.',
           'Arıza tipini, aracın şanzıman yapısını ve gidilecek adresi teyit ettikten sonra değişmeyen net fiyatımızı sunarız. Onayınızla birlikte en yakın Kurtköy aracımız yola çıkar ve tüm nakil süreci taşıma sigortası güvencesiyle tamamlanır.'
         ]
       }
@@ -390,7 +390,7 @@ module.exports = [
     fieldPhoto: 'saha-tekne-orman',
     fieldCaption: 'Tuzla Marina ve sahil hattında gece vardiyasında alçak şasili lüks otomobilin hasarsız yüklenmesi.',
     metaTitle: 'Tuzla Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Tuzla merkez, Viaport Marina, Postane, Mercan ve Tersaneler bölgesinde 7/24 Profesyonel Oto Çekici. Sabit fiyat ve hızlı intikal için 0543 604 45 99.',
+    metaDescription: 'Tuzla merkez, Viaport Marina, Postane, Mercan ve Tersaneler bölgesinde 7/24 Profesyonel Oto Çekici. Sabit fiyat ve hızlı intikal için 0507 486 78 95.',
     shortDesc: 'Tuzla sahil, Viaport Marina, Postane ve Tersaneler çevresinde 7/24 Profesyonel Oto Çekici.',
     arteries: [
       'Tuzla Viaport Marina & Sahil Şeridi',
@@ -426,7 +426,7 @@ module.exports = [
         h2: 'Tuzla Çıkışlı Şehirlerarası Taşıma ve Şeffaf Fiyat Anlayışı',
         paragraphs: [
           'Tuzla’nın Kocaeli sınırındaki konumu nedeniyle şehirlerarası oto taşıma talepleri de yoğundur. Çalışmayan klasik aracınız, yeni satın aldığınız ikinci el otomobiliniz ya da tatil dönüşü arıza yapan aile aracınız için Tuzla çıkışlı Bursa, İzmir, Ankara, Sakarya ve tüm Türkiye illerine taşıma güvenli ve sözleşmeli nakliye organize ediyoruz.',
-          '7/24 Oto Kurtarıcı’yı 0543 604 45 99 üzerinden aradığınızda ilk adım her zaman net fiyat teyididir. Gece tarifesi sürprizi veya son dakika ek ücret talebi olmadan, kabul ettiğiniz sabit bedel üzerinden profesyonel ve güler yüzlü bir kurtarma deneyimi sunuyoruz.'
+          '7/24 Oto Kurtarıcı’yı 0507 486 78 95 üzerinden aradığınızda ilk adım her zaman net fiyat teyididir. Gece tarifesi sürprizi veya son dakika ek ücret talebi olmadan, kabul ettiğiniz sabit bedel üzerinden profesyonel ve güler yüzlü bir kurtarma deneyimi sunuyoruz.'
         ]
       }
     ],
@@ -466,7 +466,7 @@ module.exports = [
     fieldPhoto: 'saha-panelvan-mavi',
     fieldCaption: 'İçmeler E-5 bağlantı hattında lastik arızası yaşayan ticari aracın güvenli şeritte yol yardım müdahalesi.',
     metaTitle: 'İçmeler & Aydıntepe Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'İçmeler köprüsü, Aydıntepe, Tuzla Devlet Hastanesi ve Tersane yolunda 7/24 oto çekici ve ticari kurtarma. Hızlı servis için 0543 604 45 99.',
+    metaDescription: 'İçmeler köprüsü, Aydıntepe, Tuzla Devlet Hastanesi ve Tersane yolunda 7/24 oto çekici ve ticari kurtarma. Hızlı servis için 0507 486 78 95.',
     shortDesc: 'İçmeler, Aydıntepe, Tuzla Devlet Hastanesi ve E-5 hattında 7/24 binek ve ticari çekici.',
     arteries: [
       'İçmeler Köprüsü (D-100 Karayolu)',
@@ -501,7 +501,7 @@ module.exports = [
       {
         h2: 'Hızlı Fiyat Teyidi ve Hasarsız Sanayi Teslimatı',
         paragraphs: [
-          'İçmeler ve Aydıntepe içinde kısa mesafeli sanayi çekimlerinde sürücüler haklı olarak makul ve önceden belli bir ücret talep eder. 0543 604 45 99 hattımızı aradığınızda bulunduğunuz kavşağı ve gideceğiniz tamirhaneyi paylaşırsınız; saha ekibimiz yola çıkmadan kesin rakamı iletir.',
+          'İçmeler ve Aydıntepe içinde kısa mesafeli sanayi çekimlerinde sürücüler haklı olarak makul ve önceden belli bir ücret talep eder. 0507 486 78 95 hattımızı aradığınızda bulunduğunuz kavşağı ve gideceğiniz tamirhaneyi paylaşırsınız; saha ekibimiz yola çıkmadan kesin rakamı iletir.',
           'Yükleme aşamasında çeki demiri yuvası bulunmayan veya tampon altı plastik muhafazası hassas olan araçlarda doğru bağlantı noktalarından çekim yapılır. İster nakit ister kredi kartıyla ödeme yaparak, güvenli ve faturalı bir oto kurtarma hizmetini güvenle tamamlarsınız.'
         ]
       }
@@ -521,7 +521,7 @@ module.exports = [
       },
       {
         q: 'İçmeler’den Tuzla Oto Sanayi’ye çekim için sabit fiyat veriyor musunuz?',
-        a: '0543 604 45 99 üzerinden konum bilgisini aldıktan hemen sonra değişmeyen sabit fiyatımızı paylaşıyor, onayınızla yola çıkıyoruz.'
+        a: '0507 486 78 95 üzerinden konum bilgisini aldıktan hemen sonra değişmeyen sabit fiyatımızı paylaşıyor, onayınızla yola çıkıyoruz.'
       },
       {
         q: 'Akşam sanayi kapandıktan sonra aracımı nereye bırakabilirsiniz?',
@@ -542,7 +542,7 @@ module.exports = [
     fieldPhoto: 'vitrin-sprinter-siyah',
     fieldCaption: 'Orhanlı OSB ve TEM gişeleri bağlantısında ticari kamyonet ve filo araçlarına yönelik ağır hizmet çekici operasyonu.',
     metaTitle: 'Orhanlı & Aydınlı Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Orhanlı OSB, Deri ve Birlik OSB, Aydınlı TOKİ ve TEM Orhanlı gişelerinde 7/24 ticari ve binek oto çekici. Kurumsal faturalı destek: 0543 604 45 99.',
+    metaDescription: 'Orhanlı OSB, Deri ve Birlik OSB, Aydınlı TOKİ ve TEM Orhanlı gişelerinde 7/24 ticari ve binek oto çekici. Kurumsal faturalı destek: 0507 486 78 95.',
     shortDesc: 'Orhanlı OSB’ler, Aydınlı ve TEM gişelerinde 7/24 ticari, kamyonet ve binek oto kurtarıcı.',
     arteries: [
       'TEM Orhanlı Gişeleri & Bağlantı Yolu',
@@ -578,7 +578,7 @@ module.exports = [
         h2: 'Sanayiden Şehrin Her Noktasına ve İl Dışına Güvenli Nakil',
         paragraphs: [
           'Orhanlı ve Aydınlı’dan Tuzla Merkez, Kurtköy, Pendik, Sultanbeyli ya da Gebze OSB hatlarına düzenli nakliye gerçekleştiriyoruz. Ayrıca kaza geçirmiş ve sigorta ekspertizi bekleyen ticari veya binek araçların hasarlı kurtarma operasyonlarında vinçli aparatlarımızla ikincil hasar oluşmasını önlüyoruz.',
-          'Hangi saatte ararsanız arayın 0543 604 45 99 numaramızda karşınızda otomatik ses kaydı değil doğrudan operasyon sorumlumuz bulunur. Konumunuzu ve araç tipinizi paylaştığınız anda sabit fiyatınızı teyit eder, çekicinin anlık mesafesini size bildiririz.'
+          'Hangi saatte ararsanız arayın 0507 486 78 95 numaramızda karşınızda otomatik ses kaydı değil doğrudan operasyon sorumlumuz bulunur. Konumunuzu ve araç tipinizi paylaştığınız anda sabit fiyatınızı teyit eder, çekicinin anlık mesafesini size bildiririz.'
         ]
       }
     ],
@@ -618,7 +618,7 @@ module.exports = [
     fieldPhoto: 'vitrin-mclaren-taycan',
     fieldCaption: 'Tepeören ve İstanbul Park çevresinde düşük şasili spor otomobilin uzun açılı rampayla hasarsız nakliye hazırlığı.',
     metaTitle: 'Tepeören & Akfırat Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Tepeören, Akfırat, İstanbul Park pist yolu, Okan Üniversitesi ve Kuzey Marmara bağlantısında 7/24 spor ve lüks oto çekici. Çağrı: 0543 604 45 99.',
+    metaDescription: 'Tepeören, Akfırat, İstanbul Park pist yolu, Okan Üniversitesi ve Kuzey Marmara bağlantısında 7/24 spor ve lüks oto çekici. Çağrı: 0507 486 78 95.',
     shortDesc: 'Tepeören, Akfırat ve İstanbul Park hattında spor, lüks ve kırsal yol oto kurtarıcı.',
     arteries: [
       'İstanbul Park & Formula 1 Bulvarı',
@@ -654,7 +654,7 @@ module.exports = [
         h2: 'Randevulu Şehirlerarası Taşıma ve Gizliliğe Saygılı Hizmet',
         paragraphs: [
           'Tepeören ve Akfırat sakinlerinden yalnızca acil arızalarda değil, yazlık bölgelere (Bodrum, Çeşme, Antalya, Sapanca) ya da başka illerdeki yetkili servislere araç transferi için de yoğun talep alıyoruz. Şehirlerarası oto taşımada sözleşmeli, taşıma güvenli ve kapıdan kapıya teslimat esasıyla çalışıyor; yükleme ve indirme saatlerini programınıza göre netleştiriyoruz.',
-          '0543 604 45 99 telefonumuz üzerinden konum ve araç bilgilerinizi paylaştığınızda hiçbir belirsizlik bırakmadan sabit fiyat teyidi sunuyoruz. Değerli aracınızın her kilometresinde aynı titizlik ve özenle yanınızdayız.'
+          '0507 486 78 95 telefonumuz üzerinden konum ve araç bilgilerinizi paylaştığınızda hiçbir belirsizlik bırakmadan sabit fiyat teyidi sunuyoruz. Değerli aracınızın her kilometresinde aynı titizlik ve özenle yanınızdayız.'
         ]
       }
     ],
@@ -694,7 +694,7 @@ module.exports = [
     fieldPhoto: 'vitrin-bmw-7',
     fieldCaption: 'Kartal merkez ve adliye çevresindeki alçak tavanlı garajdan özel kurtarıcı ile sorunsuz araç çıkarımı.',
     metaTitle: 'Kartal Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Kartal Adliyesi, sahil yolu, Kartal Oto Sanayi ve İstMarina çevresinde 7/24 Profesyonel Oto Çekici. Kapalı otopark ve ahtapot kurtarma: 0543 604 45 99.',
+    metaDescription: 'Kartal Adliyesi, sahil yolu, Kartal Oto Sanayi ve İstMarina çevresinde 7/24 Profesyonel Oto Çekici. Kapalı otopark ve ahtapot kurtarma: 0507 486 78 95.',
     shortDesc: 'Kartal sahil, Anadolu Adliyesi, Oto Sanayi ve E-5 hattında 7/24 oto kurtarıcı.',
     arteries: [
       'İstanbul Anadolu Adalet Sarayı (Kartal Adliyesi)',
@@ -729,7 +729,7 @@ module.exports = [
       {
         h2: 'Şeffaf Fiyat Politikası ve Hızlı İletişim',
         paragraphs: [
-          'Kartal gibi büyük bir ilçede sürücülerin en çok takdir ettiği konu, telefonda konuşulan dakikada çekicinin gelmesi ve verilen rakamın değişmemesidir. 0543 604 45 99 hattımızı aradığınızda çağrı merkezinde vakit kaybetmeden doğrudan Kartal saha koordinatörüyle görüşürsünüz.',
+          'Kartal gibi büyük bir ilçede sürücülerin en çok takdir ettiği konu, telefonda konuşulan dakikada çekicinin gelmesi ve verilen rakamın değişmemesidir. 0507 486 78 95 hattımızı aradığınızda çağrı merkezinde vakit kaybetmeden doğrudan Kartal saha koordinatörüyle görüşürsünüz.',
           'Bulunduğunuz mahalle, aracın şanzıman durumu ve bırakılacak servis bilgisine göre sabit ücreti yola çıkmadan teyit ediyoruz. Nakit, havale veya araç içi POS ile kredi kartı ödemesi yapabilir, kurumsal firmalar için fatura talep edebilirsiniz.'
         ]
       }
@@ -770,7 +770,7 @@ module.exports = [
     fieldPhoto: 'saha-passat-gece',
     fieldCaption: 'Soğanlık E-5 ve Yakacık rampa hattında arızalı aracın güvenli istasyon alanında kayar kasaya alınması.',
     metaTitle: 'Soğanlık & Yakacık Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Soğanlık E-5 metro, Yakacık rampası, Hürriyet ve Aydos eteklerinde 7/24 Profesyonel Oto Çekici ve kazalı araç kurtarma. Hızlı destek: 0543 604 45 99.',
+    metaDescription: 'Soğanlık E-5 metro, Yakacık rampası, Hürriyet ve Aydos eteklerinde 7/24 Profesyonel Oto Çekici ve kazalı araç kurtarma. Hızlı destek: 0507 486 78 95.',
     shortDesc: 'Soğanlık E-5, Yakacık rampası ve Hürriyet hattında 7/24 acil çekici ve kazalı kurtarma.',
     arteries: [
       'E-5 Soğanlık Metro & Yanyol',
@@ -806,7 +806,7 @@ module.exports = [
         h2: 'Kartal, Maltepe ve Samandıra Sanayilerine Hızlı Yönlendirme',
         paragraphs: [
           'Soğanlık ve Yakacık’ın merkezi geçiş konumu sayesinde aracınızı birkaç dakika içinde Kartal Oto Sanayi’ye, E-5 üzerindeki yetkili plazalara, Maltepe’ye veya Samandıra-Sancaktepe sanayi atölyelerine ulaştırabiliyoruz. Yol kenarında vakit kaybetmeden doğrudan doğru servise ulaşmanız için güzergâh planlamasını sizinle birlikte yapıyoruz.',
-          '7/24 Oto Kurtarıcı hattı 0543 604 45 99’u aradığınızda rampa veya gece koşulu bahane edilerek sonradan değişen fiyatlarla karşılaşmazsınız. En başta teyit ettiğimiz sabit bedel üzerinden hasarsız, faturalı ve güvenli nakliye alırsınız.'
+          '7/24 Oto Kurtarıcı hattı 0507 486 78 95’u aradığınızda rampa veya gece koşulu bahane edilerek sonradan değişen fiyatlarla karşılaşmazsınız. En başta teyit ettiğimiz sabit bedel üzerinden hasarsız, faturalı ve güvenli nakliye alırsınız.'
         ]
       }
     ],
@@ -846,7 +846,7 @@ module.exports = [
     fieldPhoto: 'saha-plaza-beyaz',
     fieldCaption: 'Uğur Mumcu ve Esentepe bağlantı caddesinde aparatlı motosiklet ve binek araç güvenli taşıma operasyonu.',
     metaTitle: 'Uğur Mumcu & Esentepe Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Uğur Mumcu, Esentepe, Aydos yolu ve Kartal-Samandıra bağlantısında 7/24 hasarsız oto ve motosiklet çekici. Sabit fiyat teyidi: 0543 604 45 99.',
+    metaDescription: 'Uğur Mumcu, Esentepe, Aydos yolu ve Kartal-Samandıra bağlantısında 7/24 hasarsız oto ve motosiklet çekici. Sabit fiyat teyidi: 0507 486 78 95.',
     shortDesc: 'Uğur Mumcu, Esentepe ve Aydos eteklerinde 7/24 oto, SUV ve motosiklet kurtarıcı.',
     arteries: [
       'Kartal – Samandıra Bağlantı Yolu',
@@ -882,7 +882,7 @@ module.exports = [
         h2: 'Sancaktepe, Pendik ve Kartal Sanayilerine Kesintisiz Erişim',
         paragraphs: [
           'Uğur Mumcu ve Esentepe’nin kavşak konumu; Kartal Oto Sanayi, Sancaktepe-Samandıra sanayi siteleri, Pendik ve Sultanbeyli yönündeki tüm yetkili ve özel servislere kısa rota avantajı sunar. Aracınızı tek seferde ustanıza teslim ederek aktarma kaynaklı zaman kaybını önlüyoruz.',
-          '0543 604 45 99 hattımızı günün her saatinde arayarak konumunuza göre sabit fiyat teklifinizi hemen alabilirsiniz. Taşıma hasarsız, fotoğraflı teslimatlı ve POS ödemeli hizmetimizle yolda kalma stresini hızla geride bırakırsınız.'
+          '0507 486 78 95 hattımızı günün her saatinde arayarak konumunuza göre sabit fiyat teklifinizi hemen alabilirsiniz. Taşıma hasarsız, fotoğraflı teslimatlı ve POS ödemeli hizmetimizle yolda kalma stresini hızla geride bırakırsınız.'
         ]
       }
     ],
@@ -905,7 +905,7 @@ module.exports = [
       },
       {
         q: 'Kartal-Samandıra Bağlantı Yolu’nda gece saatlerinde sabit fiyat uygulanıyor mu?',
-        a: 'Evet, 0543 604 45 99 üzerinden aracınız yola çıkmadan önce net fiyatı teyit ediyoruz; teslimat anında ekstra sürpriz ücret talep edilmez.'
+        a: 'Evet, 0507 486 78 95 üzerinden aracınız yola çıkmadan önce net fiyatı teyit ediyoruz; teslimat anında ekstra sürpriz ücret talep edilmez.'
       }
     ],
     nearbySlugs: ['soganlik', 'kartal', 'samandira', 'sultanbeyli', 'pendik', 'tem-otoyolu']
@@ -922,7 +922,7 @@ module.exports = [
     fieldPhoto: 'vitrin-kamyonet-frigo',
     fieldCaption: 'TEM Sultanbeyli gişeleri ve Fatih Bulvarı bağlantı hattında gece saatlerinde hasarsız otoyol çekici müdahalesi.',
     metaTitle: 'Sultanbeyli Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Sultanbeyli TEM gişeleri, Fatih Bulvarı, Atlaspark, Plato AVM ve Devlet Hastanesi çevresinde 7/24 oto çekici. Hızlı otoyol kurtarma: 0543 604 45 99.',
+    metaDescription: 'Sultanbeyli TEM gişeleri, Fatih Bulvarı, Atlaspark, Plato AVM ve Devlet Hastanesi çevresinde 7/24 oto çekici. Hızlı otoyol kurtarma: 0507 486 78 95.',
     shortDesc: 'Sultanbeyli TEM gişeleri, Fatih Bulvarı ve AVM çevresinde 7/24 otoyol ve şehir içi çekici.',
     arteries: [
       'TEM Otoyolu Sultanbeyli Gişeleri',
@@ -958,7 +958,7 @@ module.exports = [
         h2: 'Sanayi Sitelerine ve Türkiye Geneline Sabit Fiyatlı Nakil',
         paragraphs: [
           'Sultanbeyli’den Kadosan, İMES, Dudullu Oto Sanayi, Samandıra veya Kartal sanayi sitelerine günlük çok sayıda araç nakli gerçekleştiriyoruz. Ağır motor veya şanzıman arızalarında aracınızı doğrudan kendi ustanızın önüne bırakıyor, dilerseniz uzun yol dönüşü arıza yapan araçlarınızı şehirlerarası Hasarsız Taşımayla farklı illere ulaştırıyoruz.',
-          'Gece vardiyasında da gündüz saatlerinde de şeffaf ücret prensibimiz değişmez. 0543 604 45 99 numarasını arayıp konumunuzu ilettiğinizde kesin rakamı baştan öğrenir, kredi kartı veya nakit ödeme kolaylığıyla aracınızı güvenilir ellere emanet edersiniz.'
+          'Gece vardiyasında da gündüz saatlerinde de şeffaf ücret prensibimiz değişmez. 0507 486 78 95 numarasını arayıp konumunuzu ilettiğinizde kesin rakamı baştan öğrenir, kredi kartı veya nakit ödeme kolaylığıyla aracınızı güvenilir ellere emanet edersiniz.'
         ]
       }
     ],

@@ -64,7 +64,7 @@ module.exports = [
         id: 'bolum-5',
         h2: 'Yükleme Sırasında Hasarsızlık ve Sabit Fiyat Teyidi',
         paragraphs: [
-          'Kurtarıcı yanınıza ulaştığında yükleme başlamadan önce iki noktayı sakin biçimde gözden geçirin: fiyat mutabakatı ve yükleme yöntemi. Telefonda 0543 604 45 99 hattından teyit edilen sabit ücretin üzerine araç başında beklenmedik kalemler eklenmemelidir; mesafe, geçiş ücreti ve özel aparat ihtiyacı zaten çağrı sırasında konuşulmuş olmalıdır. Aynı şekilde kurumsal Hasarsız Taşıma kapsamının geçerli olduğunu bilmek, özellikle yüksek maliyetli yeni nesil araçlarda sürücüye gönül rahatlığı verir.',
+          'Kurtarıcı yanınıza ulaştığında yükleme başlamadan önce iki noktayı sakin biçimde gözden geçirin: fiyat mutabakatı ve yükleme yöntemi. Telefonda 0507 486 78 95 hattından teyit edilen sabit ücretin üzerine araç başında beklenmedik kalemler eklenmemelidir; mesafe, geçiş ücreti ve özel aparat ihtiyacı zaten çağrı sırasında konuşulmuş olmalıdır. Aynı şekilde kurumsal Hasarsız Taşıma kapsamının geçerli olduğunu bilmek, özellikle yüksek maliyetli yeni nesil araçlarda sürücüye gönül rahatlığı verir.',
           'Yükleme aşamasında kayar kasa platformunun zemine tam oturduğunu, düşük ön tamponlu otomobillerde ek ahşap veya alüminyum uzatma rampası konulduğunu gözlemleyin. Halatın tampon plastiğine ya da alt koruma bakalitine sürtmemesi gerekir. Araç kasa üzerine çıktığında dört tekerleğin takozlarla desteklenmesi ve lastik üzerinden geçen gerdirme kayışlarıyla sabitlenmesi, fren veya viraj anında aracın milim dahi kaymasını önler.',
           'Teslimat sırasında ise aracın indirileceği servis önü veya sanayi sokağı dar ise kayar kasanın açılma payı önceden hesaplanmalıdır. Araç zemine indiğinde dört tekerleğin düz bastığını, alt muhafazada sürtme olmadığını ve kaporta köşelerinin teslim alındığı durumla birebir örtüştüğünü birlikte kontrol etmek her iki taraf için de sağlıklı bir teslim tutanağı oluşturur.'
         ]
@@ -163,7 +163,7 @@ module.exports = [
         h2: 'Çekme Halkası mı, Tekerlek Pateni mi, Ahtapot Vinç mi?',
         paragraphs: [
           'Hasarsız bir nakil için her arızaya aynı ekipmanı göndermek doğru değildir. Aracın tekerlekleri serbest dönüyor, vitesi boşa geçiyor ve ön/arka manevra alanı açıksa vidalı çekme halkası üzerinden kayar kasaya yükleme hem en hızlı hem de en ekonomik yöntemdir. Tekerlekler kilitli ama araç düz bir cadde üzerindeyse kayar kasa + tekerlek pateni kombinasyonu aracı sürüklemeden platforma alır.',
-          'Buna karşılık aracınız Kadıköy veya Üsküdar’da iki aracın arasına sıkışmış, direksiyonu kaldırıma kilitlenmiş ya da ön aksı kaza nedeniyle dağılmışsa kayar kasa halatıyla çekmek mümkün olmaz. İşte bu noktada dört tekerleği özel yumuşak kancalı kollardan kavrayıp aracı olduğu yerden dikey olarak kaldıran ahtapot vinçli kurtarıcı devreye girer. Doğru ekipman tercihi, 0543 604 45 99 hattıyla yapılan ilk görüşmede arızanın net tarif edilmesiyle belirlenir.'
+          'Buna karşılık aracınız Kadıköy veya Üsküdar’da iki aracın arasına sıkışmış, direksiyonu kaldırıma kilitlenmiş ya da ön aksı kaza nedeniyle dağılmışsa kayar kasa halatıyla çekmek mümkün olmaz. İşte bu noktada dört tekerleği özel yumuşak kancalı kollardan kavrayıp aracı olduğu yerden dikey olarak kaldıran ahtapot vinçli kurtarıcı devreye girer. Doğru ekipman tercihi, 0507 486 78 95 hattıyla yapılan ilk görüşmede arızanın net tarif edilmesiyle belirlenir.'
         ]
       },
       {
@@ -269,7 +269,7 @@ module.exports = [
         h2: 'Otopark Çıkışında Kayar Kasa Platforma Aktarma ve Servise Sevk',
         paragraphs: [
           'Alçak tavanlı kurtarıcının temel görevi, aracınızı dar ve alçak garaj katından hasarsız biçimde açık havaya, düz cadde seviyesine çıkarmaktır. Gidilecek yetkili servis veya oto sanayi sitesi kısa bir mesafedeyse ve aracın aktarma yapısı elveriyorsa taşıma doğrudan devam edebilir. Ancak otomatik şanzımanlı, elektrikli, dört çeker ya da uzun mesafeye gidecek araçlarda açık alana çıkıldığı anda araç dışarıda hazır bekleyen kayar kasa platforma aktarılır.',
-          'Bu çift aşamalı aktarma yöntemi, hem kapalı otopark mimarisine uyum sağlar hem de uzun İstanbul yolunda aracın dört tekerleği tamamen platform üzerinde, sarsıntısız ve hasarsız biçimde servise ulaşmasını garantiler. 7/24 Oto Kurtarıcı ekibiyle 0543 604 45 99 üzerinden iletişime geçerken kapalı garaj bilgisini baştan paylaştığınızda, iki aşamalı operasyon tek bir planlama altında koordine edilerek zamandan kazanılır.',
+          'Bu çift aşamalı aktarma yöntemi, hem kapalı otopark mimarisine uyum sağlar hem de uzun İstanbul yolunda aracın dört tekerleği tamamen platform üzerinde, sarsıntısız ve hasarsız biçimde servise ulaşmasını garantiler. 7/24 Oto Kurtarıcı ekibiyle 0507 486 78 95 üzerinden iletişime geçerken kapalı garaj bilgisini baştan paylaştığınızda, iki aşamalı operasyon tek bir planlama altında koordine edilerek zamandan kazanılır.',
           'Aktarma işlemi sırasında cadde trafiğinin en sakin olduğu cep alanı veya site önü geniş giriş seçilir. Böylece hem araç ikinci kez zorlanmadan sıfır eğimle platforma alınır hem de apartman ya da AVM çıkış kapısı gereksiz yere meşgul edilmeden operasyon düzenli şekilde noktalanır.'
         ]
       }
@@ -367,7 +367,7 @@ module.exports = [
         h2: 'Sürpriz Masraflardan Korunmak İçin Yükleme Öncesi Teyit Listesi',
         paragraphs: [
           'Piyasada ne yazık ki telefonda gerçek dışı düşük bir rakam söyleyip aracı kasaya aldıktan sonra "kilometre fazla çıktı", "gece tarifesi uygulandı" veya "vinç halatı kullandık" diyerek yüksek bedel talep eden kayıt dışı kişilerle karşılaşılabilmektedir. Bu tür tatsız durumlara düşmemenin tek yolu, ekip yola çıkmadan önce kısa ama net bir teyit listesi uygulamaktır.',
-          'İlk olarak 0543 604 45 99 gibi sabit kurumsal bir hat üzerinden kalkış ve varış adresini tam verip nihai rakamı onaylatın. İkinci olarak KDV ve fatura durumunu, varsa köprü geçişini ve kilitli vites aparatını konuşun. Üçüncü olarak kartla ödeme yapacaksanız mobil POS cihazının araçta hazır bulunduğunu teyit edin. Son adımda ise şeffaf çalışan bir ekip, araç başında telefonda konuşulan tutarın tek kuruş üstüne çıkmadan işleminizi tamamlar.',
+          'İlk olarak 0507 486 78 95 gibi sabit kurumsal bir hat üzerinden kalkış ve varış adresini tam verip nihai rakamı onaylatın. İkinci olarak KDV ve fatura durumunu, varsa köprü geçişini ve kilitli vites aparatını konuşun. Üçüncü olarak kartla ödeme yapacaksanız mobil POS cihazının araçta hazır bulunduğunu teyit edin. Son adımda ise şeffaf çalışan bir ekip, araç başında telefonda konuşulan tutarın tek kuruş üstüne çıkmadan işleminizi tamamlar.',
           'Ek olarak aracın kaza nedeniyle şarampole indiği veya vinçle düzeltme gerektirdiği ağır kurtarma senaryolarında, olay yerinin iki farklı açıdan çekilmiş fotoğrafını WhatsApp hattından iletmek en sağlıklı yöntemdir. Fotoğrafı gören operatör gerekli vinç tonajını ve net bedeli tek seferde bildirir; sahada pazarlık veya fikir ayrılığı yaşanmaz.'
         ]
       }
@@ -447,7 +447,7 @@ module.exports = [
         h2: 'E-5’te Emniyet Şeridi Yoksa veya Tünel İçinde Kalındıysa Ne Yapılır?',
         paragraphs: [
           'Anadolu Yakası’nda E-5 (D-100) karayolunun Bostancı, Kartal, Pendik ve Kaynarca kesimlerinde pek çok noktada kesintisiz bir emniyet şeridi bulunmaz; sağ taraf ya beton duvara ya da yan yol ayrımına yaslanır. Benzer biçimde Kuzey Marmara Otoyolu’ndaki uzun tünellerde veya viyadüklerde kaçacak bir bariyer arkası olmayabilir. Böyle bir noktada araç tamamen durduysa dörtlülerle birlikte kısa farları veya park lambalarını açık bırakarak aracın siluetini belirginleştirin.',
-          'Tünel içindeyseniz acil durum ceplerine ulaşmaya çalışın; ulaşamıyorsanız tünel duvarındaki SOS acil çağrı istasyonuna veya güvenli yürüyüş kaldırımına geçip tünel kontrol merkezine bilgi verin. E-5 üzerinde dar bir şeritte kaldıysanız, aracın kaputunu açıp motorun başına eğilmek yerine trafiği görecek şekilde korkuluk gerisine veya en yakın üst geçit merdiven dibine çekilin. Bu kritik noktalarda 155/112 trafik ekipleriyle eş zamanlı olarak 0543 604 45 99 hattından otoyol çekicisi çağırarak en hızlı müdahaleyi başlatmalısınız.'
+          'Tünel içindeyseniz acil durum ceplerine ulaşmaya çalışın; ulaşamıyorsanız tünel duvarındaki SOS acil çağrı istasyonuna veya güvenli yürüyüş kaldırımına geçip tünel kontrol merkezine bilgi verin. E-5 üzerinde dar bir şeritte kaldıysanız, aracın kaputunu açıp motorun başına eğilmek yerine trafiği görecek şekilde korkuluk gerisine veya en yakın üst geçit merdiven dibine çekilin. Bu kritik noktalarda 155/112 trafik ekipleriyle eş zamanlı olarak 0507 486 78 95 hattından otoyol çekicisi çağırarak en hızlı müdahaleyi başlatmalısınız.'
         ]
       },
       {
@@ -546,7 +546,7 @@ module.exports = [
         h2: 'Sorun Aküde mi, Marş Motorunda mı, Yoksa Şarj Dinamosunda mı?',
         paragraphs: [
           'Her çalışmayan aracın sorunu akü değildir; yanlış teşhisle defalarca takviye denemek zaman kaybına ve elektrik aksamının zorlanmasına yol açar. Profesyonel yol yardım ekibi, takviye cihazını bağlamadan önce ve motor çalıştıktan sonra dijital avometre ile voltaj ölçümü yapar. Motor kapalıyken sağlıklı bir akü 12.4 ile 12.7 volt aralığında okunur; 11.8 voltun altı ciddi deşarja, 10.5 volt civarı ise genellikle hücre arızasına işaret eder.',
-          'Takviye ile motor çalıştırıldığında avometrenin 13.8 ile 14.4 volt aralığını göstermesi gerekir. Eğer motor çalışır vaziyetteyken voltaj 12 volt civarında kalıyor veya giderek düşüyorsa sorun aküde değil, aküyü besleyen alternatör (şarj dinamosu) ya da kopmuş V kayışındadır. Şarj etmeyen bir araçla trafiğe çıkmak, birkaç kilometre sonra elektrikli direksiyonun ve motorun seyir halinde kapanmasına yol açar; bu durumda aracı yürütmek yerine 0543 604 45 99 hattından kayar kasa çekici talep edip doğrudan oto elektrik servisine nakletmek tek doğru hamledir.'
+          'Takviye ile motor çalıştırıldığında avometrenin 13.8 ile 14.4 volt aralığını göstermesi gerekir. Eğer motor çalışır vaziyetteyken voltaj 12 volt civarında kalıyor veya giderek düşüyorsa sorun aküde değil, aküyü besleyen alternatör (şarj dinamosu) ya da kopmuş V kayışındadır. Şarj etmeyen bir araçla trafiğe çıkmak, birkaç kilometre sonra elektrikli direksiyonun ve motorun seyir halinde kapanmasına yol açar; bu durumda aracı yürütmek yerine 0507 486 78 95 hattından kayar kasa çekici talep edip doğrudan oto elektrik servisine nakletmek tek doğru hamledir.'
         ]
       },
       {

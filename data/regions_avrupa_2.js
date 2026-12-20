@@ -13,7 +13,7 @@ module.exports = [
     fieldPhoto: 'vitrin-panelvan-mavi',
     fieldCaption: 'Vatan Caddesi bağlantı noktasında dar şerit açısına göre hizalanan kayar kasa yükleme işlemi.',
     metaTitle: 'Fatih Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Fatih çekici ve oto kurtarma ekibi Vatan, Millet, Balat ve Eminönü hattında 15-20 dakikada yanınızda. Dar sokaklara özel araçlar için 0543 604 45 99.',
+    metaDescription: 'Fatih çekici ve oto kurtarma ekibi Vatan, Millet, Balat ve Eminönü hattında 15-20 dakikada yanınızda. Dar sokaklara özel araçlar için 0507 486 78 95.',
     shortDesc: 'Tarihi Yarımada dar sokakları, Vatan-Millet aksı ve hastane çevrelerinde hızlı oto kurtarma.',
     arteries: [
       'Vatan (Adnan Menderes) Bulvarı',
@@ -34,7 +34,7 @@ module.exports = [
         h2: 'Vatan ve Millet Caddeleri ile Hastane Çevrelerinde Acil Yol Yardımı',
         paragraphs: [
           'Çapa, Haseki, Samatya ve Cerrahpaşa tıp yerleşkelerinin çevresi hem hasta yakınlarının yoğunluğu hem de ambulans geçiş önceliği sebebiyle arızalı bir aracın beklemesine elverişli değildir. Vatan Bulvarı üzerinde hararet yapan, baskı balatası sıyıran ya da elektronik ateşleme hatası veren binek otomobiller için emniyetli şerit koridoru açılır. Kayar platform eğimi yere sıfıra yakın indirildiği için yere yakın şasili araçlarda ön lip veya karter koruması zeminle temas etmez.',
-          'Millet Caddesi tramvay güzergahı ve Şehremini çevresinde arıza yaşandığında tramvay geçişini engellememek kritik önem taşır. 0543 604 45 99 hattına gelen çağrılarda araç elektrik sisteminde çökme varsa öncelikle akü gerilimi ölçülür; araç yerinde çalışabilecek durumdaysa profesyonel takviye ile harekete geçirilir. Mekanik arıza tespit edilen otomobiller ise müşterinin tercih ettiği yetkili servise veya Topkapı sanayi ustasına sevk edilir.'
+          'Millet Caddesi tramvay güzergahı ve Şehremini çevresinde arıza yaşandığında tramvay geçişini engellememek kritik önem taşır. 0507 486 78 95 hattına gelen çağrılarda araç elektrik sisteminde çökme varsa öncelikle akü gerilimi ölçülür; araç yerinde çalışabilecek durumdaysa profesyonel takviye ile harekete geçirilir. Mekanik arıza tespit edilen otomobiller ise müşterinin tercih ettiği yetkili servise veya Topkapı sanayi ustasına sevk edilir.'
         ]
       },
       {
@@ -88,7 +88,7 @@ module.exports = [
     fieldPhoto: 'saha-ticari-cift',
     fieldCaption: 'Topkapı Cevizlibağ E-5 yan yol bağlantısında arızalanan sedan aracın hidrolik platforma alınışı.',
     metaTitle: 'Topkapı & Aksaray Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Topkapı ve Aksaray çekici hattı Cevizlibağ, Yenikapı İDO ve sanayi bölgesinde 7/24 aktif. Binek ve hafif ticari kurtarma için 0543 604 45 99.',
+    metaDescription: 'Topkapı ve Aksaray çekici hattı Cevizlibağ, Yenikapı İDO ve sanayi bölgesinde 7/24 aktif. Binek ve hafif ticari kurtarma için 0507 486 78 95.',
     shortDesc: 'Cevizlibağ E-5 geçişi, Aksaray kavşağı ve Topkapı sanayi hattında kesintisiz kurtarma.',
     arteries: [
       'Topkapı Cevizlibağ E-5 Kavşağı',
@@ -115,7 +115,7 @@ module.exports = [
       {
         h2: 'Topkapı Sanayi ve Kaleiçi Atölyelerine Kontrollü Araç Aktarımı',
         paragraphs: [
-          'Topkapı, Kaleiçi, Mevlanakapı ve Davutpaşa çevresi Avrupa Yakası üzerindeki en köklü oto tamir, kaporta, motor rektifiye ve yedek parça merkezlerine ev sahipliği yapar. Yolda arıza veren ya da hasarlı kazaya karışan araçların büyük bölümü doğrudan buradaki ustalara yönlendirilir. 0543 604 45 99 numarasını aradığınızda kendi ustanızın açık adresini ya da dükkan sokağını paylaşmanız yeterlidir; şoförümüz aracı atölye lifinin önüne kadar indirerek teslim eder.',
+          'Topkapı, Kaleiçi, Mevlanakapı ve Davutpaşa çevresi Avrupa Yakası üzerindeki en köklü oto tamir, kaporta, motor rektifiye ve yedek parça merkezlerine ev sahipliği yapar. Yolda arıza veren ya da hasarlı kazaya karışan araçların büyük bölümü doğrudan buradaki ustalara yönlendirilir. 0507 486 78 95 numarasını aradığınızda kendi ustanızın açık adresini ya da dükkan sokağını paylaşmanız yeterlidir; şoförümüz aracı atölye lifinin önüne kadar indirerek teslim eder.',
           'Kaza sonrası ön takımı dağılmış, direksiyon hakimiyeti kopmuş veya tekerleği kilitlenmiş otomobillerde standart halat çekimi ekstra gövde hasarı doğurur. Böyle vakalarda kayar kasa açısı düşürülerek tekerlek takozları ve kızak destekleriyle kontrollü yükleme yapılır; aracın kaporta aksamına temas edilmeden atölye girişine indirilir.'
         ]
       },
@@ -163,7 +163,7 @@ module.exports = [
     fieldPhoto: 'saha-bmw-gunbatimi',
     fieldCaption: 'Kennedy Sahil Caddesi Kazlıçeşme geçişinde gün batımında kayar kasaya alınan binek araç.',
     metaTitle: 'Zeytinburnu Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Zeytinburnu çekici ve yol yardım: Kennedy Sahil, Kazlıçeşme, Olivium, 58. Bulvar ve tekstil sokaklarında 7/24 sabit fiyatlı kurtarma. 0543 604 45 99.',
+    metaDescription: 'Zeytinburnu çekici ve yol yardım: Kennedy Sahil, Kazlıçeşme, Olivium, 58. Bulvar ve tekstil sokaklarında 7/24 sabit fiyatlı kurtarma. 0507 486 78 95.',
     shortDesc: 'Kennedy Sahil Yolu, Kazlıçeşme ve tekstil lojistik sokaklarında 7/24 binek ve ticari kurtarıcı.',
     arteries: [
       'Kennedy Sahil Caddesi',
@@ -190,7 +190,7 @@ module.exports = [
       {
         h2: 'Olivium ve Marmara Forum Çevresinde Akü, Lastik ve Kaza Kurtarma',
         paragraphs: [
-          'Alışveriş merkezlerinin yoğun olduğu hafta sonlarında Olivium ve Marmara Forum kapalı otoparklarında en sık karşılaşılan sorunlar far açık unutulmasına bağlı akü bitmesi, elektronik park freni kilitlenmesi ve rampada debriyaj yanmasıdır. 0543 604 45 99 hattını aradığınızda sorunun sahada çözülüp çözülemeyeceği hemen analiz edilir. Basit bir akü takviyesi veya yedek lastik değişimi gerekiyorsa araç çekilmeden yerinde hareket kabiliyeti kazandırılır; çekim gerektiğinde alçak profilli kurtarıcımız doğrudan bulunduğunuz otopark blok ve kolon numarasına yönlendirilir.',
+          'Alışveriş merkezlerinin yoğun olduğu hafta sonlarında Olivium ve Marmara Forum kapalı otoparklarında en sık karşılaşılan sorunlar far açık unutulmasına bağlı akü bitmesi, elektronik park freni kilitlenmesi ve rampada debriyaj yanmasıdır. 0507 486 78 95 hattını aradığınızda sorunun sahada çözülüp çözülemeyeceği hemen analiz edilir. Basit bir akü takviyesi veya yedek lastik değişimi gerekiyorsa araç çekilmeden yerinde hareket kabiliyeti kazandırılır; çekim gerektiğinde alçak profilli kurtarıcımız doğrudan bulunduğunuz otopark blok ve kolon numarasına yönlendirilir.',
           'Zeytinburnu Kültür Merkezi çevresi, Kazlıçeşme sahil parkı otoparkı ve Çırpıcı spor tesisleri açık park alanlarında yedek lastiği bulunmayan yeni nesil otomobillerde patlak lastikle yürümek jantı yamultur ve lastik sensörlerine zarar verir. Bu durumda aracınız düşük eğimli kayar kasaya alınarak bölgedeki açık lastikçiye, yetkili bayiye ya da kendi ustanıza kısa sürede ulaştırılır.'
         ]
       },
@@ -238,7 +238,7 @@ module.exports = [
     fieldPhoto: 'vitrin-bmw-7',
     fieldCaption: 'Bakırköy İncirli Caddesi üzerinde şanzıman arızası veren sedan otomobilin yumuşak açılı platforma yüklenmesi.',
     metaTitle: 'Bakırköy Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Bakırköy çekici ve oto kurtarıcı: İncirli, Özgürlük Meydanı, Capacity, Carousel AVM ve Sadi Konuk çevresinde 7/24 hızlı destek. 0543 604 45 99.',
+    metaDescription: 'Bakırköy çekici ve oto kurtarıcı: İncirli, Özgürlük Meydanı, Capacity, Carousel AVM ve Sadi Konuk çevresinde 7/24 hızlı destek. 0507 486 78 95.',
     shortDesc: 'İncirli, Bakırköy Meydanı, AVM kapalı garajları ve sahil hattında çiziksiz oto kurtarma.',
     arteries: [
       'İncirli Caddesi & E-5 Bağlantısı',
@@ -265,7 +265,7 @@ module.exports = [
       {
         h2: 'Veliefendi, Osmaniye ve Bakırköy Sahil Yolunda 7/24 Yol Yardımı',
         paragraphs: [
-          'Veliefendi Hipodromu çevresi, Ekrem Kurt Bulvarı, Bakırköy Botanik Parkı sınırı ve Bakırköy İDO İskelesi sahil bağlantısı akşam saatlerinde hızlanan ve aniden yoğunlaşan bir trafik yapısına sahiptir. Lastik yarığı yüzünden stepnesi olmayan yeni nesil otomobiller, elektrikli binek modeller veya hibrit araçlar bu aksta beklediğinde güvenli kurtarma hayati önem taşır. 0543 604 45 99 hattına konumunuzu paylaştığınız anda size en yakın ekip yönlendirilir ve tahmini varış süresi net olarak bildirilir.',
+          'Veliefendi Hipodromu çevresi, Ekrem Kurt Bulvarı, Bakırköy Botanik Parkı sınırı ve Bakırköy İDO İskelesi sahil bağlantısı akşam saatlerinde hızlanan ve aniden yoğunlaşan bir trafik yapısına sahiptir. Lastik yarığı yüzünden stepnesi olmayan yeni nesil otomobiller, elektrikli binek modeller veya hibrit araçlar bu aksta beklediğinde güvenli kurtarma hayati önem taşır. 0507 486 78 95 hattına konumunuzu paylaştığınız anda size en yakın ekip yönlendirilir ve tahmini varış süresi net olarak bildirilir.',
           'Osmaniye Marmara Forum geçişi, Bakırköy Adliyesi önü ve E-5 yan yolundaki dar çıkış ceplerinde hararet, radyatör su kaçağı veya akü arızası yaşayan sürücüler için önce sahada teknik değerlendirme yapılır. Akü takviyesi veya bijon açma destekli yedek lastik değişimiyle yola devam edebilecek araçlar vakit kaybetmeden çalıştırılır; tamir gerektirenler ise kayar platformla güvenli biçimde taşınır.'
         ]
       },
@@ -313,7 +313,7 @@ module.exports = [
     fieldPhoto: 'saha-volvo-xc90',
     fieldCaption: 'Ataköy Marina sahil bağlantısında alçak şasili spor aracın uzatma rampalarıyla sürtünmesiz yüklenmesi.',
     metaTitle: 'Ataköy Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Ataköy çekici ve lüks oto taşıma: Marina, 1-11. Kısım site garajları ve Rauf Orbay Sahil yolunda alçak şasi uyumlu kurtarıcı. 0543 604 45 99.',
+    metaDescription: 'Ataköy çekici ve lüks oto taşıma: Marina, 1-11. Kısım site garajları ve Rauf Orbay Sahil yolunda alçak şasi uyumlu kurtarıcı. 0507 486 78 95.',
     shortDesc: 'Ataköy Marina, 1-11. Kısım site garajları ve sahil hattında lüks ve elektrikli araç taşıma.',
     arteries: [
       'Ataköy Marina & Galleria Çevresi',
@@ -347,7 +347,7 @@ module.exports = [
       {
         h2: 'Sinan Erdem Çevresi, Ataköy E-5 Yan Yolu ve Sabit Fiyatlı Sevk',
         paragraphs: [
-          'Sinan Erdem Spor Salonu etkinlik çıkışları, Ataköy Olimpiyatevi kavşağı, Bakırköy-Ataköy köprülü geçişi ve E-5 yan yol kollarında yoğun dur-kalk trafiği yaşanır. Bu kesimde soğutma suyu kaçağı, şanzıman ısınması, fren hidroliği uyarısı veya yakıt sistemi hatası nedeniyle duran araçlar için 0543 604 45 99 hattına ulaşmanız yeterlidir. Aracınız Bakırköy, Basın Ekspres, Maslak veya İstanbul genelindeki yetkili servise sabit fiyat teyidiyle ulaştırılır.',
+          'Sinan Erdem Spor Salonu etkinlik çıkışları, Ataköy Olimpiyatevi kavşağı, Bakırköy-Ataköy köprülü geçişi ve E-5 yan yol kollarında yoğun dur-kalk trafiği yaşanır. Bu kesimde soğutma suyu kaçağı, şanzıman ısınması, fren hidroliği uyarısı veya yakıt sistemi hatası nedeniyle duran araçlar için 0507 486 78 95 hattına ulaşmanız yeterlidir. Aracınız Bakırköy, Basın Ekspres, Maslak veya İstanbul genelindeki yetkili servise sabit fiyat teyidiyle ulaştırılır.',
           'Araç içi kamera, vale teslimatı, sıfır kilometre bayi aktarımı veya sigorta/kurumsal şirketine sunulacak görsel kayıt hassasiyeti bulunan müşterilerimiz için yükleme ve indirme aşamaları eksiksiz fotoğraflanarak paylaşılır. Teslim noktasında aracın çevresi birlikte kontrol edilerek servis danışmanına ya da vekilinize resmi teslimat yapılır.'
         ]
       }
@@ -388,7 +388,7 @@ module.exports = [
     fieldPhoto: 'saha-ferrari-bulut',
     fieldCaption: 'Florya sahil yolu üzerinde akü ve elektrik arızası yaşayan SUV aracın tekerlekten sabitlenerek taşınması.',
     metaTitle: 'Florya & Yeşilköy Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Florya ve Yeşilköy çekici: Aqua Florya, Şenlikköy, Basınköy, Yeşilköy Sahil ve E-5 Florya kavşağında 7/24 profesyonel oto kurtarma. 0543 604 45 99.',
+    metaDescription: 'Florya ve Yeşilköy çekici: Aqua Florya, Şenlikköy, Basınköy, Yeşilköy Sahil ve E-5 Florya kavşağında 7/24 profesyonel oto kurtarma. 0507 486 78 95.',
     shortDesc: 'Florya sahil, Yeşilköy Marina, Aqua Florya ve Şenlikköy hattında güvenli oto kurtarıcı.',
     arteries: [
       'Aqua Florya & İstanbul Akvaryum',
@@ -409,7 +409,7 @@ module.exports = [
         h2: 'Yeşilköy Marina, Yeşilyurt ve Eski Havalimanı Bağlantı Yolları',
         paragraphs: [
           'Yeşilköy merkez, İstasyon Caddesi, Demiryolu Caddesi, Çiroz sahili, Yeşilköy Sahil Parkı ve Yeşilyurt sokakları ağaçlı dar bulvarları ve tek yönlü kavşaklarıyla dikkatli sürüş ve hassas çekici manevrası gerektirir. Atatürk Havalimanı Millet Bahçesi, Dünya Ticaret Merkezi çevresi ile eski terminal bağlantı yollarında ise uzun, hızlı ve gece saatlerinde tenha kalan virajlar bulunur. Bu kesimde gece arıza yapan sürücüler için hızlı intikal ve net iletişim önceliğimizdir; ekip yola çıktığı anda şoförümüz doğrudan sizi arayarak tam yaklaşma dakikasını paylaşır.',
-          '0543 604 45 99 numarasını aradığınızda WhatsApp üzerinden canlı konum paylaşımı alabilir, çekici aracın bölgeye yaklaşma süresini adım adım takip edebilirsiniz. Gece karanlığında orman kenarı veya sahil parkı çevresinde beklerken aracınız akü takviyesiyle yürüyebilecek durumdaysa anında yerinde müdahale yapılır; servise gitmesi gerekiyorsa güvenle yüklenir. Yeşilköy tren istasyonu geçidi ile Florya sahil bulvarı arasındaki dar dönüşlerde kısa şasili araçlarımızla trafik aksamadan müdahale edilir.'
+          '0507 486 78 95 numarasını aradığınızda WhatsApp üzerinden canlı konum paylaşımı alabilir, çekici aracın bölgeye yaklaşma süresini adım adım takip edebilirsiniz. Gece karanlığında orman kenarı veya sahil parkı çevresinde beklerken aracınız akü takviyesiyle yürüyebilecek durumdaysa anında yerinde müdahale yapılır; servise gitmesi gerekiyorsa güvenle yüklenir. Yeşilköy tren istasyonu geçidi ile Florya sahil bulvarı arasındaki dar dönüşlerde kısa şasili araçlarımızla trafik aksamadan müdahale edilir.'
         ]
       },
       {
@@ -463,7 +463,7 @@ module.exports = [
     fieldPhoto: 'saha-passat-gece',
     fieldCaption: 'Bahçelievler Adnan Kahveci Bulvarı üzerinde sabah saatlerinde akü gerilim kontrolü ve yerinde destek çalışması.',
     metaTitle: 'Bahçelievler Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Bahçelievler çekici ve yol yardım: Talatpaşa, Adnan Kahveci, Yayla, Haznedar, Soğanlı ve Metroport çevresinde 7/24 hızlı oto kurtarma. 0543 604 45 99.',
+    metaDescription: 'Bahçelievler çekici ve yol yardım: Talatpaşa, Adnan Kahveci, Yayla, Haznedar, Soğanlı ve Metroport çevresinde 7/24 hızlı oto kurtarma. 0507 486 78 95.',
     shortDesc: 'Yayla, Haznedar, Talatpaşa ve Adnan Kahveci aksında dar sokak uyumlu hızlı oto çekici.',
     arteries: [
       'Talatpaşa & Adnan Kahveci Bulvarları',
@@ -483,7 +483,7 @@ module.exports = [
       {
         h2: 'Talatpaşa, Adnan Kahveci ve Metroport E-5 Aksında Acil Müdahale',
         paragraphs: [
-          'Adnan Kahveci Bulvarı, Talatpaşa Caddesi, Ömür Plaza önü ve Metroport AVM çevresi hem ilçe içi ulaşımın hem de E-5 İncirli-Şirinevler bağlantısının ana damarlarını oluşturur. Bölgedeki Memorial ve Medical Park hastanelerinin acil girişlerine giden güzergahlarda kalan araçlar için saniyeler önemlidir. Sabah işe gidiş saatlerinde yaşanan akü çökmesi, marş motoru arızası veya triger kayışı kopması gibi durumlarda 0543 604 45 99 üzerinden en yakın saha aracımız anında yönlendirilir ve emniyet şeridi ikazlarıyla güvenli çalışma alanı oluşturulur.',
+          'Adnan Kahveci Bulvarı, Talatpaşa Caddesi, Ömür Plaza önü ve Metroport AVM çevresi hem ilçe içi ulaşımın hem de E-5 İncirli-Şirinevler bağlantısının ana damarlarını oluşturur. Bölgedeki Memorial ve Medical Park hastanelerinin acil girişlerine giden güzergahlarda kalan araçlar için saniyeler önemlidir. Sabah işe gidiş saatlerinde yaşanan akü çökmesi, marş motoru arızası veya triger kayışı kopması gibi durumlarda 0507 486 78 95 üzerinden en yakın saha aracımız anında yönlendirilir ve emniyet şeridi ikazlarıyla güvenli çalışma alanı oluşturulur.',
           'Binek otomobillerde en sık yapılan hata, mekanik arıza şüphesi varken aracı vurdurarak ya da başka bir araçla halat bağlayıp çekerek çalıştırmaya zorlamaktır. Özellikle otomatik ve turbo beslemeli yeni nesil motorlarda bu girişim ciddi hasara yol açar. Ekibimiz önce arızanın yerinde akü takviyesi veya lastik değişimi ile çözülüp çözülemeyeceğini değerlendirir, mekanik risk varsa aracı doğrudan kayar kasaya alır. Böylece küçük bir sensör veya pompa arızasının şanzıman masrafına dönüşmesi engellenir.'
         ]
       },
@@ -538,7 +538,7 @@ module.exports = [
     fieldPhoto: 'vitrin-sprinter-siyah',
     fieldCaption: 'Basın Ekspres Yolu Yenibosna bağlantı kolunda lastik arızası sonrası güvenli yükleme hazırlığı.',
     metaTitle: 'Yenibosna & Şirinevler Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Yenibosna ve Şirinevler çekici: Basın Ekspres güney çıkışı, Kuyumcukent, Starcity ve E-5 metrobüs hattında 7/24 hızlı oto kurtarıcı. 0543 604 45 99.',
+    metaDescription: 'Yenibosna ve Şirinevler çekici: Basın Ekspres güney çıkışı, Kuyumcukent, Starcity ve E-5 metrobüs hattında 7/24 hızlı oto kurtarıcı. 0507 486 78 95.',
     shortDesc: 'Basın Ekspres güney girişi, Kuyumcukent, Şirinevler E-5 ve sanayi hattında 7/24 kurtarıcı.',
     arteries: [
       'Basın Ekspres Yolu Güney Girişi',
@@ -565,7 +565,7 @@ module.exports = [
       {
         h2: 'Yenibosna Sanayi, Zafer ve Fevzi Çakmak Ticari Hatlarında 7/24 Destek',
         paragraphs: [
-          'Zafer, Fevzi Çakmak, Mimar Sinan Caddesi, Yıldırım Beyazıt Caddesi ve Yenibosna Merkez mahalleleri hem yoğun konut hem de dağıtım depoları ile küçük ölçekli imalat atölyelerini barındırır. Gün içinde yük taşıyan panelvan, kamyonet ve soğutuculu dağıtım araçlarında yaşanan aks, debriyaj, şaft veya elektrik arızaları iş akışını doğrudan aksatır. 0543 604 45 99 hattına gelen ticari çağrılarda araç dingil açıklığı ve tahmini yük ağırlığı sorularak uygun tonajda kurtarıcı sevk edilir.',
+          'Zafer, Fevzi Çakmak, Mimar Sinan Caddesi, Yıldırım Beyazıt Caddesi ve Yenibosna Merkez mahalleleri hem yoğun konut hem de dağıtım depoları ile küçük ölçekli imalat atölyelerini barındırır. Gün içinde yük taşıyan panelvan, kamyonet ve soğutuculu dağıtım araçlarında yaşanan aks, debriyaj, şaft veya elektrik arızaları iş akışını doğrudan aksatır. 0507 486 78 95 hattına gelen ticari çağrılarda araç dingil açıklığı ve tahmini yük ağırlığı sorularak uygun tonajda kurtarıcı sevk edilir.',
           'Doğu Sanayi Sitesi içindeki kaporta, motor rektifiye, şanzıman ve oto elektrik ustalarına bırakılacak araçlar dar blok aralarında manevra kabiliyeti yüksek platformlarımızla dükkan lifinin önüne kadar indirilir. Yükleme sırasında arka tampon, egzoz hattı ve şasi bağlantı noktaları titizlikle korunur; tekerlekler kilitliyse rulmanlı kaydırma aparatları devreye alınır.'
         ]
       },
@@ -613,7 +613,7 @@ module.exports = [
     fieldPhoto: 'vitrin-panelvan-garaj',
     fieldCaption: 'Merter Tekstil Merkezi bağlantı sokağında yükleme sonrası sabitlenen hafif ticari panelvan.',
     metaTitle: 'Güngören & Merter Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Güngören ve Merter çekici: Merter Tekstil Merkezi, Keresteciler, Kale Center ve tramvay hattında 7/24 binek ve ticari kurtarıcı. 0543 604 45 99.',
+    metaDescription: 'Güngören ve Merter çekici: Merter Tekstil Merkezi, Keresteciler, Kale Center ve tramvay hattında 7/24 binek ve ticari kurtarıcı. 0507 486 78 95.',
     shortDesc: 'Merter Tekstil, Keresteciler Sitesi ve Güngören merkezde ticari ve binek oto kurtarma.',
     arteries: [
       'Merter Tekstil Merkezi & Nadide Sk.',
@@ -633,7 +633,7 @@ module.exports = [
       {
         h2: 'Güngören Tramvay Hattı, Kale Center ve Ali Rıza Gürcan Caddesi',
         paragraphs: [
-          'Güngören merkez, Akıncılar, Mareşal Çakmak, Haznedar sınırı ve Güven mahallelerinden geçen tramvay hattı ile Ali Rıza Gürcan Caddesi, dar şerit yapısı sebebiyle arızalı bir aracın bekletilemeyeceği güzergahlardır. Ray hattı kenarında stop eden bir binek otomobil tramvay seferlerini aksatmadan kaldırılmalıdır. 0543 604 45 99 hattına ulaşan acil çağrılarda bölgeye en yakın kurtarıcımız hızla yönlendirilir ve tek şerit düzeninde güvenli yükleme tamamlanır. Trafik zabıtası veya tramvay akışı aksamadan kısa sürede şerit yeniden açılır.',
+          'Güngören merkez, Akıncılar, Mareşal Çakmak, Haznedar sınırı ve Güven mahallelerinden geçen tramvay hattı ile Ali Rıza Gürcan Caddesi, dar şerit yapısı sebebiyle arızalı bir aracın bekletilemeyeceği güzergahlardır. Ray hattı kenarında stop eden bir binek otomobil tramvay seferlerini aksatmadan kaldırılmalıdır. 0507 486 78 95 hattına ulaşan acil çağrılarda bölgeye en yakın kurtarıcımız hızla yönlendirilir ve tek şerit düzeninde güvenli yükleme tamamlanır. Trafik zabıtası veya tramvay akışı aksamadan kısa sürede şerit yeniden açılır.',
           'Kale Center AVM, Merter Platform ve çevresindeki iş hanlarının kapalı otoparklarında yaşanan akü boşalması veya elektronik vites kilitlenmesi vakalarında ise alçak tavan uyumlu araçlarımız devreye girer. Aracınız yürüyebilir durumdaysa akü takviyesiyle hemen hareket ettirilir; tamir gerektiriyorsa yetkili veya özel servise sevk edilir. Yükleme sırasında otomatik şanzıman kilidi kapalı kalan araçlarda rulmanlı tekerlek kızakları kullanılarak aktarma grubu zorlanmadan açık alana çıkış tamamlanır.'
         ]
       },
@@ -688,7 +688,7 @@ module.exports = [
     fieldPhoto: 'vitrin-kamyonet-frigo',
     fieldCaption: 'Bayrampaşa O-3 Hal Yolu bağlantısında gece saatlerinde ışıklı güvenlik önlemiyle yapılan çekici yüklemesi.',
     metaTitle: 'Bayrampaşa Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Bayrampaşa çekici ve yol yardım: Forum İstanbul, Sebze Hali, Mega Center, O-3 bağlantısı ve Sağmalcılar hattında 7/24 oto kurtarıcı. 0543 604 45 99.',
+    metaDescription: 'Bayrampaşa çekici ve yol yardım: Forum İstanbul, Sebze Hali, Mega Center, O-3 bağlantısı ve Sağmalcılar hattında 7/24 oto kurtarıcı. 0507 486 78 95.',
     shortDesc: 'Forum İstanbul dev otoparkları, Sebze Hali, Mega Center ve O-3 bağlantısında 7/24 kurtarıcı.',
     arteries: [
       'Forum İstanbul AVM Otoparkları',
@@ -723,7 +723,7 @@ module.exports = [
         h2: 'Kaza Sonrası Kurtarma, Sabit Fiyat ve İstanbul İçi Transferler',
         paragraphs: [
           'Demirkapı-Sağmalcılar köprüsü, Bayrampaşa Metro çevresi ve O-3 katılım şeritlerinde yaşanan hasarlı kazalarda ön takımı dağılmış, direksiyon kilidi kapanmış veya tekerleği kilitlenmiş araçlar ahtapot vinçli ya da kızaklı kurtarıcılarla gövdeye ek zarar vermeden alınır. Otoyol bağlantısındaki yüksek hızlı trafikte önce güçlü tepe lambaları ve reflektör konilerle emniyetli çalışma tamponu oluşturulur.',
-          '0543 604 45 99 numarasından ulaştığınızda aracınızın sınıfı, konumu, tekerlek durumu ve hedef servis bilgisine göre şeffaf tek fiyat sunulur. Bayrampaşa çıkışlı olarak Topkapı Sanayi, Rami, İkitelli OSB, Anadolu Yakası yetkili servisleri veya şehir dışı noktalara 7/24 sigortalı ve tutanaklı teslimat gerçekleştiriyoruz.'
+          '0507 486 78 95 numarasından ulaştığınızda aracınızın sınıfı, konumu, tekerlek durumu ve hedef servis bilgisine göre şeffaf tek fiyat sunulur. Bayrampaşa çıkışlı olarak Topkapı Sanayi, Rami, İkitelli OSB, Anadolu Yakası yetkili servisleri veya şehir dışı noktalara 7/24 sigortalı ve tutanaklı teslimat gerçekleştiriyoruz.'
         ]
       }
     ],
@@ -763,7 +763,7 @@ module.exports = [
     fieldPhoto: 'ek-bayrampasa-transit',
     fieldCaption: 'Esenler O-3 bağlantı istasyonu çıkışında uzun yol hazırlığındaki aracın kayar kasaya sabitlenmesi.',
     metaTitle: 'Esenler Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Esenler çekici ve oto kurtarma: Büyük İstanbul Otogarı, Tekstilkent, Giyimkent, Atışalanı ve O-3 hattında 7/24 hızlı yol yardımı. 0543 604 45 99.',
+    metaDescription: 'Esenler çekici ve oto kurtarma: Büyük İstanbul Otogarı, Tekstilkent, Giyimkent, Atışalanı ve O-3 hattında 7/24 hızlı yol yardımı. 0507 486 78 95.',
     shortDesc: 'Esenler Otogarı, Tekstilkent, Giyimkent ve O-3 bağlantı yolunda 7/24 çekici ve transfer.',
     arteries: [
       'Büyük İstanbul (Esenler) Otogarı',
@@ -777,7 +777,7 @@ module.exports = [
         h2: 'Büyük İstanbul Otogarı ve O-3 Bağlantısında Acil Yol Yardımı',
         paragraphs: [
           '15 Temmuz Demokrasi Otogarı çevresi ile O-3 bağlantı yolu, yalnızca Esenler trafiğini değil şehirlerarası seyahat eden binlerce yolcunun geçişini de üstlenir. Otogar giriş-çıkış rampalarında, alt kat otoparklarında veya otoyol katılım şeritlerinde hararet yapan, şanzıman uyarısı veren ya da lastiği patlayan otomobiller hızlı tahliye gerektirir. 7/24 Oto Kurtarıcı ekipleri otogar gişeleri ve döner kavşakların karmaşık yapısına hakim olduğundan, sürücüleri bekletmeden doğrudan doğru peron çıkışına ulaşır.',
-          'Şehir dışından İstanbul içine henüz giriş yapmış ve bölgeyi tanımayan araç sahipleri için güvenilir yönlendirme büyük kolaylık sağlar. 0543 604 45 99 hattına ulaştığınızda aracınızın durumunu netleştiriyor, dilerseniz İstanbul içindeki güvenilir servislere, dilerseniz şehirlerarası çekici hizmetimizle kendi şehrinize kadar sabit fiyatlı taşıma organize ediyoruz. Otogar alt kat otoparkındaki düşük tavanlı geçişler için özel kısa profilli kurtarıcılarımızı yönlendirerek bariyer ve tavan borularına temas riskini sıfıra indiriyoruz.'
+          'Şehir dışından İstanbul içine henüz giriş yapmış ve bölgeyi tanımayan araç sahipleri için güvenilir yönlendirme büyük kolaylık sağlar. 0507 486 78 95 hattına ulaştığınızda aracınızın durumunu netleştiriyor, dilerseniz İstanbul içindeki güvenilir servislere, dilerseniz şehirlerarası çekici hizmetimizle kendi şehrinize kadar sabit fiyatlı taşıma organize ediyoruz. Otogar alt kat otoparkındaki düşük tavanlı geçişler için özel kısa profilli kurtarıcılarımızı yönlendirerek bariyer ve tavan borularına temas riskini sıfıra indiriyoruz.'
         ]
       },
       {
@@ -838,7 +838,7 @@ module.exports = [
     fieldPhoto: 'vitrin-panelvan-garaj',
     fieldCaption: 'Bağcılar TEM bağlantı yolunda hasarlı kaza sonrası ahtapot vinç desteğiyle güvenli kurtarma işlemi.',
     metaTitle: 'Bağcılar Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Bağcılar çekici ve oto kurtarma: Bağcılar Oto Center, Kirazlı, Göztepe, Medipol Hastanesi ve TEM kavşağında 7/24 güvenilir kurtarıcı. 0543 604 45 99.',
+    metaDescription: 'Bağcılar çekici ve oto kurtarma: Bağcılar Oto Center, Kirazlı, Göztepe, Medipol Hastanesi ve TEM kavşağında 7/24 güvenilir kurtarıcı. 0507 486 78 95.',
     shortDesc: 'Bağcılar Oto Center, Kirazlı, Medipol çevresi ve TEM bağlantısında 7/24 oto kurtarma.',
     arteries: [
       'Bağcılar Oto Center Galeriler Sitesi',
@@ -873,7 +873,7 @@ module.exports = [
         h2: 'Bağcılar Ticari Panelvan Desteği ve 7/24 Sabit Fiyat Süreci',
         paragraphs: [
           'İlçe genelindeki tekstil atölyeleri, kargo aktarma merkezleri ve dağıtım depolarına çalışan panelvan ile hafif kamyonetlerde ağır yük altında debriyaj, şaft, aks veya elektrik arızası yaşandığında yüksek taşıma sınıfındaki kurtarıcılarımız devreye girer. Uzun şasili ticari araçlar dengeli ağırlık dağılımı ve arka tampon korumasıyla hidrolik platforma alınır; yol boyunca yük kaymasına karşı dört noktadan gergi kayışıyla bağlanır.',
-          '0543 604 45 99 hattına gelen her çağrıda önce akü bitmesi veya yedek lastik değişimi gibi yerinde giderilebilecek arızalar sorgulanır. Çekim gerektiğinde Bağcılar içi, Güngören, İkitelli OSB, Topkapı Sanayi veya şehir genelindeki hedef adresinize göre işlem başlamadan sabit fiyat onayı verilir ve araç resmi teslim tutanağıyla eksiksiz teslim edilir.'
+          '0507 486 78 95 hattına gelen her çağrıda önce akü bitmesi veya yedek lastik değişimi gibi yerinde giderilebilecek arızalar sorgulanır. Çekim gerektiğinde Bağcılar içi, Güngören, İkitelli OSB, Topkapı Sanayi veya şehir genelindeki hedef adresinize göre işlem başlamadan sabit fiyat onayı verilir ve araç resmi teslim tutanağıyla eksiksiz teslim edilir.'
         ]
       }
     ],
@@ -913,7 +913,7 @@ module.exports = [
     fieldPhoto: 'vitrin-mobilya-kamyon',
     fieldCaption: 'Mahmutbey Gişeleri sonrası TEM emniyet şeridinde reflektörlü şerit güvenliğiyle yüklenen binek otomobil.',
     metaTitle: 'Mahmutbey & Güneşli Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Mahmutbey ve Güneşli çekici: Mahmutbey Gişeleri, Basın Ekspres kuzey aksı, Mall of İstanbul ve İSTOÇ hattında 7/24 otoyol kurtarıcı. 0543 604 45 99.',
+    metaDescription: 'Mahmutbey ve Güneşli çekici: Mahmutbey Gişeleri, Basın Ekspres kuzey aksı, Mall of İstanbul ve İSTOÇ hattında 7/24 otoyol kurtarıcı. 0507 486 78 95.',
     shortDesc: 'Mahmutbey Gişeleri, Basın Ekspres kuzey aksı, Mall of İstanbul ve Güneşli hattında 7/24 kurtarıcı.',
     arteries: [
       'Mahmutbey Gişeleri & TEM Otoyolu',
@@ -947,7 +947,7 @@ module.exports = [
       {
         h2: 'Gece Otoyol Yol Yardımı ve Şehirlerarası Sabit Fiyatlı Sevk',
         paragraphs: [
-          'Gece saatlerinde Mahmutbey gişe geçişinde, TEM kuzey-güney bağlantılarında veya Güneşli yan yollarında lastik yarığı, akü çökmesi, yakıt tükenmesi ya da hasarlı kaza yaşayan sürücüler için 0543 604 45 99 hattımız kesintisiz açıktır. Yedek lastiği olmayan yeni nesil araçlarda sürücüyü emniyet şeridinde bekletmeden kayar kasaya alıp en yakın açık lastikçiye hızlı aktarım sağlanır.',
+          'Gece saatlerinde Mahmutbey gişe geçişinde, TEM kuzey-güney bağlantılarında veya Güneşli yan yollarında lastik yarığı, akü çökmesi, yakıt tükenmesi ya da hasarlı kaza yaşayan sürücüler için 0507 486 78 95 hattımız kesintisiz açıktır. Yedek lastiği olmayan yeni nesil araçlarda sürücüyü emniyet şeridinde bekletmeden kayar kasaya alıp en yakın açık lastikçiye hızlı aktarım sağlanır.',
           'Konumunuzu, araç sınıfınızı ve hedef adresinizi paylaştığınızda kesin ücret telefon görüşmesinde anında bildirilir. İkitelli OSB servislerine, Bağcılar sanayi ustalarına, Anadolu Yakası ilçelerine veya Edirne, Tekirdağ, Kocaeli ve Bursa dahil şehir dışı illere önceden teyit edilmiş sabit fiyat garantisiyle sarsıntısız ve sigortalı taşıma sağlıyoruz.'
         ]
       }

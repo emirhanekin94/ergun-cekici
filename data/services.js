@@ -48,7 +48,7 @@ module.exports = [
       {
         h2: 'Şeffaf Çekici Ücretlendirmesi ve Kurumsal Belgelendirme',
         paragraphs: [
-          'Sürücülerin yolda kaldığında en çok çekindiği konu, araç yüklendikten sonra ortaya çıkan sürpriz ek masraflardır. 0543 604 45 99 hattımızı aradığınızda bulunduğunuz nokta, gidilecek hedef adres, aracın segmenti ve tekerleklerin dönüp dönmediği sorulur. Bu dört parametreye göre tek ve net bir taşıma bedeli belirlenir; yolda ekstra bekleme veya mesafe değişikliği talep edilmediği sürece telefonda konuşulan tutar kesin olarak korunur.',
+          'Sürücülerin yolda kaldığında en çok çekindiği konu, araç yüklendikten sonra ortaya çıkan sürpriz ek masraflardır. 0507 486 78 95 hattımızı aradığınızda bulunduğunuz nokta, gidilecek hedef adres, aracın segmenti ve tekerleklerin dönüp dönmediği sorulur. Bu dört parametreye göre tek ve net bir taşıma bedeli belirlenir; yolda ekstra bekleme veya mesafe değişikliği talep edilmediği sürece telefonda konuşulan tutar kesin olarak korunur.',
           'Ödeme sırasında nakit, havale veya araçlarımızda bulunan mobil POS cihazı aracılığıyla kredi kartı seçeneklerini kullanabilirsiniz. kurumsal poliçenizde yol yardım geri ödeme teminatı bulunuyorsa veya şirket filonuza ait bir aracı taşıtıyorsanız, vergi bilgilerinize düzenlenmiş resmi fatura ve taşıma makbuzu anında tarafınıza iletilir.'
         ]
       }
@@ -56,7 +56,7 @@ module.exports = [
     steps: [
       {
         title: 'Konum ve Arıza Tespiti',
-        desc: '0543 604 45 99 üzerinden aracınızın modelini, vites durumunu ve WhatsApp konumunuzu paylaşın.'
+        desc: '0507 486 78 95 üzerinden aracınızın modelini, vites durumunu ve WhatsApp konumunuzu paylaşın.'
       },
       {
         title: 'Sabit Fiyat Teyidi ve Sevk',
@@ -152,7 +152,7 @@ module.exports = [
     steps: [
       {
         title: 'Güvenlik ve Fotoğraflı Durum Bildirimi',
-        desc: 'Yolcuları bariyer arkasına aldıktan sonra 0543 604 45 99 hattına konum ve kaza açısı fotoğraflarını iletin.'
+        desc: 'Yolcuları bariyer arkasına aldıktan sonra 0507 486 78 95 hattına konum ve kaza açısı fotoğraflarını iletin.'
       },
       {
         title: 'Doğru Ekipman Seçimi ve Çıkış',
@@ -248,7 +248,7 @@ module.exports = [
     steps: [
       {
         title: 'Tavan Yüksekliği ve Kat Bilgisi',
-        desc: 'Otopark giriş yüksekliğini, bulunduğunuz eksi katı ve aracın park pozisyonunu 0543 604 45 99’a bildirin.'
+        desc: 'Otopark giriş yüksekliğini, bulunduğunuz eksi katı ve aracın park pozisyonunu 0507 486 78 95’a bildirin.'
       },
       {
         title: 'Alçak Tavan Kurtarıcı Girişi',
@@ -336,7 +336,7 @@ module.exports = [
         h2: 'Ahtapot Çekici Ücretlendirmesi Nasıl Belirlenir?',
         paragraphs: [
           'Ahtapot çekici, üzerinde yüksek basınçlı hidrolik vinç bomu, stabilizatör sistemi ve özel taşıma aparatları barındıran üst segment bir kurtarma aracıdır. Bu nedenle standart kayar kasa çekimine kıyasla operasyon maliyeti araç sınıfı ve kaldırma zorluğuna göre şekillenir. Aracın ağırlığı (sedan, ağır SUV veya hafif ticari), bulunduğu sokağın yanaşma açısı ve gidilecek servis kilometresi net fiyatı belirleyen temel kriterlerdir.',
-          '0543 604 45 99 numaramıza WhatsApp üzerinden aracın park edildiği açıdan iki fotoğraf gönderdiğinizde, ahtapot gerekip gerekmediğini dürüstçe değerlendiririz. Eğer daha ekonomik olan kayar kasa ve tekerlek pateni yöntemiyle sorunsuz yükleme mümkünse sizi gereksiz maliyete sokmadan uygun aracı yönlendiririz.',
+          '0507 486 78 95 numaramıza WhatsApp üzerinden aracın park edildiği açıdan iki fotoğraf gönderdiğinizde, ahtapot gerekip gerekmediğini dürüstçe değerlendiririz. Eğer daha ekonomik olan kayar kasa ve tekerlek pateni yöntemiyle sorunsuz yükleme mümkünse sizi gereksiz maliyete sokmadan uygun aracı yönlendiririz.',
           'Onaylanan sabit ücret dışında yükleme veya indirme noktasında ilave aparat bedeli gibi beklenmedik farklar talep edilmez. Operasyon sonunda nakit, havale veya mobil POS seçenekleriyle ödemenizi tamamlayıp fatura talebinde bulunabilirsiniz.'
         ]
       }
@@ -439,7 +439,7 @@ module.exports = [
     steps: [
       {
         title: 'Arıza Belirtilerinin Paylaşılması',
-        desc: 'Gösterge ışıklarının durumu, marş sesi ve araç modelinizi 0543 604 45 99 hattına bildirin.'
+        desc: 'Gösterge ışıklarının durumu, marş sesi ve araç modelinizi 0507 486 78 95 hattına bildirin.'
       },
       {
         title: 'Hızlı Mobil Ekip Sevk Edilmesi',
@@ -535,7 +535,7 @@ module.exports = [
     steps: [
       {
         title: 'Lastik ve Stepne Durumu Bildirimi',
-        desc: '0543 604 45 99’u arayıp lastiğin hasarını, aracınızda stepne ve şifreli bijon adaptörü olup olmadığını paylaşın.'
+        desc: '0507 486 78 95’u arayıp lastiğin hasarını, aracınızda stepne ve şifreli bijon adaptörü olup olmadığını paylaşın.'
       },
       {
         title: 'Güvenli Bekleme ve Ekip Çıkışı',
@@ -623,7 +623,7 @@ module.exports = [
         h2: 'Motosiklet Çekici Fiyatı Nasıl Hesaplanır?',
         paragraphs: [
           'Motosiklet taşıma ücretleri; motosikletin ağırlık ve boyut sınıfı (50-150 cc scooter, orta segment naked/enduro veya 300 kg üzeri ağır touring/cruiser), alınacak nokta ile teslim noktası arasındaki mesafe ve tekerleklerin serbestçe dönüp dönmediğine göre şeffafça belirlenir. İki motosikletin aynı noktadan aynı servise taşınması gibi durumlarda paket avantajı sunulur.',
-          '0543 604 45 99 hattımızdan marka-model ve konum bilgisi paylaştığınızda size net fiyat ve varış saati verilir. İsterseniz sürücü kabininde motosikletinizle birlikte servise kadar yolculuk edebilir, kask ve ekipmanlarınızı güvenle yanınızda taşıyabilirsiniz.',
+          '0507 486 78 95 hattımızdan marka-model ve konum bilgisi paylaştığınızda size net fiyat ve varış saati verilir. İsterseniz sürücü kabininde motosikletinizle birlikte servise kadar yolculuk edebilir, kask ve ekipmanlarınızı güvenle yanınızda taşıyabilirsiniz.',
           'Özellikle gece geç saatlerde köprü bağlantılarında, sahil yolunda veya otoyol emniyet şeridinde arıza yapan motosiklet sürücüleri için görünürlük son derece kritiktir. Motosiklet çağrılarına öncelikli çıkış yaparak sürücüyü rüzgar, yağmur ve trafik riskinden en kısa sürede kurtarıyor, güvenle ustasına veya evine ulaştırıyoruz.'
         ]
       }
@@ -631,7 +631,7 @@ module.exports = [
     steps: [
       {
         title: 'Motosiklet Modeli ve Konum Paylaşımı',
-        desc: 'Motosikletinizin modelini, arıza/kaza durumunu ve konumunuzu 0543 604 45 99 hattına bildirin.'
+        desc: 'Motosikletinizin modelini, arıza/kaza durumunu ve konumunuzu 0507 486 78 95 hattına bildirin.'
       },
       {
         title: 'Aparatlı Ekip Yönlendirmesi',
@@ -718,7 +718,7 @@ module.exports = [
       {
         h2: 'Filo Yöneticileri İçin Şeffaf Fiyat ve Kurumsal Faturalandırma',
         paragraphs: [
-          'Kurumsal işletmeler ve kargo acenteleri için yolda kalan her araç doğrudan iş kaybı demektir. 0543 604 45 99 hattımızı arayan filo sorumlusu veya sürücüden aracın şasi uzunluğu (kısa, orta, uzun veya ekstra uzun), yüklü olup olmadığı ve hedef servis bilgisi alınır. Anında net ücret onaylanır ve uygun tonajlı araç zaman kaybetmeden sevk edilir.',
+          'Kurumsal işletmeler ve kargo acenteleri için yolda kalan her araç doğrudan iş kaybı demektir. 0507 486 78 95 hattımızı arayan filo sorumlusu veya sürücüden aracın şasi uzunluğu (kısa, orta, uzun veya ekstra uzun), yüklü olup olmadığı ve hedef servis bilgisi alınır. Anında net ücret onaylanır ve uygun tonajlı araç zaman kaybetmeden sevk edilir.',
           'Ödemeler şirket kredi kartıyla araç başındaki mobil POS üzerinden ya da kurumsal havale/EFT ile yapılabilir. Her operasyon sonrası şirket unvanınıza ve vergi numaranıza kesilmiş resmi fatura dijital ortamda muhasebe biriminize iletilir.',
           'Düzenli ticari araç trafiğine sahip lojistik, catering, medikal dağıtım ve teknik servis firmalarına tek telefonla öncelikli yönlendirme ve dönemsel sabit tarife desteği sunuyoruz. Böylece filonuzdaki herhangi bir araç arızalandığında operatör aramakla vakit kaybetmezsiniz.'
         ]
@@ -814,7 +814,7 @@ module.exports = [
         h2: 'Hasarsız Taşıma ve Şeffaf Fiyatlandırma Kriterleri',
         paragraphs: [
           'Yüksek değerli araç sahipleri için güven yalnızca operatör tecrübesiyle değil, hukuki güvenceyle de desteklenmelidir. Taşıma sürecimiz, yükleme anından tekerleklerin hedef zemine inmesine kadar güvenli taşıma ve taşıyıcı sorumluluk sigortası kapsamında yürütülür. İstenildiği takdirde poliçe bilgileri operasyon öncesinde paylaşılır.',
-          'VIP ve elektrikli araç taşıma ücreti; uzatma rampa gereksinimi, taşıma modu kilidi olup olmaması, mesafe ve randevulu bekleme süresine göre 0543 604 45 99 hattımızdan net olarak hesaplanır. Aracınızın değerine yakışan özenli hizmet, şeffaf ve sabit fiyat prensibiyle sunulur.',
+          'VIP ve elektrikli araç taşıma ücreti; uzatma rampa gereksinimi, taşıma modu kilidi olup olmaması, mesafe ve randevulu bekleme süresine göre 0507 486 78 95 hattımızdan net olarak hesaplanır. Aracınızın değerine yakışan özenli hizmet, şeffaf ve sabit fiyat prensibiyle sunulur.',
           'Klasik ve koleksiyonluk otomobillerin ekspertiz merkezine, fuar alanına veya restorasyon atölyesine taşınmasında da aynı sıfır temas protokolü uygulanır. Dilerseniz yükleme ve indirme saatlerini takviminize göre önceden planlayarak gün içinde hiçbir aksama yaşamadan randevulu VIP transfer gerçekleştirebilirsiniz.'
         ]
       }
@@ -909,7 +909,7 @@ module.exports = [
       {
         h2: 'Kilometre, Köprü ve Otoyol Geçişlerinde Net Fiyatlandırma',
         paragraphs: [
-          'Şehirlerarası oto taşıma fiyatlarında en çok kafa karıştıran konu otoyol, köprü, feribot ve HGS ücretlerinin fiyata dahil olup olmadığıdır. 7/24 Oto Kurtarıcı olarak 0543 604 45 99 hattından teklif verirken güzergah uzunluğu, araç segmenti (binek, SUV, ticari veya arızalı/kazalı durum) ve kullanılacak otoyol/köprü maliyetlerini tek bir toplam rakamda birleştiririz.',
+          'Şehirlerarası oto taşıma fiyatlarında en çok kafa karıştıran konu otoyol, köprü, feribot ve HGS ücretlerinin fiyata dahil olup olmadığıdır. 7/24 Oto Kurtarıcı olarak 0507 486 78 95 hattından teklif verirken güzergah uzunluğu, araç segmenti (binek, SUV, ticari veya arızalı/kazalı durum) ve kullanılacak otoyol/köprü maliyetlerini tek bir toplam rakamda birleştiririz.',
           'Yolculuk bitiminde yakıt farkı, gece geçişi veya ek köprü ücreti gibi beklenmedik taleplerle karşılaşmazsınız. Kurumsal filo transferleri, galeri sevkiyatları ve bireysel taşımalar için faturalı ve sözleşmeli çalışma prensibimiz kesintisiz uygulanır.',
           'Şehirlerarası taşıma taleplerinde ödemeyi yükleme ve teslimat aşamasına göre sözleşmede belirtilen biçimde havale, EFT veya kredi kartıyla gerçekleştirebilirsiniz. Uzun yola çıkacak tüm taşıyıcı araçlarımızın periyodik bakım, takograf ve hidrolik platform kontrolleri sefer öncesinde eksiksiz tamamlanır.'
         ]
@@ -918,7 +918,7 @@ module.exports = [
     steps: [
       {
         title: 'Güzergah, Tarih ve Araç Bilgisi',
-        desc: 'Alınacak ve bırakılacak il-ilçe, araç modeli ile yürür/arızalı durumunu 0543 604 45 99’a iletin.'
+        desc: 'Alınacak ve bırakılacak il-ilçe, araç modeli ile yürür/arızalı durumunu 0507 486 78 95’a iletin.'
       },
       {
         title: 'Her Şey Dahil Teklif ve Poliçe Planı',
