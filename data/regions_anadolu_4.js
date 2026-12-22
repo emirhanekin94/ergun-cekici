@@ -13,7 +13,7 @@ module.exports = [
     fieldPhoto: 'saha-range-sis',
     fieldCaption: 'Harem Sahil Yolu üzerinde arızalanan binek aracın kayar kasaya güvenli yükleme anı.',
     metaTitle: 'Üsküdar Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Üsküdar çekici ve 7/24 oto kurtarma ekibi; Harem, Salacak, Bağlarbaşı ve meydan hattına 10-15 dakikada ulaşır. Sabit fiyat için 0507 486 78 95.',
+    metaDescription: 'Üsküdar çekici ve 7/24 oto kurtarma ekibi; Harem, Salacak, Bağlarbaşı ve meydan hattına 10-15 dakikada ulaşır. Sabit fiyat için 0543 604 45 99.',
     shortDesc: 'Harem, Salacak, Bağlarbaşı ve iskele hattında 10–15 dakikada hasarsız araç kurtarma.',
     arteries: [
       'Harem Sahil Yolu & İDO İskelesi',
@@ -41,7 +41,7 @@ module.exports = [
         h2: 'Katlı Otoparklar ve Akü Takviye Taleplerinde Pratik Saha Çözümü',
         paragraphs: [
           'Üsküdar Meydanı çevresindeki belediye otoparkları, Nev Çarşı ve Bağlarbaşı civarındaki kapalı garajlarda tavan yüksekliği genellikle 2.10 metre civarındadır. Standart kurtarıcıların sığmadığı bu alanlara alçak tavan uyumlu özel donanımlı çekicilerle giriş yapıyor, kolona yakın park edilmiş araçları tekerlek patenleriyle sürüklemeden çıkarıyoruz. Sadece akü bitmesi veya lastik yarılması sebebiyle hareket edemeyen araçlarda ise gereksiz yere çekiciye yüklemek yerine yüksek amperli takviye cihazı ya da stepne değişimiyle yolunuza devam etmenizi sağlıyoruz.',
-          'Fiyatlandırma konusunda sahada sürpriz yaşamamanız için 0507 486 78 95 hattımızı aradığınızda bulunduğunuz mahalle, aracın arıza durumu ve teslim adresine göre net rakam paylaşılır. Gece yarısı Karacaahmet ayrımında ya da sabah işe gidiş saatinde Hakimiyeti Milliye Caddesi üzerinde kaldığınızda tek telefonla şeffaf ve belgeli taşıma hizmeti alırsınız.'
+          'Fiyatlandırma konusunda sahada sürpriz yaşamamanız için 0543 604 45 99 hattımızı aradığınızda bulunduğunuz mahalle, aracın arıza durumu ve teslim adresine göre net rakam paylaşılır. Gece yarısı Karacaahmet ayrımında ya da sabah işe gidiş saatinde Hakimiyeti Milliye Caddesi üzerinde kaldığınızda tek telefonla şeffaf ve belgeli taşıma hizmeti alırsınız.'
         ]
       },
       {
@@ -71,7 +71,7 @@ module.exports = [
       },
       {
         q: 'Üsküdar içi kısa mesafe çekici ücreti telefonda netleşiyor mu?',
-        a: '0507 486 78 95 üzerinden konum, araç modeli ve teslim noktası alındığında sabit fiyat teyidi verilir; yükleme sonrası ek ücret çıkarılmaz.'
+        a: '0543 604 45 99 üzerinden konum, araç modeli ve teslim noktası alındığında sabit fiyat teyidi verilir; yükleme sonrası ek ücret çıkarılmaz.'
       }
     ],
     nearbySlugs: ['altunizade', 'beylerbeyi', 'kadikoy', 'acibadem', 'camlica', 'bogaz-kopruleri']
@@ -88,7 +88,7 @@ module.exports = [
     fieldPhoto: 'vitrin-bmw-7',
     fieldCaption: 'Altunizade iş merkezi otoparkından alçak şasili sedanın sürtmesiz tahliye işlemi.',
     metaTitle: 'Altunizade Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Altunizade çekici ve oto kurtarma; Capitol, Acıbadem Hastanesi, Mahir İz ve köprü bağlantı yollarında 7/24 hızlı müdahale. Tel: 0507 486 78 95.',
+    metaDescription: 'Altunizade çekici ve oto kurtarma; Capitol, Acıbadem Hastanesi, Mahir İz ve köprü bağlantı yollarında 7/24 hızlı müdahale. Tel: 0543 604 45 99.',
     shortDesc: 'Capitol, hastane otoparkları ve 15 Temmuz Köprüsü bağlantı kollarında 7/24 kurtarıcı.',
     arteries: [
       'Kısıklı & Mahir İz Caddesi',
@@ -116,7 +116,7 @@ module.exports = [
         h2: 'Validebağ Hattından Yetkili Servislere Tek Seferde Güvenli Nakil',
         paragraphs: [
           'Mahir İz Caddesi ve Validebağ Korusu çevresindeki sakin yerleşim sokaklarında sabah marş basmayan araçlar için önce yerinde akü ölçümü ve voltaj kontrollü takviye seçeneğini sunuyoruz. Sorun marş motoru, yakıt sistemi veya elektronik beyin kaynaklıysa aracınız bulunduğu sokaktan hasarsızca alınarak Koşuyolu, Ümraniye, Kartal veya Maslak’taki yetkili servislere doğrudan götürülür.',
-          'Alçak tamponlu spor sedanlar ve yüksek torklu elektrikli modellerde platform ucuna ilave ahşap-kauçuk rampa takozları yerleştirerek yükleme açısını iyice düşürüyoruz. Altunizade genelinde şeffaf fiyat bilgisi almak ve en yakın kurtarıcıyı hemen yönlendirmek için 0507 486 78 95 numarasından günün her saatinde ulaşabilirsiniz.'
+          'Alçak tamponlu spor sedanlar ve yüksek torklu elektrikli modellerde platform ucuna ilave ahşap-kauçuk rampa takozları yerleştirerek yükleme açısını iyice düşürüyoruz. Altunizade genelinde şeffaf fiyat bilgisi almak ve en yakın kurtarıcıyı hemen yönlendirmek için 0543 604 45 99 numarasından günün her saatinde ulaşabilirsiniz.'
         ]
       },
       {
@@ -134,7 +134,7 @@ module.exports = [
       },
       {
         q: '15 Temmuz Şehitler Köprüsü bağlantı yolunda kalırsam ne yapmalıyım?',
-        a: 'Dörtlü flaşörleri yakıp araçtan güvenli tarafta inin, bariyer arkasına geçin ve 0507 486 78 95 üzerinden canlı konum paylaşın; 10–15 dakikada yanınızdayız.'
+        a: 'Dörtlü flaşörleri yakıp araçtan güvenli tarafta inin, bariyer arkasına geçin ve 0543 604 45 99 üzerinden canlı konum paylaşın; 10–15 dakikada yanınızdayız.'
       },
       {
         q: 'Elektrikli veya hibrit aracım Altunizade’de arıza verdi, çekiciyle taşımak zarar verir mi?',
@@ -163,7 +163,7 @@ module.exports = [
     fieldPhoto: 'saha-gwagon-kirmizi',
     fieldCaption: 'Çengelköy sahil aksında arıza yapan aracın trafiği aksatmadan kayar kasaya alınması.',
     metaTitle: 'Çengelköy Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Çengelköy çekici ve oto kurtarıcı; Yalıboyu, Kuleli virajı, Bosna Bulvarı, Güzeltepe ve Nato Yolu hattında 7/24 hızlı kurtarma. Tel: 0507 486 78 95.',
+    metaDescription: 'Çengelköy çekici ve oto kurtarıcı; Yalıboyu, Kuleli virajı, Bosna Bulvarı, Güzeltepe ve Nato Yolu hattında 7/24 hızlı kurtarma. Tel: 0543 604 45 99.',
     shortDesc: 'Çengelköy Yalıboyu, Kuleli, Bosna Bulvarı ve Güzeltepe yokuşlarında 7/24 çekici.',
     arteries: [
       'Çengelköy Caddesi (Boğaz Yalıboyu)',
@@ -191,7 +191,7 @@ module.exports = [
         h2: 'Nato Yolu Üzerinden Sanayi Sitelerine Hızlı ve Ekonomik Aktarım',
         paragraphs: [
           'Çengelköy’de yolda kalan sürücülerin büyük bölümü araçlarını Ümraniye Kadosan, İMES veya Bostancı oto sanayi sitelerindeki ustalarına ulaştırmak ister. Nato Yolu ve Bosna Bulvarı bağlantısı sayesinde sahil trafiğine hiç girmeden kısa sürede Ümraniye hattına geçiş yapabiliyoruz. Gece nöbetçi tamirhane bulunmayan saatlerde dilerseniz aracınızı sabah servis açılışına kadar güvenli şekilde evinizin önüne indiriyoruz.',
-          'Sürpriz yol ücreti veya gece tarifesi belirsizliği olmadan 0507 486 78 95 hattından konumunuzu ilettiğiniz anda kilometre ve araç tipine göre sabit fiyat onayı veriyoruz. Çengelköy’ün hem sahilinde hem sırt mahallelerinde tek telefonla güvenilir yol yardım desteği alabilirsiniz.'
+          'Sürpriz yol ücreti veya gece tarifesi belirsizliği olmadan 0543 604 45 99 hattından konumunuzu ilettiğiniz anda kilometre ve araç tipine göre sabit fiyat onayı veriyoruz. Çengelköy’ün hem sahilinde hem sırt mahallelerinde tek telefonla güvenilir yol yardım desteği alabilirsiniz.'
         ]
       },
       {
@@ -221,7 +221,7 @@ module.exports = [
       },
       {
         q: 'Gece 03.00’te Çengelköy’de aküm biterse takviye için geliyor musunuz?',
-        a: '7/24 aktif saha ekibimizle gece saatlerinde de akü takviye veya çekici hizmeti için 0507 486 78 95 üzerinden anında çıkış yapıyoruz.'
+        a: '7/24 aktif saha ekibimizle gece saatlerinde de akü takviye veya çekici hizmeti için 0543 604 45 99 üzerinden anında çıkış yapıyoruz.'
       }
     ],
     nearbySlugs: ['beylerbeyi', 'camlica', 'libadiye', 'umraniye', 'pasabahce', 'uskudar']
@@ -238,7 +238,7 @@ module.exports = [
     fieldPhoto: 'saha-kar-kis',
     fieldCaption: 'Büyük Çamlıca tırmanış yolunda hararet yapan SUV aracın güvenli platforma yüklenmesi.',
     metaTitle: 'Çamlıca & Bulgurlu Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Çamlıca ve Bulgurlu çekici; Büyük Çamlıca Kulesi, Küçük Çamlıca, Ferah ve Tantavi Tüneli çevresinde 10-15 dakikada 7/24 kurtarma: 0507 486 78 95.',
+    metaDescription: 'Çamlıca ve Bulgurlu çekici; Büyük Çamlıca Kulesi, Küçük Çamlıca, Ferah ve Tantavi Tüneli çevresinde 10-15 dakikada 7/24 kurtarma: 0543 604 45 99.',
     shortDesc: 'Büyük Çamlıca, Bulgurlu, Ferah ve Tantavi Tüneli çevresinde 7/24 hızlı oto kurtarıcı.',
     arteries: [
       'Büyük Çamlıca & Çamlıca Kulesi Yolu',
@@ -266,7 +266,7 @@ module.exports = [
         h2: 'Çamlıca Camii Otoparkı ve Çamlıca Gişeleri Yönünde Kesintisiz Destek',
         paragraphs: [
           'Hafta sonları ve kandil gibi yoğun günlerde Büyük Çamlıca Camii katlı otoparkında farı açık unutulan araçların aküsü bitebiliyor ya da anahtar/immobilizer sorunu nedeniyle araç çalışmayabiliyor. Kapalı otopark yüksekliğine uygun mobil aracımızla doğrudan bulunduğunuz kata gelip profesyonel akü takviyesi uyguluyor, mekanik arıza varsa aracı alçak tavan kurtarıcıyla dışarı çıkarıyoruz.',
-          'Bunun yanında Çamlıca gişelerine veya TEM bağlantısına yönelen sürücüler için de uzun mesafe ve şehirler arası nakliye desteği sunuyoruz. 0507 486 78 95 numarasını arayıp WhatsApp üzerinden konum gönderdiğinizde net fiyat onayı anında iletilir ve ekibimiz zaman kaybetmeden yola çıkar.'
+          'Bunun yanında Çamlıca gişelerine veya TEM bağlantısına yönelen sürücüler için de uzun mesafe ve şehirler arası nakliye desteği sunuyoruz. 0543 604 45 99 numarasını arayıp WhatsApp üzerinden konum gönderdiğinizde net fiyat onayı anında iletilir ve ekibimiz zaman kaybetmeden yola çıkar.'
         ]
       },
       {
@@ -296,7 +296,7 @@ module.exports = [
       },
       {
         q: 'Çamlıca Kulesi çevresinde gece geç saatte hizmet veriyor musunuz?',
-        a: '7/24 kesintisiz çalışıyoruz. Gece ya da resmi tatil fark etmeksizin 0507 486 78 95 hattımızdan anında kurtarıcı yönlendiriyoruz.'
+        a: '7/24 kesintisiz çalışıyoruz. Gece ya da resmi tatil fark etmeksizin 0543 604 45 99 hattımızdan anında kurtarıcı yönlendiriyoruz.'
       }
     ],
     nearbySlugs: ['libadiye', 'altunizade', 'cengelkoy', 'umraniye', 'uskudar', 'acibadem']
@@ -313,7 +313,7 @@ module.exports = [
     fieldPhoto: 'vitrin-bentley',
     fieldCaption: 'Beylerbeyi sahil yolunda alçak şasili spor aracın uzatmalı takozla kayar kasaya alınması.',
     metaTitle: 'Beylerbeyi & Kuzguncuk Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Beylerbeyi ve Kuzguncuk çekici; Abdullah Ağa, İcadiye, Paşalimanı, Nakkaştepe ve köprü altı viyadük hattında 7/24 hassas araç kurtarma: 0507 486 78 95.',
+    metaDescription: 'Beylerbeyi ve Kuzguncuk çekici; Abdullah Ağa, İcadiye, Paşalimanı, Nakkaştepe ve köprü altı viyadük hattında 7/24 hassas araç kurtarma: 0543 604 45 99.',
     shortDesc: 'Beylerbeyi, Kuzguncuk, Paşalimanı ve Nakkaştepe’de dar sokak ve alçak araç kurtarma.',
     arteries: [
       'Abdullah Ağa & Paşalimanı Caddesi',
@@ -341,7 +341,7 @@ module.exports = [
         h2: 'Nakkaştepe, Küplüce ve Burhaniye Sırtlarında 7/24 Yol Yardım',
         paragraphs: [
           'Sahilden yukarı çıkan Nakkaştepe Millet Bahçesi yolu, Küplüce ve Burhaniye mahalleleri hem keskin virajları hem de köprü bağlantı rampalarına yakınlığıyla öne çıkar. Burada yaşanan yakıt enjektör arızaları, triger kopması veya direksiyon kilitlenmelerinde aracınız takozlu emniyet sistemiyle platforma alınır. İster Altunizade ve Maslak’taki özel servislere ister karşı yakadaki yetkili merkezlere sigortalı şekilde transfer yapılır.',
-          'Aracınızın yalnızca aküsü zayıfladıysa ya da lastiği patladıysa çekici maliyetine katlanmadan yerinde çözüm üretiyoruz. Şeffaf ücret bilgisi ve anlık ekip yönlendirmesi için 0507 486 78 95 hattımızı 24 saat boyunca arayabilirsiniz.'
+          'Aracınızın yalnızca aküsü zayıfladıysa ya da lastiği patladıysa çekici maliyetine katlanmadan yerinde çözüm üretiyoruz. Şeffaf ücret bilgisi ve anlık ekip yönlendirmesi için 0543 604 45 99 hattımızı 24 saat boyunca arayabilirsiniz.'
         ]
       },
       {
@@ -388,7 +388,7 @@ module.exports = [
     fieldPhoto: 'saha-tunel-gece',
     fieldCaption: 'Libadiye Emaar çevresi rezidans otoparkından elektrikli aracın kızaklı aparatla çıkarılması.',
     metaTitle: 'Libadiye & Kısıklı Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Libadiye ve Kısıklı çekici; Emaar Square, Ünalan, Göztepe Köprüsü ve Alemdağ başlangıcında 10-15 dakikada 7/24 oto kurtarma: 0507 486 78 95.',
+    metaDescription: 'Libadiye ve Kısıklı çekici; Emaar Square, Ünalan, Göztepe Köprüsü ve Alemdağ başlangıcında 10-15 dakikada 7/24 oto kurtarma: 0543 604 45 99.',
     shortDesc: 'Libadiye Caddesi, Emaar Square, Kısıklı ve Ünalan hattında 10–15 dakikada oto çekici.',
     arteries: [
       'Libadiye Caddesi & Emaar Square Çevresi',
@@ -416,7 +416,7 @@ module.exports = [
         h2: 'Göztepe, Bostancı ve Ümraniye Oto Sanayi Sitelerine Hızlı Aktarım',
         paragraphs: [
           'Libadiye ve Kısıklı’nın merkezi konumu sayesinde aracınızı arıza sonrası en yakın yetkili servise ya da kendi ustanıza ulaştırmak oldukça kısadır. E-5 Göztepe Köprüsü üzerinden Bostancı Oto Sanayi ve Kartal yetkili servislerine, Alemdağ Caddesi üzerinden ise Ümraniye Kadosan ve İMES sanayi bölgesine tek seferde, aktarmasız taşıma gerçekleştiriyoruz.',
-          'Fiyat şeffaflığı gereği 0507 486 78 95 hattımızı aradığınızda bulunduğunuz blok/cadde ve gidilecek servis adresine göre sabit ücret onaylanır. Ticari panelvanlardan lüks SUV modellere kadar tüm araç tiplerinde güvenli ve tutanaklı taşıma güvencesiyle 7/24 yanınızdayız.'
+          'Fiyat şeffaflığı gereği 0543 604 45 99 hattımızı aradığınızda bulunduğunuz blok/cadde ve gidilecek servis adresine göre sabit ücret onaylanır. Ticari panelvanlardan lüks SUV modellere kadar tüm araç tiplerinde güvenli ve tutanaklı taşıma güvencesiyle 7/24 yanınızdayız.'
         ]
       },
       {
@@ -463,7 +463,7 @@ module.exports = [
     fieldPhoto: 'saha-tekne-orman',
     fieldCaption: 'Polonezköy orman yolu kenarından çamura saplanan aracın hidrolik vinçle kurtarılması.',
     metaTitle: 'Beykoz Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Beykoz çekici ve oto kurtarıcı; Yalıköy, Riva, Polonezköy, Ortaçeşme, Tokatköy ve Anadolu Kavağı hattında 7/24 vinçli kurtarma: 0507 486 78 95.',
+    metaDescription: 'Beykoz çekici ve oto kurtarıcı; Yalıköy, Riva, Polonezköy, Ortaçeşme, Tokatköy ve Anadolu Kavağı hattında 7/24 vinçli kurtarma: 0543 604 45 99.',
     shortDesc: 'Beykoz Merkez, Riva, Polonezköy ve Anadolu Kavağı orman yollarında 7/24 vinçli kurtarıcı.',
     arteries: [
       'Beykoz Merkez & Yalıköy Sahil Yolu',
@@ -491,7 +491,7 @@ module.exports = [
         h2: 'Beykoz’dan Ümraniye, Kavacık ve Avrupa Yakası Servislerine Güvenli Transfer',
         paragraphs: [
           'Beykoz’un geniş coğrafyasında tam donanımlı yetkili servis bulmak her zaman kolay olmadığından sürücülerin çoğu araçlarını Kavacık, Ümraniye oto sanayi veya FSM Köprüsü üzerinden Maslak Atatürk Oto Sanayi’ye göndermeyi tercih eder. Kuzey Marmara Otoyolu Riva bağlantısı ve Kavacık aksını etkin kullanarak aracınızı sarsıntısız ve hızlı biçimde teslim adresine ulaştırıyoruz.',
-          'Tarife konusunda açık davranıyoruz: 0507 486 78 95 hattından konumunuzu ve aracınızın durumunu paylaştığınızda çekim veya vinç kurtarma bedeli yola çıkmadan netleştirilir. Orman içi köy yollarından sahil merkezine kadar Beykoz’un her köşesinde 7/24 yanınızdayız.'
+          'Tarife konusunda açık davranıyoruz: 0543 604 45 99 hattından konumunuzu ve aracınızın durumunu paylaştığınızda çekim veya vinç kurtarma bedeli yola çıkmadan netleştirilir. Orman içi köy yollarından sahil merkezine kadar Beykoz’un her köşesinde 7/24 yanınızdayız.'
         ]
       },
       {
@@ -513,7 +513,7 @@ module.exports = [
       },
       {
         q: 'Riva’da gece telefon şebekesi zayıfken konumu nasıl paylaşabilirim?',
-        a: '0507 486 78 95 hattımıza kısa bir arama ya da WhatsApp konum pini iletmeniz yeterlidir; bilinen köy, kavşak veya tesis adıyla da ekibimiz sizi kolayca bulur.'
+        a: '0543 604 45 99 hattımıza kısa bir arama ya da WhatsApp konum pini iletmeniz yeterlidir; bilinen köy, kavşak veya tesis adıyla da ekibimiz sizi kolayca bulur.'
       },
       {
         q: 'Kazalı aracımın ön tekerleği koptu, Beykoz’dan Maslak sanayiye götürebilir misiniz?',
@@ -538,7 +538,7 @@ module.exports = [
     fieldPhoto: 'vitrin-gwagon-sclass',
     fieldCaption: 'FSM Köprüsü Kavacık bağlantısında arıza yapan aracın emniyetli şekilde yüklenmesi.',
     metaTitle: 'Kavacık Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Kavacık çekici ve 7/24 oto kurtarma; FSM Köprüsü, Rüzgarlıbahçe plazalar, Otağtepe, Medipol ve TEM bağlantısına 10-15 dakikada ulaşım: 0507 486 78 95.',
+    metaDescription: 'Kavacık çekici ve 7/24 oto kurtarma; FSM Köprüsü, Rüzgarlıbahçe plazalar, Otağtepe, Medipol ve TEM bağlantısına 10-15 dakikada ulaşım: 0543 604 45 99.',
     shortDesc: 'FSM Köprüsü ayağı, Rüzgarlıbahçe plazalar ve TEM Kavacık kavşağında 10–15 dakikada çekici.',
     arteries: [
       'FSM Köprüsü Anadolu Ayağı & TEM Kavşağı',
@@ -566,7 +566,7 @@ module.exports = [
         h2: 'Avrupa Yakası ve Şehirler Arası Aktarmalarda Stratejik Çıkış Noktası',
         paragraphs: [
           'Kavacık’ın FSM Köprüsü ve Kuzey Marmara Otoyolu’na komşu konumu, sadece lokal servis taşımalarında değil uzun mesafe nakliyelerde de büyük zaman avantajı sağlar. Arızalı aracınızı köprüden hemen geçip Maslak, Levent, Seyrantepe veya İstinye’deki yetkili servislere 20–30 dakika içinde indirebildiğimiz gibi; Gebze, Kocaeli, Sakarya ya da Ankara yönüne çoklu veya tekli kayar kasa nakliyesi de planlıyoruz.',
-          'Kurumsal filo sözleşmeli ya da bireysel tüm çağrılarda 0507 486 78 95 hattımızdan net fiyat onayı verilir ve işlem sonunda e-fatura düzenlenir. Kavacık trafiğinde çaresiz kalmadan tek telefonla güvenilir yol yardım desteği alabilirsiniz.'
+          'Kurumsal filo sözleşmeli ya da bireysel tüm çağrılarda 0543 604 45 99 hattımızdan net fiyat onayı verilir ve işlem sonunda e-fatura düzenlenir. Kavacık trafiğinde çaresiz kalmadan tek telefonla güvenilir yol yardım desteği alabilirsiniz.'
         ]
       },
       {
@@ -588,7 +588,7 @@ module.exports = [
       },
       {
         q: 'Kavacık’tan Maslak Atatürk Oto Sanayi’ye çekici ücreti köprü geçişi dahil mi hesaplanır?',
-        a: '0507 486 78 95 üzerinden fiyat alırken köprü ve yol giderleri dahil toplam sabit rakam paylaşılır; teslimatta ek ücret istenmez.'
+        a: '0543 604 45 99 üzerinden fiyat alırken köprü ve yol giderleri dahil toplam sabit rakam paylaşılır; teslimatta ek ücret istenmez.'
       },
       {
         q: 'Acarkent veya Beykoz Konakları içindeki site otoparkına giriş yapabiliyor musunuz?',
@@ -613,7 +613,7 @@ module.exports = [
     fieldPhoto: 'saha-gwagon-kirmizi',
     fieldCaption: 'Çubuklu arabalı vapur iskelesi çevresinde gece saatlerinde lüks SUV aracın kayar kasaya yüklenmesi.',
     metaTitle: 'Çubuklu & Kanlıca Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Çubuklu ve Kanlıca çekici; Arabalı Vapur İskelesi, Hidiv Kasrı, Mihrabat Korusu ve Barış Manço Caddesi’nde 7/24 oto kurtarma. Tel: 0507 486 78 95.',
+    metaDescription: 'Çubuklu ve Kanlıca çekici; Arabalı Vapur İskelesi, Hidiv Kasrı, Mihrabat Korusu ve Barış Manço Caddesi’nde 7/24 oto kurtarma. Tel: 0543 604 45 99.',
     shortDesc: 'Çubuklu İskelesi, Kanlıca sahil, Hidiv Kasrı ve Mihrabat yolunda 7/24 hasarsız çekici.',
     arteries: [
       'Çubuklu Arabalı Vapur İskelesi',
@@ -641,14 +641,14 @@ module.exports = [
         h2: 'Kanlıca Barış Manço Caddesinde Sessiz Gece ve Yalıboyu Hizmeti',
         paragraphs: [
           'Kanlıca Meydanı ve Barış Manço Caddesi boyunca uzanan dar boğaz şeridi, hem akşam yemeği saatlerinde hem de gece geç vakitlerde dingin ama park alanı kısıtlı bir yapıya sahiptir. Gece yarısı yalı önlerinde ya da butik site girişlerinde aracınız marş basmadığında gürültü ve karmaşa oluşturmadan, kontrollü manevrayla yükleme gerçekleştiriyoruz.',
-          'Aracınız Çubuklu veya Kanlıca’dan alındıktan sonra dilerseniz Kavacık, Ümraniye ya da FSM Köprüsü üzerinden Avrupa Yakası yetkili servislerine doğrudan ulaştırılır. 0507 486 78 95 hattımızı aradığınızda açık ve sabit fiyat onayı alarak güvenle hizmet sürecini başlatabilirsiniz.'
+          'Aracınız Çubuklu veya Kanlıca’dan alındıktan sonra dilerseniz Kavacık, Ümraniye ya da FSM Köprüsü üzerinden Avrupa Yakası yetkili servislerine doğrudan ulaştırılır. 0543 604 45 99 hattımızı aradığınızda açık ve sabit fiyat onayı alarak güvenle hizmet sürecini başlatabilirsiniz.'
         ]
       },
       {
         h2: 'Çubuklu Sırtları ve Butik Sitelerde Elektrikli Araç ile Sigortalı Transfer',
         paragraphs: [
           'Çubuklu Vadi evleri, Kanlıca sırtlarındaki müstakil konutlar ve koru çevresindeki özel sitelerde tamamen elektrikli ve plug-in hibrit otomobiller hızla yaygınlaşıyor. Şarjı kritik seviyenin altına düşüp kendini korumaya alan veya yazılım güncellemesi sonrası yürümeyen bu araçlar kesinlikle çeki demirinden yere sürtülerek çekilmemelidir; rejeneratif fren sistemi ve elektrik motoru zarar görebilir.',
-          'Ekibimiz bu modellerde dört tekerlekli taşıyıcı patenlerle aracı garajdan ya da sokaktan sürtünmesiz biçimde çıkarıp düz kayar kasaya yerleştirir. İstediğiniz hızlı şarj istasyonuna ya da markanın yetkili servisine kadar sigortalı taşıma yapılır ve teslimat sırasında her adım fotoğraflı tutanakla kayıt altına alınır. Özellikle hafta sonları Kanlıca iskelesi ve sahil kafeleri önünde yoğunlaşan park trafiğinde dar manevra kabiliyetli kısa şasi kurtarıcılarımız yan araçlara hiç yaklaşmadan güvenli yükleme gerçekleştirir. Çubuklu’dan Hidiv Kasrı’na çıkan dik virajlarda hararet yapan veya fren balatası kilitlenen otomobillerde tekerlek takozlama prosedürü eksiksiz uygulanır; 0507 486 78 95 hattından ulaştığınız anda sabit fiyat onayıyla dakikalar içinde yanınızda oluyoruz. İster İstinye feribot saatine yetişmeye çalışırken ister gece geç vakit Kanlıca sahilinden dönerken arıza yaşayın, aracınızı hasarsız biçimde istediğiniz noktaya güvenle ulaştırıyoruz.'
+          'Ekibimiz bu modellerde dört tekerlekli taşıyıcı patenlerle aracı garajdan ya da sokaktan sürtünmesiz biçimde çıkarıp düz kayar kasaya yerleştirir. İstediğiniz hızlı şarj istasyonuna ya da markanın yetkili servisine kadar sigortalı taşıma yapılır ve teslimat sırasında her adım fotoğraflı tutanakla kayıt altına alınır. Özellikle hafta sonları Kanlıca iskelesi ve sahil kafeleri önünde yoğunlaşan park trafiğinde dar manevra kabiliyetli kısa şasi kurtarıcılarımız yan araçlara hiç yaklaşmadan güvenli yükleme gerçekleştirir. Çubuklu’dan Hidiv Kasrı’na çıkan dik virajlarda hararet yapan veya fren balatası kilitlenen otomobillerde tekerlek takozlama prosedürü eksiksiz uygulanır; 0543 604 45 99 hattından ulaştığınız anda sabit fiyat onayıyla dakikalar içinde yanınızda oluyoruz. İster İstinye feribot saatine yetişmeye çalışırken ister gece geç vakit Kanlıca sahilinden dönerken arıza yaşayın, aracınızı hasarsız biçimde istediğiniz noktaya güvenle ulaştırıyoruz.'
         ]
       }
     ],
@@ -671,7 +671,7 @@ module.exports = [
       },
       {
         q: 'Çubuklu ve Kanlıca için çekici ücreti nasıl belirlenir?',
-        a: 'Bulunduğunuz konum, araç tipi ve teslim edilecek servis mesafesine göre 0507 486 78 95 üzerinden işlem öncesi sabit fiyat verilir.'
+        a: 'Bulunduğunuz konum, araç tipi ve teslim edilecek servis mesafesine göre 0543 604 45 99 üzerinden işlem öncesi sabit fiyat verilir.'
       }
     ],
     nearbySlugs: ['kavacik', 'pasabahce', 'beykoz', 'bogaz-kopruleri', 'tem-otoyolu', 'cengelkoy']
@@ -688,7 +688,7 @@ module.exports = [
     fieldPhoto: 'vitrin-bentley',
     fieldCaption: 'Anadolu Hisarı Göksu çevresinde lastik hasarı yaşayan binek araca yol yardım müdahalesi.',
     metaTitle: 'Paşabahçe & Anadolu Hisarı Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Paşabahçe ve Anadolu Hisarı çekici; Göksu, Küçüksu, Körfez Caddesi, İncirköy ve Soğuksu hattında 7/24 oto kurtarma ve lastik destek: 0507 486 78 95.',
+    metaDescription: 'Paşabahçe ve Anadolu Hisarı çekici; Göksu, Küçüksu, Körfez Caddesi, İncirköy ve Soğuksu hattında 7/24 oto kurtarma ve lastik destek: 0543 604 45 99.',
     shortDesc: 'Paşabahçe, Anadolu Hisarı, Göksu, İncirköy ve Soğuksu sırtlarında 7/24 oto kurtarıcı.',
     arteries: [
       'Paşabahçe Sahil & Körfez Caddesi',
@@ -716,7 +716,7 @@ module.exports = [
         h2: 'Beykoz Göztepe ve Kavacık Bağlantısından Hızlı Servis Teslimatı',
         paragraphs: [
           'Anadolu Hisarı’nın üst kesimindeki Beykoz Göztepe Mahallesi ve Otağtepe bağlantısı üzerinden TEM Otoyolu’na ve Ümraniye istikametine kolayca çıkabiliyoruz. Bu sayede Paşabahçe veya Göksu’da arıza yapan aracınız sahil trafiğinde saatlerce beklemeden Ümraniye oto sanayi, Kavacık özel servisleri ya da Avrupa Yakası yetkili merkezlerine ulaştırılır.',
-          'Fiyat belirsizliği yaşamadan hizmet almak için 0507 486 78 95 hattımızı aramanız yeterlidir. Konumunuzu ve araç bilgisini paylaştığınız anda sabit tutar onaylanır, ekibimiz 15–20 dakika içinde kapınızda ya da yol kenarında hazır olur.'
+          'Fiyat belirsizliği yaşamadan hizmet almak için 0543 604 45 99 hattımızı aramanız yeterlidir. Konumunuzu ve araç bilgisini paylaştığınız anda sabit tutar onaylanır, ekibimiz 15–20 dakika içinde kapınızda ya da yol kenarında hazır olur.'
         ]
       },
       {
@@ -746,7 +746,7 @@ module.exports = [
       },
       {
         q: 'Pazar günleri ve resmi tatillerde Paşabahçe bölgesinde nöbetçi ekibiniz var mı?',
-        a: 'Haftanın 7 günü 24 saat kesintisiz nöbetçi kurtarıcılarımız sahadadır; 0507 486 78 95 üzerinden anında ulaşabilirsiniz.'
+        a: 'Haftanın 7 günü 24 saat kesintisiz nöbetçi kurtarıcılarımız sahadadır; 0543 604 45 99 üzerinden anında ulaşabilirsiniz.'
       }
     ],
     nearbySlugs: ['cubuklu', 'beykoz', 'kavacik', 'cengelkoy', 'bogaz-kopruleri', 'umraniye']
@@ -763,7 +763,7 @@ module.exports = [
     fieldPhoto: 'vitrin-karavan-gece',
     fieldCaption: 'Şile–Ağva orman yolu virajında şarampole kayan aracın ahtapot vinçli kurtarıcıyla çıkarılması.',
     metaTitle: 'Şile Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Şile çekici ve 7/24 oto kurtarma; Şile Otoyolu, Ağva yolu, Kumbaba, İmrenli, Işık Üniversitesi ve Kömürlük hattında vinçli destek: 0507 486 78 95.',
+    metaDescription: 'Şile çekici ve 7/24 oto kurtarma; Şile Otoyolu, Ağva yolu, Kumbaba, İmrenli, Işık Üniversitesi ve Kömürlük hattında vinçli destek: 0543 604 45 99.',
     shortDesc: 'Şile Merkez, Şile Otoyolu, Ağva orman yolu ve Kumbaba hattında 7/24 vinçli oto kurtarıcı.',
     arteries: [
       'Şile Otoyolu (D-020) & Kömürlük Bağlantısı',
@@ -791,7 +791,7 @@ module.exports = [
         h2: 'Şile’den İstanbul Merkez ve Şehirler Arası Sabit Fiyatlı Araç Nakliyesi',
         paragraphs: [
           'Şile’de arıza yapan sürücülerin büyük çoğunluğu araçlarını Çekmeköy, Ümraniye, Bostancı, Kartal ya da Avrupa Yakası’ndaki yetkili servislere tek seferde götürmek ister. Uzun mesafe çekimlerinde aracın platform üzerindeki sabitlemesi kritik olduğundan dört tekerlekten ağır hizmet tipi gerdirme kayışları ve tekerlek takozları kullanıyoruz. Kuzey Marmara Otoyolu Kömürlük bağlantısı veya D-020 üzerinden sarsıntısız ve hızlı teslimat gerçekleştiriyoruz.',
-          'Yolculuk öncesi maliyeti net bilmeniz için 0507 486 78 95 hattımızı arayıp konumunuzu ilettiğinizde Şile içi veya İstanbul merkez yönlü sabit fiyat teyidi verilir. Yazlık dönüşü, hafta sonu gezisi ya da gece yolculuğu fark etmeksizin Şile’nin tüm köylerinde ve otoyol hattında 7/24 güvenilir desteğe ulaşabilirsiniz.'
+          'Yolculuk öncesi maliyeti net bilmeniz için 0543 604 45 99 hattımızı arayıp konumunuzu ilettiğinizde Şile içi veya İstanbul merkez yönlü sabit fiyat teyidi verilir. Yazlık dönüşü, hafta sonu gezisi ya da gece yolculuğu fark etmeksizin Şile’nin tüm köylerinde ve otoyol hattında 7/24 güvenilir desteğe ulaşabilirsiniz.'
         ]
       },
       {

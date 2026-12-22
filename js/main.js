@@ -3,7 +3,7 @@
   'use strict';
 
   var cfg = window.__SITE_ADS__ || {};
-  var PHONE = cfg.whatsappNumber || '905074867895';
+  var PHONE = cfg.whatsappNumber || '905436044599';
   var BRAND = cfg.brandName || '7/24 Oto Kurtarıcı';
   var lastCallConvTs = 0;
 
