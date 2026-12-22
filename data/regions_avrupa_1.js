@@ -13,7 +13,7 @@ module.exports = [
     fieldPhoto: 'saha-challenger-jeep',
     fieldCaption: 'Barbaros Bulvarı yokuşunda şanzımanı kilitlenen binek otomobilin tekerlek aparatıyla kayar kasaya alınışı.',
     metaTitle: 'Beşiktaş Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Beşiktaş, Barbaros Bulvarı, Çırağan ve Ortaköy hattında 7/24 oto çekici. Dar yokuşlara uygun ahtapot ve kayar kasa desteği için 0507 486 78 95.',
+    metaDescription: 'Beşiktaş, Barbaros Bulvarı, Çırağan ve Ortaköy hattında 7/24 oto çekici. Dar yokuşlara uygun ahtapot ve kayar kasa desteği için 0543 604 45 99.',
     shortDesc: 'Barbaros, Ortaköy ve Çırağan hattında 15–20 dk içinde hasarsız kayar kasa çekici.',
     arteries: [
       'Barbaros Bulvarı',
@@ -41,7 +41,7 @@ module.exports = [
         h2: 'Maç Günleri, Tünel Çıkışları ve Maslak Sanayi Nakli',
         paragraphs: [
           'Tüpraş Stadyumu’ndaki karşılaşma akşamlarında Dolmabahçe ve Bayıldım Caddesi trafiğe kapatıldığında alternatif geçiş noktalarını bilen deneyimli sürücülerimiz devreye girer. Dolmabahçe Tüneli çıkışında ya da Beşiktaş İskelesi çevresinde kalan araçlar, polis noktasından izinli bekleme alanlarına alınarak hızlıca platforma sabitlenir. Tekerlek takozları ve dört noktadan gerdirme kemerleriyle yükleme tamamlandıktan sonra sürücü onayıyla sevk başlar.',
-          'Beşiktaş’tan yola çıkan arızalı araçların önemli bölümü Maslak Atatürk Oto Sanayi Sitesi’ndeki marka uzmanlarına veya Dolapdere-Kağıthane hattındaki yetkili servislere taşınır. Mesafe ve araç sınıfı telefonda netleştirildiği için teslimat kapısında sürpriz ek ücret çıkmaz. Kredi kartı, havale veya kurumsal fatura seçenekleriyle tüm işlemler şeffaf biçimde tamamlanır. Acil durumlarda 0507 486 78 95 hattımız gece gündüz doğrudan operatöre bağlanır.'
+          'Beşiktaş’tan yola çıkan arızalı araçların önemli bölümü Maslak Atatürk Oto Sanayi Sitesi’ndeki marka uzmanlarına veya Dolapdere-Kağıthane hattındaki yetkili servislere taşınır. Mesafe ve araç sınıfı telefonda netleştirildiği için teslimat kapısında sürpriz ek ücret çıkmaz. Kredi kartı, havale veya kurumsal fatura seçenekleriyle tüm işlemler şeffaf biçimde tamamlanır. Acil durumlarda 0543 604 45 99 hattımız gece gündüz doğrudan operatöre bağlanır.'
         ]
       },
       {
@@ -95,7 +95,7 @@ module.exports = [
     fieldPhoto: 'vitrin-porsche-cayenne',
     fieldCaption: 'Levent Büyükdere Caddesi üzerindeki bir iş kulesinin kapalı otoparkından alçak kabinli kurtarıcıyla çıkarılan sedan araç.',
     metaTitle: 'Levent Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Levent, Kanyon, ÖzdilekPark ve Büyükdere Caddesi’nde 7/24 çekici. Plaza kapalı otoparklarına özel alçak tavan kurtarıcı için hemen arayın: 0507 486 78 95.',
+    metaDescription: 'Levent, Kanyon, ÖzdilekPark ve Büyükdere Caddesi’nde 7/24 çekici. Plaza kapalı otoparklarına özel alçak tavan kurtarıcı için hemen arayın: 0543 604 45 99.',
     shortDesc: 'Levent plazaları, Kanyon ve Büyükdere hattında alçak tavanlı garaj ve yol çekicisi.',
     arteries: [
       'Büyükdere Caddesi',
@@ -123,7 +123,7 @@ module.exports = [
         h2: 'Konaklar, Akat ve 4. Levent Villa Hatlarında Hassas Taşıma',
         paragraphs: [
           'Büyükdere’nin hemen arka paralelinde yer alan 1., 2., 3. ve 4. Levent mahalleleri ile Konaklar bölgesinde ağaçlıklı dar sokaklar ve site içi kapalı garajlar öne çıkar. Bu kesimde elektrikli SUV ve hibrit modellerin sayısı hızla artmıştır. Batarya grubu şasi altında konumlanan bu araçlarda halatlı çeki demiri uygulaması çekiş motorlarına kalıcı zarar verebilir.',
-          'Ekibimiz elektrikli araçları mutlaka dört tekerlek yerden kesilecek biçimde kayar platforma alır ve jant üzerinden yumuşak spanzetlerle sabitler. Levent’ten Maslak Atatürk Oto Sanayi’ye yalnızca birkaç kilometrelik mesafede olduğumuz için araç teslimatları son derece hızlı tamamlanır. Net fiyat teyidi almak için 0507 486 78 95 numarasından konum paylaşmanız yeterlidir.'
+          'Ekibimiz elektrikli araçları mutlaka dört tekerlek yerden kesilecek biçimde kayar platforma alır ve jant üzerinden yumuşak spanzetlerle sabitler. Levent’ten Maslak Atatürk Oto Sanayi’ye yalnızca birkaç kilometrelik mesafede olduğumuz için araç teslimatları son derece hızlı tamamlanır. Net fiyat teyidi almak için 0543 604 45 99 numarasından konum paylaşmanız yeterlidir.'
         ]
       },
       {
@@ -178,7 +178,7 @@ module.exports = [
     fieldPhoto: 'vitrin-mclaren-taycan',
     fieldCaption: 'Nispetiye Caddesi üzerinde alçak tamponlu spor otomobilin uzatma rampasıyla kayar platforma alınması.',
     metaTitle: 'Etiler & Bebek Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Etiler, Bebek, Ulus ve Akatlar’da 7/24 lüks ve spor araç çekici. Uzatma rampalı sıfır temas yükleme ve kapalı otopark desteği: 0507 486 78 95.',
+    metaDescription: 'Etiler, Bebek, Ulus ve Akatlar’da 7/24 lüks ve spor araç çekici. Uzatma rampalı sıfır temas yükleme ve kapalı otopark desteği: 0543 604 45 99.',
     shortDesc: 'Etiler, Bebek ve Ulus’ta spor ve lüks araçlara özel uzatma rampalı güvenli çekim.',
     arteries: [
       'Nispetiye Caddesi',
@@ -206,7 +206,7 @@ module.exports = [
         h2: 'Akmerkez, Ulus Siteleri ve Boğaziçi Çevresi Garaj Çıkışları',
         paragraphs: [
           'Akmerkez, Alkent, Maya Residence ve Ulus Savoy gibi yüksek güvenlikli sitelerin yeraltı otoparklarında yaşanan mekanik arızalarda site yönetimlerinin giriş prosedürlerine uygun şekilde hareket ediyoruz. Alçak tavanlı kurtarıcılarımız kapalı garaj katlarına sorunsuz iner; elektrikli veya dört çeker SUV araçları kilitli diferansiyel riskini ortadan kaldıran tekerlek taşıyıcı aparatlarla yüzeye çıkarır.',
-          'Etiler ve Bebek’ten alınan lüks segment araçların büyük çoğunluğu Maslak Atatürk Oto Sanayi’deki özel marka servislerine, İstinye veya Samandıra yetkili bayilerine sevk edilir. Yola çıkmadan önce sürücüye sabit fiyat bilgisi verilir; araç teslim edilirken fotoğraf eşliğinde hasarsızlık teyidi alınır. 7/24 doğrudan ulaşım için 0507 486 78 95 numarasını kaydedebilirsiniz.'
+          'Etiler ve Bebek’ten alınan lüks segment araçların büyük çoğunluğu Maslak Atatürk Oto Sanayi’deki özel marka servislerine, İstinye veya Samandıra yetkili bayilerine sevk edilir. Yola çıkmadan önce sürücüye sabit fiyat bilgisi verilir; araç teslim edilirken fotoğraf eşliğinde hasarsızlık teyidi alınır. 7/24 doğrudan ulaşım için 0543 604 45 99 numarasını kaydedebilirsiniz.'
         ]
       },
       {
@@ -261,7 +261,7 @@ module.exports = [
     fieldPhoto: 'saha-plaza-beyaz',
     fieldCaption: 'Bomonti ve Halaskargazi bağlantısında marş basmayan araca akım korumalı cihazla yerinde akü takviyesi.',
     metaTitle: 'Şişli Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Şişli, Bomonti, Kurtuluş, Feriköy ve Halaskargazi’de 7/24 oto çekici ve akü takviye. Dar sokaklara özel hızlı kurtarıcı için 0507 486 78 95.',
+    metaDescription: 'Şişli, Bomonti, Kurtuluş, Feriköy ve Halaskargazi’de 7/24 oto çekici ve akü takviye. Dar sokaklara özel hızlı kurtarıcı için 0543 604 45 99.',
     shortDesc: 'Halaskargazi, Bomonti ve Kurtuluş sokaklarında hızlı çekici ve yerinde akü desteği.',
     arteries: [
       'Halaskargazi Caddesi',
@@ -289,7 +289,7 @@ module.exports = [
         h2: 'Perpa Çevresi Ticari Destek ve Yerinde Akü Takviyesi',
         paragraphs: [
           'Darülaceze Caddesi ve Perpa Ticaret Merkezi çevresinde gün boyu dağıtım yapan panelvanlar, hafif ticari minibüsler ve şirket binekleri için uzun platformlu taşıyıcılarımız hazırdır. Yük dolu bir ticari araç arıza yaptığında kasadaki malzemeyi aktarma telaşına girmeden tonajına uygun kurtarıcıyla nakil sağlıyoruz.',
-          'Şişli’de çağrıların önemli kısmı aslında çekici gerektirmeyen akü bitmesi veya bijon sıkışması vakalarıdır. Start-stop özellikli yeni nesil araçların beyin ünitelerine zarar vermeyen regülatörlü takviye istasyonlarımızla aracınızı bulunduğu yerde çalıştırıyoruz. Telefon görüşmesinde aracın belirtilerini dinleyip en ekonomik ve doğru ekibi yönlendiriyoruz; 0507 486 78 95 hattımızdan anında destek alabilirsiniz.'
+          'Şişli’de çağrıların önemli kısmı aslında çekici gerektirmeyen akü bitmesi veya bijon sıkışması vakalarıdır. Start-stop özellikli yeni nesil araçların beyin ünitelerine zarar vermeyen regülatörlü takviye istasyonlarımızla aracınızı bulunduğu yerde çalıştırıyoruz. Telefon görüşmesinde aracın belirtilerini dinleyip en ekonomik ve doğru ekibi yönlendiriyoruz; 0543 604 45 99 hattımızdan anında destek alabilirsiniz.'
         ]
       },
       {
@@ -344,7 +344,7 @@ module.exports = [
     fieldPhoto: 'saha-bmw-x1-kule',
     fieldCaption: 'D-100 Mecidiyeköy viyadüğü bağlantı yolunda gece arıza yapan aracın ikaz ışıkları altında platforma yüklenmesi.',
     metaTitle: 'Mecidiyeköy Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Mecidiyeköy, D-100 Viyadük, Gayrettepe ve Fulya’da 7/24 hızlı oto çekici. Emniyet şeridi acil tahliye ve sabit fiyatlı kurtarma: 0507 486 78 95.',
+    metaDescription: 'Mecidiyeköy, D-100 Viyadük, Gayrettepe ve Fulya’da 7/24 hızlı oto çekici. Emniyet şeridi acil tahliye ve sabit fiyatlı kurtarma: 0543 604 45 99.',
     shortDesc: 'D-100 Mecidiyeköy viyadüğü, Gayrettepe ve Fulya’da dakikalar içinde acil tahliye.',
     arteries: [
       'Büyükdere Caddesi',
@@ -371,7 +371,7 @@ module.exports = [
       {
         h2: 'Gece Vardiyası, Sabit Fiyat ve Hızlı Sanayi Bağlantısı',
         paragraphs: [
-          'Mecidiyeköy trafiği gece yarısından sonra rahatlasa da D-100 üzerinde yüksek hız kaynaklı lastik patlamaları ve ani elektronik arızalar gece saatlerinde de sıkça yaşanır. Gece vardiyasında uyuyan çağrı merkezi yerine doğrudan saha şefine bağlanan 0507 486 78 95 hattımızla bekleme süresini minimumda tutuyoruz.',
+          'Mecidiyeköy trafiği gece yarısından sonra rahatlasa da D-100 üzerinde yüksek hız kaynaklı lastik patlamaları ve ani elektronik arızalar gece saatlerinde de sıkça yaşanır. Gece vardiyasında uyuyan çağrı merkezi yerine doğrudan saha şefine bağlanan 0543 604 45 99 hattımızla bekleme süresini minimumda tutuyoruz.',
           'Konum itibarıyla hem Maslak Atatürk Oto Sanayi’ye hem Seyrantepe ve Dolapdere sanayi bölgelerine hem de Anadolu Yakası köprü çıkışına çok yakın olduğumuz için aracınızı dilediğiniz ustaya dakikalar içinde ulaştırıyoruz. Çekim başlamadan önce mesafe ve araç durumuna göre sabit fiyat verilir; kapıda ekstra yol, köprü ya da bekleme sürpriziyle karşılaşmazsınız.'
         ]
       },
@@ -387,7 +387,7 @@ module.exports = [
     faqs: [
       {
         q: 'D-100 Mecidiyeköy viyadüğü üzerinde kaldım, ne yapmalıyım?',
-        a: 'Öncelikle dörtlü flaşörlerinizi yakıp aracın içinden güvenli tarafa geçin ve 0507 486 78 95 üzerinden WhatsApp konumunuzu paylaşın. Yön bilginize göre en yakın ekibimizi 15–20 dakikada sevk ederiz.'
+        a: 'Öncelikle dörtlü flaşörlerinizi yakıp aracın içinden güvenli tarafa geçin ve 0543 604 45 99 üzerinden WhatsApp konumunuzu paylaşın. Yön bilginize göre en yakın ekibimizi 15–20 dakikada sevk ederiz.'
       },
       {
         q: 'Trump Towers veya Torun Center kapalı otoparkına çekici girebiliyor mu?',
@@ -427,7 +427,7 @@ module.exports = [
     fieldPhoto: 'vitrin-bentley',
     fieldCaption: 'Teşvikiye Caddesi yakınındaki katlı otoparktan çiziksiz çıkarılıp kayar kasaya alınan lüks coupe otomobil.',
     metaTitle: 'Nişantaşı & Osmanbey Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Nişantaşı, Osmanbey, Teşvikiye ve Maçka’da 7/24 lüks araç ve kapalı otopark çekicisi. Dar caddelerde sıfır temaslı kurtarma: 0507 486 78 95.',
+    metaDescription: 'Nişantaşı, Osmanbey, Teşvikiye ve Maçka’da 7/24 lüks araç ve kapalı otopark çekicisi. Dar caddelerde sıfır temaslı kurtarma: 0543 604 45 99.',
     shortDesc: 'Abdi İpekçi, Teşvikiye ve Osmanbey’de dar cadde ve katlı otopark araç kurtarma.',
     arteries: [
       'Teşvikiye Caddesi',
@@ -455,7 +455,7 @@ module.exports = [
         h2: 'City’s Otoparkı, Amerikan Hastanesi ve Maçka Çevresi Desteği',
         paragraphs: [
           'City’s Nişantaşı AVM otoparkı, Maçka Residences yeraltı katları ve bölgedeki çok katlı özel otoparklarda tavan yüksekliği kısıtlıdır. 1.90 metre geçebilen alçak kabinli kurtarıcılarımız otopark bariyerlerinden rahatlıkla geçip katlardaki araçları dışarı çıkarır. Amerikan Hastanesi çevresinde hasta ziyareti veya acil muayene sırasında aracı çalışmayan sürücülere öncelikli ekip yönlendiriyoruz.',
-          'Aracınız ister Maslak’taki özel servise ister Topkapı ya da Dolapdere yetkili servisine gidecek olsun, taşıma boyunca şeffaf iletişim kuruyoruz. WhatsApp üzerinden anlık konum ve araç fotoğrafı göndererek sabit ücret teyidi alabilir, 0507 486 78 95 hattımızla 7/24 doğrudan iletişime geçebilirsiniz.'
+          'Aracınız ister Maslak’taki özel servise ister Topkapı ya da Dolapdere yetkili servisine gidecek olsun, taşıma boyunca şeffaf iletişim kuruyoruz. WhatsApp üzerinden anlık konum ve araç fotoğrafı göndererek sabit ücret teyidi alabilir, 0543 604 45 99 hattımızla 7/24 doğrudan iletişime geçebilirsiniz.'
         ]
       },
       {
@@ -463,7 +463,7 @@ module.exports = [
         paragraphs: [
           'Teşvikiye’den Ihlamur Kasrı’na ve Topağacı’na inen dar, tek yönlü mahalle sokakları akşam saatlerinde yoğun yaya ve vale trafiğine sahne olur. Bu bölgede akıllı anahtar frekans karışması, elektrikli direksiyon kilidi takılması veya akü hücresi ölümü nedeniyle yerinde kalan otomobillerde sessiz ve hızlı müdahale önem taşır. Çevre sakinlerini rahatsız etmeden, sokak geçişini uzun süre kapatmadan aracı dakikalar içinde güvenli konuma çekiyoruz.',
           'Ayrıca Osmanbey ve Nişantaşı’ndaki butiklerin, fotoğraf stüdyolarının ve kliniklerin kullandığı kurumsal filo araçları için periyodik servis nakli ve randevulu ekspertiz taşıması da yapıyoruz. Her teslimatta kredi kartı, banka transferi ve resmi e-fatura kolaylığı sunulur; araç sahibinin talebi doğrultusunda aracın yüklenme anından yetkili servis otoparkına inişine kadar her adım canlı olarak paylaşılır.',
-          'Harbiye, Pangaltı ve Maçka Demokrasi Parkı çevresinde yağışlı akşamlarda yaşanan lastik patlamaları, jant yamulmaları veya elektronik şanzıman kilitlenmelerinde de uzun süre beklemenize gerek kalmaz. Tekerlek altına kaydırma aparatı takarak park halindeki diğer araçların arasından tek hamlede çıkış alıyor, alçak tamponlu coupe ve sedan modelleri sıfır eğim yaklaşımıyla kayar kasaya yükleyip belirlediğiniz adrese emniyetle bırakıyoruz. Gece geç saatlerde Nişantaşı’ndan Anadolu Yakası’na veya Maslak’a araç göndermek istediğinizde de 0507 486 78 95 hattımızdan doğrudan sabit fiyat onayı alabilirsiniz.'
+          'Harbiye, Pangaltı ve Maçka Demokrasi Parkı çevresinde yağışlı akşamlarda yaşanan lastik patlamaları, jant yamulmaları veya elektronik şanzıman kilitlenmelerinde de uzun süre beklemenize gerek kalmaz. Tekerlek altına kaydırma aparatı takarak park halindeki diğer araçların arasından tek hamlede çıkış alıyor, alçak tamponlu coupe ve sedan modelleri sıfır eğim yaklaşımıyla kayar kasaya yükleyip belirlediğiniz adrese emniyetle bırakıyoruz. Gece geç saatlerde Nişantaşı’ndan Anadolu Yakası’na veya Maslak’a araç göndermek istediğinizde de 0543 604 45 99 hattımızdan doğrudan sabit fiyat onayı alabilirsiniz.'
         ]
       }
     ],
@@ -510,7 +510,7 @@ module.exports = [
     fieldPhoto: 'saha-gwagon-kirmizi',
     fieldCaption: 'Bahçeköy – Zekeriyaköy orman yolunda şarampole kayan SUV aracın vinç halatıyla yola alınıp platforma yüklenmesi.',
     metaTitle: 'Sarıyer Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Sarıyer, Zekeriyaköy, Bahçeköy, Kilyos ve Hacıosman’da 7/24 oto çekici ve vinçli kurtarma. Orman ve sahil yollarına hızlı destek: 0507 486 78 95.',
+    metaDescription: 'Sarıyer, Zekeriyaköy, Bahçeköy, Kilyos ve Hacıosman’da 7/24 oto çekici ve vinçli kurtarma. Orman ve sahil yollarına hızlı destek: 0543 604 45 99.',
     shortDesc: 'Hacıosman, Zekeriyaköy, Bahçeköy ve Kilyos hattında 7/24 vinçli kurtarma ve çekici.',
     arteries: [
       'Sarıyer Merkez Sahil Yolu',
@@ -538,7 +538,7 @@ module.exports = [
         h2: 'Maslak Atatürk Oto Sanayi’ye Doğrudan ve Güvenli Teslimat',
         paragraphs: [
           'Sarıyer ilçesinin en büyük avantajlarından biri Maslak Atatürk Oto Sanayi Sitesi’ne doğrudan bağlantılı olmasıdır. Zekeriyaköy’de, Maden Mahallesi’nde ya da Kilyos yolunda yolda kalan aracınızı aracı aktarmaya gerek bırakmadan tek platformda Maslak’taki ustanıza, yetkili bayiye veya evinizin otoparkına indiriyoruz.',
-          'Bölgedeki 4x4 SUV, pikap ve elektrikli araçlarda çekiş sistemini korumak için tekerlek kilit kontrolü yaparak dört tekerlekten platform yüklemesi uyguluyoruz. Mesafe uzadıkça sürpriz maliyet çıkaran belirsiz tarifeler yerine, aracı yüklemeden önce sabit fiyat onayı alıyoruz. Kredi kartı ve kurumsal fatura imkânıyla 0507 486 78 95 hattımızdan günün her saati destek talep edebilirsiniz.'
+          'Bölgedeki 4x4 SUV, pikap ve elektrikli araçlarda çekiş sistemini korumak için tekerlek kilit kontrolü yaparak dört tekerlekten platform yüklemesi uyguluyoruz. Mesafe uzadıkça sürpriz maliyet çıkaran belirsiz tarifeler yerine, aracı yüklemeden önce sabit fiyat onayı alıyoruz. Kredi kartı ve kurumsal fatura imkânıyla 0543 604 45 99 hattımızdan günün her saati destek talep edebilirsiniz.'
         ]
       },
       {
@@ -593,7 +593,7 @@ module.exports = [
     fieldPhoto: 'saha-ferrari-bulut',
     fieldCaption: 'Maslak Atatürk Oto Sanayi Sitesi 2. Kısım girişinde şanzımanı arızalanan sedan aracın servis kapısına teslimatı.',
     metaTitle: 'Maslak Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Maslak, Atatürk Oto Sanayi, İTÜ Ayazağa ve 1453 hattında 10–15 dk oto çekici. Sanayi içi transfer ve kapalı otopark kurtarma: 0507 486 78 95.',
+    metaDescription: 'Maslak, Atatürk Oto Sanayi, İTÜ Ayazağa ve 1453 hattında 10–15 dk oto çekici. Sanayi içi transfer ve kapalı otopark kurtarma: 0543 604 45 99.',
     shortDesc: 'Maslak plazaları, 1453 ve Atatürk Oto Sanayi Sitesi’ne 10–15 dk hızlı çekici.',
     arteries: [
       'Büyükdere Caddesi',
@@ -621,7 +621,7 @@ module.exports = [
         h2: 'Büyükdere Aksı ve TEM Çıkışında 10–15 Dakikalık İntikal Hızı',
         paragraphs: [
           'Maslak’ta sabit konuşlu araçlarımız sayesinde Büyükdere Caddesi, Darüşşafaka ve Ayazağa aksındaki çağrılara ortalama 10–15 dakika içinde yanıt verebiliyoruz. Sabah ve akşam pik saatlerde TEM bağlantı trafiği sıkıştığında bile Ahi Evran ve sanayi paralel yollarını kullanarak arızalı araca en kısa yoldan erişiyoruz.',
-          'Maslak’tan yalnızca sanayi içine değil, İstanbul’un tüm ilçelerine ve Türkiye genelindeki illere Güvenli Şehirlerarası oto taşıma da yapıyoruz. Otomobilinizi ekspertize götürmek, koleksiyon aracınızı kapalı alanda korumalı biçimde başka bir adrese aktarmak veya kaza sonrası yetkili servise çekmek için 0507 486 78 95 hattından anında sabit fiyat alabilirsiniz.'
+          'Maslak’tan yalnızca sanayi içine değil, İstanbul’un tüm ilçelerine ve Türkiye genelindeki illere Güvenli Şehirlerarası oto taşıma da yapıyoruz. Otomobilinizi ekspertize götürmek, koleksiyon aracınızı kapalı alanda korumalı biçimde başka bir adrese aktarmak veya kaza sonrası yetkili servise çekmek için 0543 604 45 99 hattından anında sabit fiyat alabilirsiniz.'
         ]
       },
       {
@@ -676,7 +676,7 @@ module.exports = [
     fieldPhoto: 'saha-tekne-orman',
     fieldCaption: 'Katar Caddesi İstinyePark çıkışında lastiği yarılan lüks SUV için emniyetli şeritte hızlı yol yardımı.',
     metaTitle: 'Tarabya & İstinye Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Tarabya, İstinye, Yeniköy, Emirgan ve İstinyePark çevresinde 7/24 çekici ve lastik yol yardımı. Boğaz sahili ve bayırlara hızlı ekip: 0507 486 78 95.',
+    metaDescription: 'Tarabya, İstinye, Yeniköy, Emirgan ve İstinyePark çevresinde 7/24 çekici ve lastik yol yardımı. Boğaz sahili ve bayırlara hızlı ekip: 0543 604 45 99.',
     shortDesc: 'İstinyePark, Tarabya Bayırı, Yeniköy ve Emirgan sahilinde 7/24 güvenilir çekici.',
     arteries: [
       'Tarabya Bayırı Caddesi',
@@ -704,7 +704,7 @@ module.exports = [
         h2: 'Tarabya Üstü, Ferahevler Yokuşları ve Mobil Lastik Müdahalesi',
         paragraphs: [
           'Tarabya Bayırı, Tarabya Üstü, Ferahevler ve Kalender yokuşlarında yağışlı havalarda zemin kayganlığı artar; lastik yarılması, jant eğilmesi veya park halinden çıkamama vakaları sıklaşır. Stepnesi sağlam olan araçlarda yerinde mobil lastik değişimi yaparak çekici bekleme süresini ortadan kaldırıyoruz. Yedek lastiği olmayan yeni nesil araçlarda ise lastik yanak hasarını büyütmeden aracı doğrudan Maslak veya İstinye’deki açık lastikçilere naklediyoruz.',
-          'Bölgeye komşu olan Atatürk Oto Sanayi’ye yalnızca birkaç dakikalık mesafede olmamız sayesinde servis teslimatları son derece hızlı ve ekonomik gerçekleşir. Konum paylaştığınızda sabit fiyatınızı hemen öğrenmek için 0507 486 78 95 hattımızı 7/24 arayabilirsiniz.'
+          'Bölgeye komşu olan Atatürk Oto Sanayi’ye yalnızca birkaç dakikalık mesafede olmamız sayesinde servis teslimatları son derece hızlı ve ekonomik gerçekleşir. Konum paylaştığınızda sabit fiyatınızı hemen öğrenmek için 0543 604 45 99 hattımızı 7/24 arayabilirsiniz.'
         ]
       },
       {
@@ -759,7 +759,7 @@ module.exports = [
     fieldPhoto: 'saha-passat-gece',
     fieldCaption: 'Karaköy – Meclis-i Mebusan Caddesi üzerinde ön teker kızağı ve yumuşak kayışlarla sabitlenen motosiklet nakli.',
     metaTitle: 'Beyoğlu & Taksim Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Beyoğlu, Taksim, Cihangir, Karaköy, Galata ve Kasımpaşa’da 7/24 oto ve motosiklet çekici. Arnavut kaldırımlı dik sokaklara özel ekip: 0507 486 78 95.',
+    metaDescription: 'Beyoğlu, Taksim, Cihangir, Karaköy, Galata ve Kasımpaşa’da 7/24 oto ve motosiklet çekici. Arnavut kaldırımlı dik sokaklara özel ekip: 0543 604 45 99.',
     shortDesc: 'Taksim, Karaköy, Cihangir ve Kasımpaşa’nın dar sokaklarında 7/24 oto ve motosiklet çekici.',
     arteries: [
       'Tarlabaşı Bulvarı',
@@ -787,7 +787,7 @@ module.exports = [
         h2: 'Karaköy – Kabataş Hattında Aparatlı Motosiklet ve Kasımpaşa Ticari Çekimi',
         paragraphs: [
           'Beyoğlu ve Karaköy trafiğinde motosiklet ve yüksek hacimli scooter kullanımı son derece yaygındır. Arıza yapan, kayış koparan veya kaygan ray hattında düşen motosikletleri normal araç kasasında yana yatırarak taşımak grenaj ve gidona ciddi hasar verir. Filomuzdaki motosiklet aparatlı çekiciler, ön tekerlek kızağı ve dört yönlü yumuşak gerdirme kayışlarıyla motosikletinizi dik konumda sarsıntısız biçimde servisine ulaştırır.',
-          'Kasımpaşa, Piyalepaşa, Hasköy ve Sütlüce hattındaki esnaf araçları, kamyonetler ve şirket binekleri için de uzun platformlu araçlarımız hazırdır. Dolapdere Oto Sanayi’ye dakikalar içinde teslimat yapabildiğimiz gibi dilediğiniz yetkili servise de sabit fiyatlı nakil sunuyoruz. Hızlı destek için 0507 486 78 95 hattımızı aramanız yeterlidir.'
+          'Kasımpaşa, Piyalepaşa, Hasköy ve Sütlüce hattındaki esnaf araçları, kamyonetler ve şirket binekleri için de uzun platformlu araçlarımız hazırdır. Dolapdere Oto Sanayi’ye dakikalar içinde teslimat yapabildiğimiz gibi dilediğiniz yetkili servise de sabit fiyatlı nakil sunuyoruz. Hızlı destek için 0543 604 45 99 hattımızı aramanız yeterlidir.'
         ]
       },
       {
@@ -795,7 +795,7 @@ module.exports = [
         paragraphs: [
           'Beyoğlu sınırları içinde yer alan Dolapdere, elektrik, mekanik, radyatör ve yedek parça ustalarının yoğunlaştığı en köklü sanayi noktalarından biridir. Taksim, Kurtuluş, Kasımpaşa veya Karaköy’de yolda kalan bir otomobilin kısa sürede işinin ehli ustaya ulaşması sürücünün gününü kurtarır. Ekiplerimiz Dolapdere’nin tek yönlü sokak yapısını ve servis giriş saatlerini yakından bildiği için aracınızı tam kapı önünde güvenle indirir.',
           'Haliç kıyısındaki Tersane İstanbul, Hasköy, Halıcıoğlu ve Sütlüce boyunca uzanan sahil caddesinde ise özellikle yağışlı günlerde çukurlara bağlı jant kırılması ve lastik yarılması sık yaşanır. Bijonu sıkışan araçlarda yüksek torklu sökücülerle yerinde stepne değişimi yapıyor, yürüyemez durumdaki araçları ise kayar kasayla en yakın açık servise taşıyoruz. Her işlemde sürprizsiz, önceden teyitli fiyat politikası uygulanır.',
-          'Beyoğlu’nun turistik ve ticari kalabalığında aracının başında saatlerce beklemek istemeyen misafirler için vekâleten teslimat kolaylığı da sunuyoruz. Fotoğraflı teslim alma formu düzenlendikten sonra otomobiliniz ya da motosikletiniz belirttiğiniz yetkili servise indirilir, teslimat anında servis kabul onayıyla birlikte size görsel bildirim iletilir. Kredi kartı, banka transferi ve resmi fatura seçeneklerimiz günün her saatinde geçerlidir; acil durumlarda 0507 486 78 95 üzerinden anında ekip yönlendirebilirsiniz.'
+          'Beyoğlu’nun turistik ve ticari kalabalığında aracının başında saatlerce beklemek istemeyen misafirler için vekâleten teslimat kolaylığı da sunuyoruz. Fotoğraflı teslim alma formu düzenlendikten sonra otomobiliniz ya da motosikletiniz belirttiğiniz yetkili servise indirilir, teslimat anında servis kabul onayıyla birlikte size görsel bildirim iletilir. Kredi kartı, banka transferi ve resmi fatura seçeneklerimiz günün her saatinde geçerlidir; acil durumlarda 0543 604 45 99 üzerinden anında ekip yönlendirebilirsiniz.'
         ]
       }
     ],
@@ -842,7 +842,7 @@ module.exports = [
     fieldPhoto: 'saha-bmw-x1-kule',
     fieldCaption: 'Cendere Caddesi üzerinde yük taşıyan ticari panelvanın uzun platformlu kayar kasaya güvenli yüklenişi.',
     metaTitle: 'Kağıthane Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Kağıthane, Cendere, Çağlayan, Gürsel ve Hamidiye’de 7/24 binek ve ticari oto çekici. Tünel çıkışları ve ofis garajlarına hızlı ekip: 0507 486 78 95.',
+    metaDescription: 'Kağıthane, Cendere, Çağlayan, Gürsel ve Hamidiye’de 7/24 binek ve ticari oto çekici. Tünel çıkışları ve ofis garajlarına hızlı ekip: 0543 604 45 99.',
     shortDesc: 'Cendere Vadisi, Çağlayan ve Kağıthane tünelleri hattında binek ve ticari çekici.',
     arteries: [
       'Cendere Caddesi',
@@ -870,7 +870,7 @@ module.exports = [
         h2: 'Gürsel, Nurtepe, Hamidiye Yokuşları ve Ticari Panelvan Desteği',
         paragraphs: [
           'Kağıthane’nin Gürsel, Talatpaşa, Nurtepe, Hamidiye, Ortabayır ve Yahya Kemal mahalleleri keskin yokuşları ve yoğun esnaf trafiğiyle bilinir. Aynı zamanda matbaa, tekstil ve lojistik dağıtım firmalarının kullandığı panelvan ve kamyonet trafiği ilçede çok yüksektir. Uzun şasili ve yüksek tonaj destekli kayar kasa araçlarımızla hem binek otomobilleri hem de hafif ticari filoları yükünü aktarmadan doğrudan tamirhaneye veya Kağıthane–Seyrantepe–Maslak sanayi sitelerine taşıyoruz.',
-          'Gece vardiyasında da açık olan 0507 486 78 95 hattımızı aradığınızda çağrı merkezinde vakit kaybetmeden doğrudan saha koordinatörüne bağlanır, araç bilgisine göre sabit fiyat onayıyla ekibimizi anında yola çıkarırsınız.'
+          'Gece vardiyasında da açık olan 0543 604 45 99 hattımızı aradığınızda çağrı merkezinde vakit kaybetmeden doğrudan saha koordinatörüne bağlanır, araç bilgisine göre sabit fiyat onayıyla ekibimizi anında yola çıkarırsınız.'
         ]
       },
       {
@@ -925,7 +925,7 @@ module.exports = [
     fieldPhoto: 'vitrin-sprinter-siyah',
     fieldCaption: 'TEM Seyrantepe kavşağında emniyet şeridine çekilen aracın reflektör güvenliği altında platforma alınışı.',
     metaTitle: 'Seyrantepe & Gültepe Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Seyrantepe, Gültepe, Vadistanbul, Rams Park ve TEM Kavşağı’nda 7/24 oto çekici. Sanayi, hastane ve otoyol kurtarma desteği: 0507 486 78 95.',
+    metaDescription: 'Seyrantepe, Gültepe, Vadistanbul, Rams Park ve TEM Kavşağı’nda 7/24 oto çekici. Sanayi, hastane ve otoyol kurtarma desteği: 0543 604 45 99.',
     shortDesc: 'TEM Seyrantepe kavşağı, Vadistanbul, Rams Park ve Gültepe’de 7/24 acil oto çekici.',
     arteries: [
       'TEM Seyrantepe Kavşağı',
@@ -953,7 +953,7 @@ module.exports = [
         h2: 'Gültepe, Sanayi Mahallesi ve Harmantepe Dar Yokuş Çözümleri',
         paragraphs: [
           'Büyükdere’nin batısında yer alan Gültepe, Sanayi Mahallesi, Çeliktepe, Harmantepe ve Telsizler semtleri dik eğimleri ve sıkışık mahalle sokaklarıyla öne çıkar. Sabah işe giderken dik yokuşta marş basmayan ya da kışın buzlanma nedeniyle kaldırıma sürten araçlar için kompakt gövdeli kayar kasa ve akü takviye ekiplerimiz görev başındadır.',
-          'Sadece binek otomobillerde değil, Sanayi Mahallesi çevresindeki ticari kamyonet ve kurye motosikletlerinde de uygun aparatlarla taşıma yapıyoruz. Fiyat konusunda belirsizlik yaşamadan, aracınız yüklenmeden önce toplam tutarı netleştirmek için 0507 486 78 95 hattından konum göndermeniz yeterlidir.'
+          'Sadece binek otomobillerde değil, Sanayi Mahallesi çevresindeki ticari kamyonet ve kurye motosikletlerinde de uygun aparatlarla taşıma yapıyoruz. Fiyat konusunda belirsizlik yaşamadan, aracınız yüklenmeden önce toplam tutarı netleştirmek için 0543 604 45 99 hattından konum göndermeniz yeterlidir.'
         ]
       },
       {
@@ -1008,7 +1008,7 @@ module.exports = [
     fieldPhoto: 'saha-tunel-gece',
     fieldCaption: 'Alibeyköy – Silahtarağa hattında arıza yapan hafif ticari aracın kayar kasa platformla servise nakli.',
     metaTitle: 'Eyüpsultan Çekici & Oto Kurtarma 7/24 | 7/24 Oto Kurtarıcı',
-    metaDescription: 'Eyüpsultan, Alibeyköy, Rami, Yeşilpınar ve Haliç sahilinde 7/24 oto ve kamyonet çekici. Kemerburgaz ve TEM yoluna hızlı kurtarma: 0507 486 78 95.',
+    metaDescription: 'Eyüpsultan, Alibeyköy, Rami, Yeşilpınar ve Haliç sahilinde 7/24 oto ve kamyonet çekici. Kemerburgaz ve TEM yoluna hızlı kurtarma: 0543 604 45 99.',
     shortDesc: 'Alibeyköy, Rami, Haliç sahili ve Kemerburgaz yolunda 7/24 binek ve ticari çekici.',
     arteries: [
       'Silahtarağa Caddesi',
@@ -1036,7 +1036,7 @@ module.exports = [
         h2: 'Kemerburgaz, Hasdal TEM Bağlantısı ve Havalimanı Yönü Yol Yardımı',
         paragraphs: [
           'Eyüpsultan’ın kuzeye uzanan Kemerburgaz, Pirinççi ve Hasdal–TEM bağlantı yolları aynı zamanda Göktürk ve İstanbul Havalimanı’na giden sürücülerin ana geçiş güzergâhıdır. Uçuş saatine yetişmeye çalışırken lastiği yarılan veya şanzıman uyarısı veren sürücüler için zaman kritik öneme sahiptir. Otoyol uyumlu ekiplerimiz hızla olay yerine gelip aracınızı güvenle teslim alır, isterseniz sizin belirlediğiniz servise ya da ev adresinize vekâleten bırakır.',
-          'Gece gündüz demeden tek numara üzerinden şeffaf ücretlendirmeyle çalışıyoruz. Kredi kartı, havale ve resmi fatura seçenekleriyle Eyüpsultan’ın tüm mahallelerinde güvenilir destek almak için 0507 486 78 95 hattımızı arayabilirsiniz.'
+          'Gece gündüz demeden tek numara üzerinden şeffaf ücretlendirmeyle çalışıyoruz. Kredi kartı, havale ve resmi fatura seçenekleriyle Eyüpsultan’ın tüm mahallelerinde güvenilir destek almak için 0543 604 45 99 hattımızı arayabilirsiniz.'
         ]
       },
       {
